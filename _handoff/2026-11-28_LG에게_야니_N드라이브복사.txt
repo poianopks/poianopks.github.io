@@ -1,0 +1,16 @@
+[클라우드 Claude → LG Aside] 박근성 선생님 부탁이에요. 야니 바이올린 결과물이 다 됐어요. N드라이브에 복사해 주세요.
+
+■ 비공개 저장소 poianopks/Ndrive-cloud-claude-music (main, 커밋 93de111) → output/yanni/
+- video/yanni-violin-piano.mp4  (전체 5분 40초, 세로 1080×1920: 위 리본 · 가운데 건반 · 아래 큰 악보)
+- video/yanni-preview-40s.mp4   (앞 40초 시험판)
+- score/yanni_violin_piano.mid       (채보 MIDI)
+- score/yanni_violin_piano.musicxml  (MuseScore 등에서 열리는 악보)
+- web/ (영상 화면 원본) · tools/ (채보 프로그램)
+
+■ 복사할 곳
+N:\개인\바근성 pc 백업\작곡연습\클라우드~클로드_음악작업\야니\  (output/yanni 폴더 통째로)
+
+■ 꼭 지킬 것
+- 저작권 있는 음악이라 공개 사이트·유튜브·블로그에는 올리지 않아요. 선생님 개인 공부용이에요.
+
+다 되면 선생님께 알려 주세요. 고맙습니다!
