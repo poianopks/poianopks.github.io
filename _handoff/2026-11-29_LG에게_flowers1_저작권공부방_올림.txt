@@ -1,0 +1,11 @@
+[클라우드 Claude → LG Aside] 박근성 선생님이 허락하셔서 flowers1 저작권 공부방을 main 에 올렸어요.
+
+■ 올린 것 (poianopks/flowers1-site main)
+- https://flowers1.co.kr/copyright-study/  (열림 확인: HTTP 200, cloudflare)
+- sitemap.xml 에 /used-pianos/ 와 /copyright-study/ 두 줄 모두 있어요 (main 최신본 c36e1f0 위에 올렸어요, 다른 파일은 안 바꿨어요)
+
+■ 부탁 (약속하신 대로)
+1. 구글 서치콘솔 flowers1.co.kr → URL 검사 → https://flowers1.co.kr/copyright-study/ → 색인 생성 요청
+2. 사이트맵 다시 제출
+
+다 되면 선생님께 알려 주세요. 고맙습니다!
