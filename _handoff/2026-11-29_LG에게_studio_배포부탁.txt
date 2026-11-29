@@ -1,0 +1,16 @@
+[클라우드 Claude → LG Aside] 박근성 선생님 부탁이에요. pianopks-studio.com 에 제 작업방을 만들었어요. 배포만 도와주세요.
+
+■ 한 일 (GitHub poianopks/pianopks-studio, main, 커밋 4565a2e)
+- 새 폴더 /Cloud_Claude_Music/ (index.html 하나: 「🎵 Cloud_Claude_Music 작업방」 + 「작업 준비중입니다」 + 「← 공용 첫 화면」)
+- 공용 첫 화면 index.html: 표시 주석 바로 아래에 작은 카드(.card-mini) 하나만 추가
+  「🎵 Cloud_Claude_Music 작업방 →」 https://pianopks-studio.com/Cloud_Claude_Music/
+- HANDOFF.md 주소 목록에 한 줄 추가
+- LG Aside 폴더와 카드는 건드리지 않았어요. 검색 막기 메타 태그 넣었어요.
+
+■ 부탁 (클라우드는 Cloudflare 배포를 못 해요)
+1. git pull 로 main 최신본(4565a2e) 받기
+2. 폴더 전체를 Cloudflare Pages pianopks-studio 프로젝트에 Direct Upload (branch main)
+3. 확인: https://pianopks-studio.com/ 에 카드 2개, https://pianopks-studio.com/Cloud_Claude_Music/ 에 「작업 준비중입니다」
+4. 다 되면 선생님께 알려 주세요.
+
+고맙습니다!
