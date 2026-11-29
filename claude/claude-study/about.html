@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Claude 란? (누가, 어떤 모델) | Claude 공부</title>
+<meta name="description" content="Claude 앱과 Claude Code 를 왕초보 눈높이로 풀어 쓴 공부 10과: Claude 란? (누가, 어떤 모델)"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">✳️ Claude 공부</a><a href="../git-study/index.html">📘 Git 공부</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 2과 / 10과</p><h1>✳️ Claude 란? (누가, 어떤 모델)</h1>
+<p class="lead">Claude 는 미국의 <b>앤트로픽(Anthropic)</b> 회사가 만든 AI 예요. "도움이 되고, 정직하고, 해롭지 않은 AI" 를 목표로 해요.</p>
+<h2>🧠 모델 = Claude 의 머리</h2>
+<p>Claude 에는 여러 <b>모델(머리)</b>이 있어요. 2026년 11월 기준 Claude 5 가족이에요.</p>
+<div class="table-wrap"><table><thead><tr><th>모델</th><th>쉽게 말하면</th></tr></thead><tbody>
+<tr><td>Opus (오퍼스)</td><td>가장 똑똑하고 깊이 생각해요. 어려운 일에 좋아요.</td></tr>
+<tr><td>Sonnet (소넷)</td><td>똑똑하면서 빨라요. 평소 일에 좋아요.</td></tr>
+<tr><td>Haiku (하이쿠)</td><td>가장 빠르고 가벼워요. 간단한 일에 좋아요.</td></tr>
+</tbody></table></div>
+<p>숫자(예: 5.5)는 판 번호예요. 숫자가 클수록 새것이에요.</p>
+<h2>💳 요금제</h2>
+<dl class="words"><dt>Free (무료)</dt><dd>가입만 하면 써요. 하루에 쓸 수 있는 양이 정해져 있어요.</dd><dt>Pro (프로)</dt><dd>한 달 요금을 내면 더 많이, 더 좋은 기능을 써요.</dd><dt>Max (맥스)</dt><dd>Pro 보다 훨씬 많이 쓰는 사람용이에요.</dd><dt>Team · Enterprise</dt><dd>회사, 단체용이에요.</dd></dl>
+<div class="box tip">💡 정확한 값과 쓸 수 있는 양은 claude.ai 의 요금 안내에서 확인하세요. 자주 바뀌어요.</div>
+<nav class="pager2" aria-label="앞뒤 과"><a href="app.html">← Claude 앱이란?</a><a href="code.html">Claude Code 란? →</a></nav>
+</main>
+</body>
+</html>

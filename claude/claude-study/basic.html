@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>전체 기본 사용법 | Claude 공부</title>
+<meta name="description" content="Claude 앱과 Claude Code 를 왕초보 눈높이로 풀어 쓴 공부 10과: 전체 기본 사용법"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">✳️ Claude 공부</a><a href="../git-study/index.html">📘 Git 공부</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 8과 / 10과</p><h1>🟢 전체 기본 사용법</h1>
+<p class="lead">Claude 는 결국 이 <b>4가지</b>를 되풀이해요.</p>
+<ol class="steps"><li><b>묻기</b>: 하고 싶은 일을 구체적으로 적어요.</li><li><b>보여 주기</b>: 사진, 파일, 예시를 붙여요.</li><li><b>고쳐 달라기</b>: "더 짧게", "더 쉽게" 하고 다시 부탁해요.</li><li><b>확인하기</b>: 숫자, 날짜, 이름은 꼭 내가 다시 봐요.</li></ol>
+<h2>🎹 성실피아노 예시</h2>
+<div class="table-wrap"><table><thead><tr><th>하고 싶은 일</th><th>이렇게 물어요</th></tr></thead><tbody>
+<tr><td>예약 문자</td><td>"다음 주 화요일 2시 조율 예약 확인 문자, 정중하게 3줄로"</td></tr>
+<tr><td>블로그 글</td><td>"이 글을 70세도 읽기 쉽게 고치고 제목 3개 추천해 줘"</td></tr>
+<tr><td>악보 공부</td><td>(악보 사진 붙이고) "이 마디 계이름과 박자 알려 줘"</td></tr>
+<tr><td>가격 비교</td><td>(견적 사진 붙이고) "표로 정리하고 합계 내 줘"</td></tr>
+</tbody></table></div>
+<h2>✅ 지킬 약속 5가지</h2>
+<ol class="steps"><li><b>비밀번호, 주민번호, 카드번호</b>는 적지 않기.</li><li>중요한 답은 <b>다시 확인</b>하기.</li><li>주제가 바뀌면 <b>새 대화</b> 열기.</li><li>자주 쓰는 규칙은 <b>프로젝트</b>에 넣어 두기.</li><li>남의 저작권 글·음악을 그대로 베껴 쓰지 않기.</li></ol>
+<nav class="pager2" aria-label="앞뒤 과"><a href="detail.html">← Claude 화면 글자 자세히 풀어 보기</a><a href="middle.html">중급 사용법 →</a></nav>
+</main>
+</body>
+</html>
