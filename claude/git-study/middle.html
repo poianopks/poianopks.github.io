@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>중급 사용법 | Git·GitHub 공부</title>
+<meta name="description" content="Git 과 GitHub 를 왕초보 눈높이로 풀어 쓴 공부 10과: 중급 사용법"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">📘 Git·GitHub 공부</a><a href="../github-explore.html">🐙 GitHub 탐색 노트</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 9과 / 10과</p><h1>🟡 중급 사용법</h1>
+<p class="lead">기본에 익숙해지면 <b>가지(branch)</b> 를 써서 안전하게 일해요.</p>
+<svg class="fig" viewBox="0 0 640 190" role="img" aria-label="가지(브랜치)가 갈라졌다 다시 합쳐지는 그림">
+<rect width="640" height="190" rx="18" fill="#f4f1ea"/>
+<line x1="50" y1="120" x2="590" y2="120" stroke="#14213d" stroke-width="6"/>
+<path d="M170 120 C 210 60, 250 55, 290 55 L 410 55 C 450 55, 470 80, 500 120" fill="none" stroke="#0f6b3a" stroke-width="6"/>
+<g font-weight="800" font-size="16" text-anchor="middle">
+<circle cx="80" cy="120" r="14" fill="#14213d"/><circle cx="170" cy="120" r="14" fill="#14213d"/><circle cx="330" cy="120" r="14" fill="#14213d"/><circle cx="500" cy="120" r="18" fill="#c62828"/>
+<circle cx="290" cy="55" r="14" fill="#0f6b3a"/><circle cx="410" cy="55" r="14" fill="#0f6b3a"/>
+<text x="120" y="160" fill="#14213d">main (본 줄기)</text><text x="350" y="30" fill="#0f6b3a">새 가지: 새 메뉴 만들기</text><text x="520" y="160" fill="#c62828">합치기 (merge)</text></g></svg>
+<h2>🌿 가지 (브랜치)</h2>
+<p>본 줄기(main)는 실제 홈페이지예요. 바로 고치다 실수하면 손님이 봐요. 그래서 <b>새 가지</b>에서 고치고, 괜찮으면 main 에 <b>합쳐요</b>.</p>
+<div class="table-wrap"><table><thead><tr><th>하는 일</th><th>명령어</th></tr></thead><tbody>
+<tr><td>새 가지 만들고 옮겨 가기</td><td><code>git switch -c 새메뉴</code></td></tr>
+<tr><td>가지 목록</td><td><code>git branch</code></td></tr>
+<tr><td>main 으로 돌아가기</td><td><code>git switch main</code></td></tr>
+<tr><td>가지 올리기</td><td><code>git push -u origin 새메뉴</code></td></tr>
+</tbody></table></div>
+<h2>🔀 합치기 요청서 (Pull request) 순서</h2>
+<ol class="steps"><li>가지를 올리면 GitHub 에 노란 띠 <b>Compare &amp; pull request</b> 가 떠요.</li><li>제목과 설명을 적고 <b>Create pull request</b>.</li><li>바뀐 것을 <b>Files changed</b> 에서 확인해요.</li><li>검사가 초록 ✓ 이면 <b>Merge pull request</b> → <b>Confirm merge</b>.</li><li>다 쓴 가지는 <b>Delete branch</b>.</li></ol>
+<h2>⚔️ 부딪힘 (conflict) 풀기</h2>
+<p>두 사람이 <b>같은 줄</b>을 다르게 고치면 Git 이 "어느 쪽을 쓸까요?" 하고 멈춰요. 파일 안에 이런 표시가 생겨요:</p>
+<pre>&lt;&lt;&lt;&lt;&lt;&lt;&lt; 내 것
+전화 010-1111-1111
+=======
+전화 010-2222-2222
+&gt;&gt;&gt;&gt;&gt;&gt;&gt; 남의 것</pre>
+<p>맞는 줄만 남기고 표시(&lt;&lt;&lt;, ===, &gt;&gt;&gt;)를 지운 뒤 다시 저장(commit)하면 끝이에요.</p>
+<h2>🙈 .gitignore (올리지 않을 목록)</h2>
+<p>저장소 맨 위 <code>.gitignore</code> 파일에 이름을 적으면 그 파일은 GitHub 에 올라가지 않아요. 비밀 파일, 큰 임시 파일을 적어 두세요.</p>
+<h2>📝 Issues 로 할 일 관리</h2>
+<p>Issues → <b>New issue</b> 로 할 일을 적고, 다 하면 <b>Close</b>. 저장 설명에 "fixes #3" 처럼 번호를 적으면 그 이슈가 함께 닫혀요.</p>
+<div class="box tip">💡 미리보기 주소를 주는 사이트(Cloudflare Pages 등)는 가지마다 미리보기 홈페이지가 생겨요. 주인이 보고 "올려" 하면 main 에 합쳐요.</div>
+<nav class="pager2" aria-label="앞뒤 과"><a href="basic.html">← 전체 기본 사용법</a><a href="pro.html">고수 사용법 →</a></nav>
+</main>
+</body>
+</html>

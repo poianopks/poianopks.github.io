@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Git 이란? | Git·GitHub 공부</title>
+<meta name="description" content="Git 과 GitHub 를 왕초보 눈높이로 풀어 쓴 공부 10과: Git 이란?"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">📘 Git·GitHub 공부</a><a href="../github-explore.html">🐙 GitHub 탐색 노트</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 1과 / 10과</p><h1>🌱 Git 이란?</h1>
+<p class="lead">Git(깃)은 파일을 고칠 때마다 <b>"언제, 누가, 무엇을 바꿨는지"</b> 기록해 두는 프로그램이에요.</p>
+<h2>🍰 쉽게 비유하면</h2>
+<p>악보를 고칠 때마다 복사해서 「악보_최종.hwp」, 「악보_진짜최종.hwp」, 「악보_진짜진짜최종.hwp」 처럼 파일이 늘어난 적 있으시죠? Git 을 쓰면 파일은 <b>하나</b>인데, 고칠 때마다 <b>기념사진</b>을 찍어 사진첩에 붙여 둬요. 언제든 옛날 사진으로 돌아갈 수 있어요.</p>
+<svg class="fig" viewBox="0 0 640 170" role="img" aria-label="커밋이 사진첩처럼 이어진 그림">
+<rect width="640" height="170" rx="18" fill="#f4f1ea"/>
+<line x1="70" y1="85" x2="570" y2="85" stroke="#14213d" stroke-width="6"/>
+<g font-weight="800" text-anchor="middle">
+<circle cx="90" cy="85" r="30" fill="#0b4fa3"/><text x="90" y="93" fill="#fff" font-size="22">1</text><text x="90" y="145" font-size="17" fill="#14213d">처음 만듦</text>
+<circle cx="250" cy="85" r="30" fill="#0b4fa3"/><text x="250" y="93" fill="#fff" font-size="22">2</text><text x="250" y="145" font-size="17" fill="#14213d">제목 고침</text>
+<circle cx="410" cy="85" r="30" fill="#0b4fa3"/><text x="410" y="93" fill="#fff" font-size="22">3</text><text x="410" y="145" font-size="17" fill="#14213d">사진 추가</text>
+<circle cx="560" cy="85" r="30" fill="#c62828"/><text x="560" y="93" fill="#fff" font-size="22">4</text><text x="560" y="145" font-size="17" fill="#14213d">지금</text>
+<text x="320" y="34" font-size="19" fill="#14213d">커밋 = 저장할 때마다 찍는 기념사진</text></g></svg>
+<h2>📌 Git 이 해 주는 일 4가지</h2>
+<ol class="steps"><li><b>기록</b>: 저장할 때마다 무엇이 바뀌었는지 남겨요.</li><li><b>되돌리기</b>: 실수하면 어제 상태로 돌아가요.</li><li><b>비교</b>: 어제와 오늘 무엇이 달라졌는지 빨간 줄(지운 것), 초록 줄(더한 것)로 보여 줘요.</li><li><b>함께 일하기</b>: 여러 사람이 같은 파일을 나눠 고치고 나중에 합쳐요.</li></ol>
+<h2>🔤 꼭 알아 둘 낱말</h2>
+<dl class="words"><dt>저장소 (repository, 줄여서 repo)</dt><dd>Git 이 기록을 지키는 폴더 하나. "사진첩 한 권"이에요.</dd><dt>커밋 (commit)</dt><dd>"여기까지 저장!" 하고 기념사진을 찍는 일. 한 줄 설명을 같이 적어요. 예: "제목 글씨 크게"</dd><dt>기록 (log, history)</dt><dd>찍어 둔 사진들의 목록이에요.</dd><dt>되돌리기 (revert)</dt><dd>옛날 사진 상태로 돌아가는 일이에요.</dd></dl>
+<h2>🧑‍💻 누가 만들었나요?</h2>
+<p>2005년, 리눅스(컴퓨터 운영체제)를 만든 <b>리누스 토르발스</b>가 만들었어요. 지금은 전 세계 프로그래머 대부분이 써요. 무료예요.</p>
+<div class="box tip">💡 Git 은 <b>프로그램</b>이고, GitHub 는 Git 기록을 올려 두는 <b>인터넷 창고(누리집)</b>예요. 다음 과에서 배워요.</div>
+<nav class="pager2" aria-label="앞뒤 과"><a href="index.html">← 목차</a><a href="github.html">GitHub 란? →</a></nav>
+</main>
+</body>
+</html>

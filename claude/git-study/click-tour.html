@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GitHub 안을 하나씩 눌러 보면? | Git·GitHub 공부</title>
+<meta name="description" content="Git 과 GitHub 를 왕초보 눈높이로 풀어 쓴 공부 10과: GitHub 안을 하나씩 눌러 보면?"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">📘 Git·GitHub 공부</a><a href="../github-explore.html">🐙 GitHub 탐색 노트</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 6과 / 10과</p><h1>👆 GitHub 안을 하나씩 눌러 보면?</h1>
+<p class="lead">GitHub 저장소 화면을 간단히 그렸어요. 빨간 번호를 아래에서 <b>눌러 보세요</b>. 그 단추를 누르면 무엇이 보이는지 알려 줘요.</p>
+<svg class="fig" viewBox="0 0 640 380" role="img" aria-label="GitHub 저장소 화면을 간단히 그린 그림. 번호가 붙어 있어요">
+<rect width="640" height="380" rx="16" fill="#fff" stroke="#14213d" stroke-width="3"/>
+<rect width="640" height="44" rx="16" fill="#24292f"/><rect y="28" width="640" height="16" fill="#24292f"/>
+<text x="20" y="29" fill="#fff" font-size="17" font-weight="800">🐙  poianopks / my-site   🔒 Private</text>
+<g font-size="15" fill="#24292f" font-weight="700"><text x="20" y="74">&lt;&gt; Code</text><text x="105" y="74">Issues</text><text x="170" y="74">Pull requests</text><text x="290" y="74">Actions</text><text x="365" y="74">Settings</text></g>
+<line x1="20" y1="84" x2="80" y2="84" stroke="#fd8c73" stroke-width="3"/>
+<rect x="20" y="100" width="90" height="30" rx="6" fill="#f6f8fa" stroke="#d0d7de"/><text x="32" y="121" font-size="15">main ▾</text>
+<rect x="490" y="100" width="130" height="30" rx="6" fill="#1f883d"/><text x="512" y="121" font-size="15" fill="#fff" font-weight="800">&lt;&gt; Code ▾</text>
+<rect x="400" y="100" width="80" height="30" rx="6" fill="#f6f8fa" stroke="#d0d7de"/><text x="412" y="121" font-size="15">☆ Star</text>
+<rect x="20" y="145" width="420" height="150" rx="8" fill="#fff" stroke="#d0d7de"/>
+<g font-size="15" fill="#24292f"><text x="34" y="172">👤 poianopks  새 사진 추가   ✓  3 commits</text><text x="34" y="205">📁 images</text><text x="34" y="235">📄 index.html</text><text x="34" y="265">📄 README.md</text></g>
+<rect x="455" y="145" width="165" height="150" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><g font-size="15" fill="#24292f"><text x="468" y="172" font-weight="800">About</text><text x="468" y="200">설명 한 줄</text><text x="468" y="228">⚖ License</text><text x="468" y="256">Releases</text></g>
+<rect x="20" y="305" width="420" height="60" rx="8" fill="#fff" stroke="#d0d7de"/><text x="34" y="340" font-size="15">📖 README: 이 저장소 설명서가 여기 보여요</text>
+<g font-weight="900" font-size="15" fill="#fff">
+<circle cx="14" cy="22" r="12" fill="#c62828"/><text x="14" y="27" text-anchor="middle">1</text>
+<circle cx="14" cy="64" r="12" fill="#c62828"/><text x="14" y="69" text-anchor="middle">2</text>
+<circle cx="14" cy="115" r="12" fill="#c62828"/><text x="14" y="120" text-anchor="middle">3</text>
+<circle cx="628" cy="115" r="12" fill="#c62828"/><text x="628" y="120" text-anchor="middle">4</text>
+<circle cx="395" cy="115" r="12" fill="#c62828"/><text x="395" y="120" text-anchor="middle">5</text>
+<circle cx="14" cy="167" r="12" fill="#c62828"/><text x="14" y="172" text-anchor="middle">6</text>
+<circle cx="14" cy="235" r="12" fill="#c62828"/><text x="14" y="240" text-anchor="middle">7</text>
+<circle cx="628" cy="167" r="12" fill="#c62828"/><text x="628" y="172" text-anchor="middle">8</text>
+<circle cx="14" cy="335" r="12" fill="#c62828"/><text x="14" y="340" text-anchor="middle">9</text></g></svg>
+<details class="click"><summary>① 맨 위 이름 (poianopks / my-site)</summary><div>왼쪽은 <b>주인 이름</b>, 오른쪽은 <b>저장소 이름</b>이에요. 주인 이름을 누르면 주인의 모든 저장소 목록이 나와요. 🔒 Private 은 비공개 표시예요.</div></details><details class="click"><summary>② 위쪽 칸 (Code, Issues, Pull requests, Actions, Settings)</summary><div><b>Code</b>: 파일 목록. <b>Issues</b>: 할 일 쪽지판. <b>Pull requests</b>: 합쳐 달라는 요청 목록. <b>Actions</b>: 일꾼 작업 목록(초록 ✓ 성공, 빨강 ✗ 실패). <b>Settings</b>: 설정 (주인만 보여요).</div></details><details class="click"><summary>③ main ▾ (가지 고르기)</summary><div>누르면 <b>가지(branch) 목록</b>이 펼쳐져요. 다른 가지를 고르면 그 가지의 파일이 보여요. main 이 본 줄기예요.</div></details><details class="click"><summary>④ 초록 단추 &lt;&gt; Code ▾</summary><div>누르면 작은 창이 열려요. <b>Clone</b> 주소(내 컴퓨터로 받는 주소), <b>Download ZIP</b>(압축 파일 받기), <b>Codespaces</b>(인터넷에서 바로 고치는 컴퓨터)가 있어요.</div></details><details class="click"><summary>⑤ ☆ Star</summary><div>누르면 별이 노랗게 바뀌고 숫자가 하나 올라가요. 내 정보의 Stars 목록에 저장돼요.</div></details><details class="click"><summary>⑥ 맨 위 줄 (poianopks 새 사진 추가 ✓ 3 commits)</summary><div>가장 마지막 저장(커밋)이에요. <b>3 commits</b> 를 누르면 지금까지 저장한 기록 목록이 날짜순으로 나와요. 하나를 누르면 그때 무엇이 바뀌었는지 빨강·초록 줄로 보여요.</div></details><details class="click"><summary>⑦ 파일 이름 (📁 images, 📄 index.html)</summary><div>📁 폴더를 누르면 안으로 들어가요. 📄 파일을 누르면 내용이 보여요. 오른쪽 위에 <b>✏️ 연필</b>(고치기), <b>Raw</b>(글자만 보기), <b>⬇</b>(받기), <b>History</b>(이 파일의 기록), <b>Blame</b>(줄마다 누가 고쳤는지)이 있어요.</div></details><details class="click"><summary>⑧ About (오른쪽 상자)</summary><div>저장소 설명 한 줄, 홈페이지 주소, <b>License</b>(사용 허락), <b>Releases</b>(완성본 받기), 별·포크 숫자가 있어요.</div></details><details class="click"><summary>⑨ README (아래 설명서)</summary><div>README.md 파일 내용이 예쁘게 보여요. 이 저장소가 무엇인지, 어떻게 쓰는지 적는 첫 안내문이에요.</div></details>
+<div class="box tip">💡 실제 GitHub 화면은 조금씩 바뀌어요. 그래도 단추 이름과 자리는 거의 같아요.</div>
+<nav class="pager2" aria-label="앞뒤 과"><a href="app-words.html">← GitHub 앱 안의 용어 정리</a><a href="detail.html">GitHub 안 글자와 제목 자세히 풀어 보기 →</a></nav>
+</main>
+</body>
+</html>

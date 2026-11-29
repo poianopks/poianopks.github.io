@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GitHub 사용법 (처음 따라 하기) | Git·GitHub 공부</title>
+<meta name="description" content="Git 과 GitHub 를 왕초보 눈높이로 풀어 쓴 공부 10과: GitHub 사용법 (처음 따라 하기)"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">📘 Git·GitHub 공부</a><a href="../github-explore.html">🐙 GitHub 탐색 노트</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 4과 / 10과</p><h1>🧭 GitHub 사용법 (처음 따라 하기)</h1>
+<p class="lead">컴퓨터 지식 없이, <b>인터넷 창(크롬)만으로</b> 따라 할 수 있어요.</p>
+<h2>1️⃣ 가입하기</h2>
+<ol class="steps"><li>github.com 에 들어가요.</li><li>오른쪽 위 <b>Sign up</b> (가입) 을 눌러요.</li><li>이메일, 비밀번호, 사용자 이름(예: poianopks)을 적어요.</li><li>메일로 온 숫자를 넣으면 끝이에요.</li></ol>
+<h2>2️⃣ 저장소 만들기</h2>
+<ol class="steps"><li>오른쪽 위 <b>＋</b> → <b>New repository</b> (새 저장소).</li><li><b>Repository name</b> 에 이름을 적어요. 영어, 숫자, - 만 써요. 예: my-music</li><li><b>Public</b>(공개) 또는 <b>Private</b>(비공개) 를 골라요.</li><li><b>Add a README file</b> 에 체크하면 설명서 파일이 하나 생겨요.</li><li>초록 단추 <b>Create repository</b> 를 눌러요.</li></ol>
+<h2>3️⃣ 파일 올리기</h2>
+<ol class="steps"><li>저장소 화면에서 <b>Add file</b> → <b>Upload files</b>.</li><li>사진이나 파일을 끌어다 놓아요.</li><li>아래 <b>Commit changes</b> 칸에 한 줄 설명을 적어요. 예: "악보 사진 올림"</li><li>초록 단추 <b>Commit changes</b> 를 누르면 저장 완료!</li></ol>
+<h2>4️⃣ 글 고치기</h2>
+<ol class="steps"><li>고칠 파일 이름을 눌러요.</li><li>오른쪽 위 <b>연필 ✏️</b> 을 눌러요.</li><li>글을 고치고 <b>Commit changes...</b> 를 눌러요.</li></ol>
+<h2>5️⃣ 무료 홈페이지 열기 (GitHub Pages)</h2>
+<ol class="steps"><li>저장소 <b>Settings</b> (설정) → 왼쪽 <b>Pages</b>.</li><li><b>Branch</b> 를 <b>main</b> 으로 고르고 <b>Save</b>.</li><li>1~2분 뒤 <b>https://사용자이름.github.io/저장소이름/</b> 에 홈페이지가 열려요.</li></ol>
+<div class="box tip">💡 처음엔 누리집 화면으로만 해도 충분해요. 내 컴퓨터 명령어는 「전체 기본 사용법」에서 배워요.</div>
+<nav class="pager2" aria-label="앞뒤 과"><a href="open.html">← 공개 (오픈 소스) 란?</a><a href="app-words.html">GitHub 앱 안의 용어 정리 →</a></nav>
+</main>
+</body>
+</html>
