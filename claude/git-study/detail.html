@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GitHub 안 글자와 제목 자세히 풀어 보기 | Git·GitHub 공부</title>
+<meta name="description" content="Git 과 GitHub 를 왕초보 눈높이로 풀어 쓴 공부 10과: GitHub 안 글자와 제목 자세히 풀어 보기"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">📘 Git·GitHub 공부</a><a href="../github-explore.html">🐙 GitHub 탐색 노트</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 7과 / 10과</p><h1>🔍 GitHub 안 글자와 제목 자세히 풀어 보기</h1>
+<p class="lead">화면에 자주 나오는 영어 문장을 <b>한 줄씩</b> 우리말로 풀었어요.</p>
+<h2>📄 저장소 첫 화면</h2>
+<div class="table-wrap"><table><thead><tr><th>화면 글자</th><th>뜻</th></tr></thead><tbody>
+<tr><td>Go to file</td><td>파일 이름으로 찾기</td></tr>
+<tr><td>Add file → Create new file / Upload files</td><td>파일 더하기 → 새로 만들기 / 올리기</td></tr>
+<tr><td>2 branches · 5 tags</td><td>가지 2개 · 이름표 5개</td></tr>
+<tr><td>This branch is 3 commits ahead of main</td><td>이 가지가 main 보다 저장 3번 앞서 있어요</td></tr>
+<tr><td>Latest commit · 2 hours ago</td><td>마지막 저장 · 2시간 전</td></tr>
+<tr><td>No description, website, or topics provided.</td><td>설명, 홈페이지, 주제가 아직 없어요</td></tr>
+<tr><td>Contributors</td><td>함께 고친 사람들</td></tr>
+<tr><td>Languages</td><td>쓰인 컴퓨터 언어 (HTML, Python 등)</td></tr>
+</tbody></table></div>
+<h2>✏️ 파일 고칠 때</h2>
+<div class="table-wrap"><table><thead><tr><th>화면 글자</th><th>뜻</th></tr></thead><tbody>
+<tr><td>Edit this file</td><td>이 파일 고치기</td></tr>
+<tr><td>Preview</td><td>미리 보기</td></tr>
+<tr><td>Commit message</td><td>저장 설명 한 줄</td></tr>
+<tr><td>Commit directly to the main branch</td><td>본 줄기(main)에 바로 저장</td></tr>
+<tr><td>Create a new branch for this commit and start a pull request</td><td>새 가지에 저장하고 합치기 요청서 만들기</td></tr>
+</tbody></table></div>
+<h2>🔀 합치기 요청서 (Pull request)</h2>
+<div class="table-wrap"><table><thead><tr><th>화면 글자</th><th>뜻</th></tr></thead><tbody>
+<tr><td>Open · Merged · Closed</td><td>진행 중 · 합쳐짐 · 닫힘</td></tr>
+<tr><td>Files changed</td><td>바뀐 파일 보기</td></tr>
+<tr><td>This branch has no conflicts with the base branch</td><td>본 줄기와 부딪히는 곳이 없어요 (합쳐도 돼요)</td></tr>
+<tr><td>This branch has conflicts that must be resolved</td><td>같은 줄을 둘이 고쳐서 부딪혔어요. 하나를 골라야 해요</td></tr>
+<tr><td>All checks have passed</td><td>모든 검사 통과 (초록 ✓)</td></tr>
+<tr><td>Merge pull request → Confirm merge</td><td>합치기 → 정말 합치기</td></tr>
+<tr><td>Delete branch</td><td>다 쓴 가지 지우기</td></tr>
+</tbody></table></div>
+<h2>⚙️ 설정 (Settings)</h2>
+<div class="table-wrap"><table><thead><tr><th>화면 글자</th><th>뜻</th></tr></thead><tbody>
+<tr><td>Rename</td><td>저장소 이름 바꾸기</td></tr>
+<tr><td>Change repository visibility</td><td>공개·비공개 바꾸기</td></tr>
+<tr><td>Collaborators</td><td>함께 고칠 사람 초대</td></tr>
+<tr><td>Pages</td><td>무료 홈페이지 설정</td></tr>
+<tr><td>Secrets and variables</td><td>비밀 열쇠 보관함 (비밀번호는 여기에만)</td></tr>
+<tr><td>Danger Zone</td><td>위험 구역: 저장소 지우기, 주인 넘기기. 조심!</td></tr>
+</tbody></table></div>
+<div class="box warn">⚠️ <b>Danger Zone</b>(빨간 칸)의 단추는 되돌릴 수 없는 일이에요. 누르기 전에 꼭 한 번 더 확인하세요.</div>
+<nav class="pager2" aria-label="앞뒤 과"><a href="click-tour.html">← GitHub 안을 하나씩 눌러 보면?</a><a href="basic.html">전체 기본 사용법 →</a></nav>
+</main>
+</body>
+</html>
