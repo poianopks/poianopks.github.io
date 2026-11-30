@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>고수 사용법 | Cloudflare 공부</title>
+<meta name="description" content="Cloudflare 를 왕초보 눈높이로 풀어 쓴 공부 11과: 고수 사용법"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">☁️ Cloudflare 공부</a><a href="../claude-study/index.html">✳️ Claude 공부</a><a href="../git-study/index.html">📘 Git 공부</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 10과 / 11과</p><h1>🔴 고수 사용법</h1>
+<p class="lead">아래는 <b>고수용</b>이에요. "이런 것도 되는구나" 하고 보세요.</p>
+<dl class="words"><dt>Workers</dt><dd>세계 곳곳 창고에서 도는 작은 프로그램. 예: 문의 폼 받기, 간단한 계산기.</dd><dt>R2</dt><dd>큰 파일 창고. 25MB 넘는 영상은 Pages 대신 여기에 두기도 해요.</dd><dt>D1 · KV</dt><dd>작은 자료 창고(데이터베이스). 방명록, 조회수 같은 것.</dd><dt>Access (Zero Trust)</dt><dd>정한 이메일로 로그인한 사람만 들어오게 사이트를 잠가요.</dd><dt>Turnstile</dt><dd>"로봇이 아니에요" 확인 상자. 문의 폼 스팸 막기.</dd><dt>wrangler</dt><dd>까만 명령 창에서 Cloudflare 일을 하는 도구. 예: <code>npx wrangler pages deploy</code></dd><dt>API 토큰</dt><dd>프로그램이 대신 일하게 주는 열쇠. 꼭 필요한 권한만, 파일에 적지 말기.</dd></dl>
+<h2>⏪ 되돌리기 (Rollback)</h2>
+<p>잘못 올렸으면 Pages 프로젝트 → <b>Deployments</b> → 잘 되던 옛 판 → <b>Rollback</b>. 바로 그 판으로 돌아가요. 그다음 GitHub 도 고쳐 두세요.</p>
+<h2>🔐 안전 수칙</h2>
+<ol class="steps"><li>계정에 2단계 인증 켜기.</li><li>API 토큰은 필요한 것만, 기간을 정해서.</li><li>DNS 지우기, 도메인 옮기기, 결제는 주인이 마지막 확인.</li><li>비상용 옛 프로젝트는 함부로 지우지 않기.</li></ol>
+<div class="box tip">💡 Cloudflare 화면과 메뉴 이름은 자주 바뀌어요. 이 공부는 2026년 11월 모습을 기준으로 했어요. 조금 달라도 비슷한 자리에 있어요.</div>
+<nav class="pager2" aria-label="앞뒤 과"><a href="middle.html">← 중급 사용법</a><a href="pages.html">덤: Cloudflare Pages 란? →</a></nav>
+</main>
+</body>
+</html>
