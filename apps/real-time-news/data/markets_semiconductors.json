@@ -6,17 +6,17 @@
       "nameKo": "삼성전자",
       "role": "DRAM/NAND/파운드리",
       "currency": "KRW",
-      "price": 188200,
-      "change": 9100,
-      "changePercent": 5.0809603,
-      "volume": "10.15M",
+      "price": 191700,
+      "change": 12600,
+      "changePercent": 7.035176,
+      "volume": "32.95M",
       "week52High": 374500,
       "week52Low": 99900,
-      "distFromHigh": -49.74632843791723,
-      "priceToBook": 2.02,
+      "distFromHigh": -48.81174899866489,
+      "priceToBook": 2.06,
       "bps": 92903,
-      "trailingPE": 5.9,
-      "forwardPE": 4.13,
+      "trailingPE": 6.01,
+      "forwardPE": 4.2,
       "eps": 31809,
       "cnsEps": 45515
     },
@@ -26,17 +26,17 @@
       "nameKo": "SK하이닉스",
       "role": "DRAM/HBM",
       "currency": "KRW",
-      "price": 1201000,
-      "change": 91000,
-      "changePercent": 8.190819,
-      "volume": "2.75M",
+      "price": 1237000,
+      "change": 127000,
+      "changePercent": 11.441442,
+      "volume": "9.49M",
       "week52High": 2987000,
       "week52Low": 525000,
-      "distFromHigh": -59.7924338801473,
-      "priceToBook": 2.77,
+      "distFromHigh": -58.587211248744566,
+      "priceToBook": 2.88,
       "bps": 433826,
-      "trailingPE": 4.59,
-      "forwardPE": 3.39,
+      "trailingPE": 4.77,
+      "forwardPE": 3.53,
       "eps": 261625,
       "cnsEps": 354118
     },
@@ -234,19 +234,19 @@
   ],
   "cyclePosition": "하락",
   "cycleSignal": "red",
-  "cycleSummary": "반도체 섹터가 52주 고점 대비 평균 43.1% 하회 중입니다. 싸이클 하락 국면 — 저가 매수 타이밍인지 추가 데이터 확인 필요.",
+  "cycleSummary": "반도체 섹터가 52주 고점 대비 평균 42.9% 하회 중입니다. 싸이클 하락 국면 — 저가 매수 타이밍인지 추가 데이터 확인 필요.",
   "signals": [
     {
       "label": "섹터 평균 등락",
-      "value": "+4.54%",
+      "value": "+4.91%",
       "signal": "green",
-      "description": "12종목 평균 +4.54% — 섹터 전반 강세, 싸이클 모멘텀 확인"
+      "description": "12종목 평균 +4.91% — 섹터 전반 강세, 싸이클 모멘텀 확인"
     },
     {
       "label": "52주 고점 거리",
-      "value": "평균 -43.06%",
+      "value": "평균 -42.91%",
       "signal": "green",
-      "description": "고점 43.1% 하회 — 저가 구간 진입 가능성"
+      "description": "고점 42.9% 하회 — 저가 구간 진입 가능성"
     },
     {
       "label": "상승 종목 수",
@@ -273,7 +273,7 @@
       "description": "마이크론 +7.60% 강세 — 메모리 가격 상승·재고 정상화 기대"
     }
   ],
-  "updatedAt": "2026-11-30T04:31:38.208Z",
-  "marketStatus": "장개장중",
-  "isRealtime": true
+  "updatedAt": "2026-11-30T13:28:00.611Z",
+  "marketStatus": "장마감",
+  "isRealtime": false
 }
