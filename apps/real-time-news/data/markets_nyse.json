@@ -4,8 +4,8 @@
       "name": "다우존스",
       "symbol": "^DJI",
       "value": 50774.94,
-      "change": 591.9922,
-      "changePercent": 1.179668,
+      "change": 592.04297,
+      "changePercent": 1.1797704,
       "previousClose": 50182.9
     },
     {
@@ -20,16 +20,16 @@
       "name": "나스닥",
       "symbol": "^IXIC",
       "value": 24129.5,
-      "change": 543.69727,
-      "changePercent": 2.3051887,
-      "previousClose": 23585.803
+      "change": 543.6992,
+      "changePercent": 2.3051972,
+      "previousClose": 23585.8
     },
     {
       "name": "러셀 2000",
       "symbol": "^RUT",
       "value": 2750.297,
-      "change": 46.236084,
-      "changePercent": 1.7098757,
+      "change": 46.23706,
+      "changePercent": 1.7099125,
       "previousClose": 2704.06
     },
     {
@@ -46,24 +46,24 @@
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "price": 400,
-      "change": 19.86,
-      "changePercent": 5.22439,
+      "change": 19.859985,
+      "changePercent": 5.224387,
       "volume": "26.63M"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
       "price": 254.12,
-      "change": 9.69,
-      "changePercent": 3.96433,
+      "change": 9.690002,
+      "changePercent": 3.9643261,
       "volume": "27.26M"
     },
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
       "price": 628.96,
-      "change": 19.07,
-      "changePercent": 3.12679,
+      "change": 19.070007,
+      "changePercent": 3.1267946,
       "volume": "11.14M"
     },
     {
@@ -112,20 +112,20 @@
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
       "price": 492.85,
-      "change": 2.92001,
-      "changePercent": 0.596006,
+      "change": 2.9200134,
+      "changePercent": 0.5960063,
       "volume": "12.49M"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
       "price": 274.96,
-      "change": 1.85999,
-      "changePercent": 0.681064,
+      "change": 1.8599854,
+      "changePercent": 0.68106383,
       "volume": "22.62M"
     }
   ],
-  "updatedAt": "2026-11-28T08:07:29.368Z",
+  "updatedAt": "2026-11-30T04:31:29.060Z",
   "marketStatus": "장마감",
   "isRealtime": false
 }
