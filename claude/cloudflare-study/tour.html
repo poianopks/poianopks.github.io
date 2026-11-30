@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cloudflare 안을 하나씩 눌러 보면? | Cloudflare 공부</title>
+<meta name="description" content="Cloudflare 를 왕초보 눈높이로 풀어 쓴 공부 11과: Cloudflare 안을 하나씩 눌러 보면?"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">☁️ Cloudflare 공부</a><a href="../claude-study/index.html">✳️ Claude 공부</a><a href="../git-study/index.html">📘 Git 공부</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 6과 / 11과</p><h1>👆 Cloudflare 안을 하나씩 눌러 보면?</h1>
+<p class="lead">Cloudflare 대시보드를 간단히 그렸어요. 아래 빨간 번호를 <b>눌러 보세요</b>.</p>
+<svg class="fig" viewBox="0 0 640 400" role="img" aria-label="Cloudflare 대시보드 화면을 간단히 그린 그림. 번호가 붙어 있어요">
+<rect width="640" height="400" rx="16" fill="#fff" stroke="#3d2a1e" stroke-width="3"/>
+<rect width="640" height="46" rx="16" fill="#1d1f20"/><rect y="30" width="640" height="16" fill="#1d1f20"/>
+<text x="18" y="30" fill="#f38020" font-size="18" font-weight="900">☁ CLOUDFLARE</text><text x="430" y="30" fill="#fff" font-size="14">🔍 찾기   👤 내 계정 ▾</text>
+<rect x="0" y="46" width="170" height="354" fill="#f4f4f4"/>
+<g font-size="14" fill="#1d1f20" font-weight="700"><text x="16" y="80">🏠 Account home</text><text x="16" y="112">🌐 Domains</text><text x="16" y="144">⚡ Workers &amp; Pages</text><text x="16" y="176">🗄 R2 저장소</text><text x="16" y="208">🛡 Zero Trust</text></g>
+<text x="190" y="80" font-size="17" font-weight="900" fill="#1d1f20">flowers1.co.kr   ● Active</text>
+<g font-size="14" fill="#1d1f20"><text x="190" y="112">Overview</text><text x="270" y="112">DNS</text><text x="315" y="112">SSL/TLS</text><text x="385" y="112">Security</text><text x="455" y="112">Caching</text><text x="525" y="112">Rules</text></g>
+<rect x="190" y="130" width="430" height="120" rx="8" fill="#fafafa" stroke="#ddd"/>
+<g font-size="13" fill="#1d1f20"><text x="204" y="156" font-weight="800">Type   Name   Content                 Proxy</text><text x="204" y="186">CNAME  @      flowers1-site.pages.dev</text><text x="204" y="216">CNAME  www    flowers1-site.pages.dev</text><text x="204" y="242">A      mail   110.45.x.x</text></g>
+<g><path d="M560 178 a12 9 0 0 1 24 0 h6 a7 7 0 0 1 0 12 h-34 a7 7 0 0 1 4 -12z" fill="#f38020"/><path d="M560 208 a12 9 0 0 1 24 0 h6 a7 7 0 0 1 0 12 h-34 a7 7 0 0 1 4 -12z" fill="#f38020"/><path d="M560 234 a12 9 0 0 1 24 0 h6 a7 7 0 0 1 0 12 h-34 a7 7 0 0 1 4 -12z" fill="#aaa"/></g>
+<rect x="190" y="270" width="200" height="40" rx="8" fill="#f38020"/><text x="290" y="296" text-anchor="middle" font-size="15" fill="#fff" font-weight="800">＋ Add record</text>
+<rect x="410" y="270" width="210" height="40" rx="8" fill="#fff" stroke="#c33"/><text x="515" y="296" text-anchor="middle" font-size="15" fill="#c33" font-weight="800">Purge Everything</text>
+<text x="190" y="345" font-size="13" fill="#555">📊 지난 24시간 방문 1,234 · 막은 공격 12</text>
+<g font-weight="900" font-size="15" fill="#fff">
+<circle cx="160" cy="80" r="12" fill="#c62828"/><text x="160" y="85" text-anchor="middle">1</text>
+<circle cx="160" cy="144" r="12" fill="#c62828"/><text x="160" y="149" text-anchor="middle">2</text>
+<circle cx="420" cy="74" r="12" fill="#c62828"/><text x="420" y="79" text-anchor="middle">3</text>
+<circle cx="625" cy="106" r="12" fill="#c62828"/><text x="625" y="111" text-anchor="middle">4</text>
+<circle cx="200" cy="140" r="12" fill="#c62828"/><text x="200" y="145" text-anchor="middle">5</text>
+<circle cx="612" cy="168" r="12" fill="#c62828"/><text x="612" y="173" text-anchor="middle">6</text>
+<circle cx="200" cy="268" r="12" fill="#c62828"/><text x="200" y="273" text-anchor="middle">7</text>
+<circle cx="612" cy="268" r="12" fill="#c62828"/><text x="612" y="273" text-anchor="middle">8</text>
+<circle cx="180" cy="340" r="12" fill="#c62828"/><text x="180" y="345" text-anchor="middle">9</text></g></svg>
+<details class="click"><summary>① Account home</summary><div>내 도메인 카드들이 나와요. 하나를 누르면 그 도메인 관리 화면으로 들어가요.</div></details><details class="click"><summary>② Workers &amp; Pages</summary><div>내 Pages 프로젝트 목록 (예: flowers1-site, pianopks-studio-git). 하나를 누르면 <b>Deployments</b> (올린 기록), <b>Custom domains</b> (붙인 주소), <b>Settings</b> 가 나와요.</div></details><details class="click"><summary>③ 도메인 이름 · ● Active</summary><div>초록 Active 는 "잘 연결됨". Pending 이면 아직 네임서버 바꾸기를 기다리는 중이에요.</div></details><details class="click"><summary>④ 위쪽 칸 (Overview, DNS, SSL/TLS, Security, Caching, Rules)</summary><div>누르는 칸마다 그 설정 화면이 나와요. 5과 「용어 정리」를 보세요.</div></details><details class="click"><summary>⑤ DNS 표</summary><div>줄마다 이름과 보낼 곳이 적혀 있어요. 줄 오른쪽 <b>Edit</b> 로 고치고, 휴지통으로 지워요. 지우면 그 주소가 안 열리니 조심!</div></details><details class="click"><summary>⑥ 구름 아이콘 🟠 / ⚪</summary><div>눌러서 주황(Proxied) ↔ 회색(DNS only)을 바꿔요. 홈페이지는 주황, 메일·FTP 는 회색이 보통이에요.</div></details><details class="click"><summary>⑦ ＋ Add record</summary><div>새 주소 줄 만들기 창이 열려요. Type, Name, Content 를 고르고 Save.</div></details><details class="click"><summary>⑧ Purge Everything (Caching 안)</summary><div>세계 창고의 옛 복사본을 모두 비워요. 고쳤는데 옛 화면이 보일 때 써요. 확인 창에서 한 번 더 눌러야 해요.</div></details><details class="click"><summary>⑨ 방문·공격 숫자</summary><div>누르면 Analytics 그래프가 크게 나와요. 나라별 방문, 막은 공격 수를 볼 수 있어요.</div></details>
+<div class="box tip">💡 Cloudflare 화면과 메뉴 이름은 자주 바뀌어요. 이 공부는 2026년 11월 모습을 기준으로 했어요. 조금 달라도 비슷한 자리에 있어요.</div>
+<nav class="pager2" aria-label="앞뒤 과"><a href="words.html">← Cloudflare 대시보드 안의 용어 정리</a><a href="detail.html">Cloudflare 안 글자와 제목 자세히 풀어 보기 →</a></nav>
+</main>
+</body>
+</html>

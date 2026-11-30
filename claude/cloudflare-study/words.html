@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cloudflare 대시보드 안의 용어 정리 | Cloudflare 공부</title>
+<meta name="description" content="Cloudflare 를 왕초보 눈높이로 풀어 쓴 공부 11과: Cloudflare 대시보드 안의 용어 정리"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">☁️ Cloudflare 공부</a><a href="../claude-study/index.html">✳️ Claude 공부</a><a href="../git-study/index.html">📘 Git 공부</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 5과 / 11과</p><h1>📖 Cloudflare 대시보드 안의 용어 정리</h1>
+<p class="lead">대시보드는 영어로 되어 있어요. 자주 보는 낱말만 알면 돼요.</p>
+<h2>🗂 왼쪽 메뉴 (계정)</h2>
+<dl class="words"><dt>Account home</dt><dd>내 계정 첫 화면. 내 도메인 목록이 보여요.</dd><dt>Domains (Websites)</dt><dd>내 홈페이지 주소 목록.</dd><dt>Workers &amp; Pages</dt><dd>홈페이지(Pages)와 작은 프로그램(Workers)을 만드는 곳.</dd><dt>R2</dt><dd>사진·영상 같은 큰 파일 창고.</dd><dt>Zero Trust</dt><dd>로그인한 사람만 들어오게 잠그는 기능 모음.</dd><dt>Registrar</dt><dd>Cloudflare 에서 도메인 사고 연장하기.</dd></dl>
+<h2>🌐 도메인 안 메뉴</h2>
+<dl class="words"><dt>Overview</dt><dd>요약: 상태(Active), 네임서버, 방문 수.</dd><dt>DNS</dt><dd>주소록. 이름(@, www, mail)과 어디로 보낼지 적는 표.</dd><dt>SSL/TLS</dt><dd>자물쇠 설정. 보통 <b>Full (strict)</b> 을 써요.</dd><dt>Security</dt><dd>공격 막기, 로봇 확인 설정.</dd><dt>Caching</dt><dd>창고(복사본) 설정. <b>Purge</b> 는 창고 비우기.</dd><dt>Rules</dt><dd>"이 주소로 오면 저기로 보내기" 같은 규칙.</dd><dt>Analytics</dt><dd>방문자 수, 막은 공격 그래프.</dd></dl>
+<h2>📝 DNS 표 낱말</h2>
+<dl class="words"><dt>A</dt><dd>이름 → 숫자 주소 (예: mail → 110.45.x.x)</dd><dt>CNAME</dt><dd>이름 → 다른 이름 (예: www → flowers1-site.pages.dev)</dd><dt>MX</dt><dd>메일이 갈 곳</dd><dt>TXT</dt><dd>확인용 글자 (구글 소유 확인 등)</dd><dt>Proxied 🟠</dt><dd>주황 구름: Cloudflare 가 앞에서 지켜 줘요.</dd><dt>DNS only ⚪</dt><dd>회색 구름: 주소만 알려 주고 지키지는 않아요. 메일·FTP 는 보통 회색.</dd></dl>
+<div class="box tip">💡 Cloudflare 화면과 메뉴 이름은 자주 바뀌어요. 이 공부는 2026년 11월 모습을 기준으로 했어요. 조금 달라도 비슷한 자리에 있어요.</div>
+<nav class="pager2" aria-label="앞뒤 과"><a href="howto.html">← Cloudflare 사용법 (처음 따라 하기)</a><a href="tour.html">Cloudflare 안을 하나씩 눌러 보면? →</a></nav>
+</main>
+</body>
+</html>

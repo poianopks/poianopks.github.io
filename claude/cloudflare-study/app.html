@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cloudflare 앱이란? | Cloudflare 공부</title>
+<meta name="description" content="Cloudflare 를 왕초보 눈높이로 풀어 쓴 공부 11과: Cloudflare 앱이란?"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">☁️ Cloudflare 공부</a><a href="../claude-study/index.html">✳️ Claude 공부</a><a href="../git-study/index.html">📘 Git 공부</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 2과 / 11과</p><h1>📱 Cloudflare 앱이란?</h1>
+<p class="lead">"Cloudflare 앱" 이라고 하면 두 가지가 있어요. <b>홈페이지 관리 화면(대시보드)</b>과 <b>휴대폰용 1.1.1.1 앱</b>이에요.</p>
+<h2>🖥 대시보드 (dash.cloudflare.com)</h2>
+<p>홈페이지 주인이 쓰는 <b>관리실</b>이에요. 인터넷 창(크롬)에서 로그인해서 써요. 주소록(DNS), 자물쇠(SSL), 홈페이지(Pages)를 여기서 관리해요.</p>
+<h2>📱 1.1.1.1 앱 (휴대폰)</h2>
+<p>앱스토어·플레이스토어에서 「1.1.1.1」을 받는 <b>무료 앱</b>이에요. 인터넷 주소 찾기를 더 빠르고 안전하게 해 줘요. 카페 와이파이처럼 남과 함께 쓰는 인터넷에서 좋아요.</p>
+<dl class="words"><dt>1.1.1.1</dt><dd>Cloudflare 가 만든 빠른 공용 주소록(DNS)이에요. 숫자가 외우기 쉬워요.</dd><dt>WARP</dt><dd>1.1.1.1 앱 안의 스위치. 켜면 내 인터넷 길을 더 안전하게 감싸 줘요.</dd></dl>
+<div class="box tip">💡 선생님 사이트 관리는 <b>대시보드</b>, 휴대폰 인터넷 안전은 <b>1.1.1.1 앱</b>이에요. 서로 다른 일을 해요.</div>
+<nav class="pager2" aria-label="앞뒤 과"><a href="about.html">← Cloudflare 란?</a><a href="open.html">공개란? (Cloudflare 에서 공개·비공개) →</a></nav>
+</main>
+</body>
+</html>

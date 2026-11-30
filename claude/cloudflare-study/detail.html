@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cloudflare 안 글자와 제목 자세히 풀어 보기 | Cloudflare 공부</title>
+<meta name="description" content="Cloudflare 를 왕초보 눈높이로 풀어 쓴 공부 11과: Cloudflare 안 글자와 제목 자세히 풀어 보기"/>
+<style>
+body{margin:0;background:#fffdf7;color:#111;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:20px;line-height:1.8;word-break:keep-all}
+header.top{background:#14213d;color:#fff;padding:12px 16px}header.top a{color:#fff;font-weight:800;text-decoration:none;margin-right:14px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}h1{font-size:1.6rem;line-height:1.4}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding:8px 12px;background:#f3efe3;border-left:10px solid #14213d;border-radius:10px}
+.lead{font-size:1.1rem;font-weight:700}.small{font-size:.9rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px;background:#fff;font-size:.95rem}th,td{border:2px solid #333;padding:8px 10px;text-align:left;vertical-align:top}th{background:#14213d;color:#fff}
+a{color:#0b4fa3}
+.fig{display:block;width:100%;height:auto;margin:14px 0}
+.box.tip{border:3px solid #8a5a00;background:#fff3d1;border-radius:16px;padding:12px 16px;margin:16px 0}
+.box.warn{border:3px solid #a3141b;background:#fde8e8;border-radius:16px;padding:12px 16px;margin:16px 0}
+details.click{border:3px solid #14213d;border-radius:14px;margin:10px 0;background:#fff;overflow:hidden}
+details.click summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;background:#eef3ff}
+details.click summary::-webkit-details-marker{display:none}
+details.click summary::before{content:"👆 ";}
+details.click[open] summary{background:#ffd166}
+details.click div{padding:12px 16px}
+pre{background:#14213d;color:#fff;padding:12px 14px;border-radius:12px;overflow-x:auto;font-size:.95em;line-height:1.5}
+code{background:#eef0f4;border-radius:6px;padding:1px 6px;font-size:.92em}
+pre code{background:none;padding:0}
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin:16px 0}
+@media(min-width:700px){.lessons{grid-template-columns:1fr 1fr}}
+.lessons a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#14213d;border:3px solid #14213d;border-radius:16px;padding:12px 14px;background:#fff;box-shadow:0 4px 0 #14213d}
+.lessons a .e{font-size:2rem;flex:none}.lessons a b{display:block;font-size:1.1em}.lessons a small{display:block;color:#444;font-size:.85em}
+.lessons a .n{flex:none;font-weight:900;background:#14213d;color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.85em}
+.pager2{display:flex;justify-content:space-between;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.pager2 a{border:3px solid #14213d;border-radius:12px;padding:8px 14px;text-decoration:none;font-weight:800;color:#14213d;background:#fff}
+dl.words dt{font-weight:800;margin-top:12px}dl.words dd{margin:4px 0 0;padding:8px 12px;border-left:6px solid #ffd166;background:#fffaf0;border-radius:6px}
+ol.steps li{margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">☁️ Cloudflare 공부</a><a href="../claude-study/index.html">✳️ Claude 공부</a><a href="../git-study/index.html">📘 Git 공부</a><a href="../index.html">📚 음악 공부방</a></header>
+<main>
+<p class="small"><a href="index.html">← 목차</a> · 7과 / 11과</p><h1>🔍 Cloudflare 안 글자와 제목 자세히 풀어 보기</h1>
+<p class="lead">대시보드에 나오는 영어 문장을 우리말로 풀었어요.</p>
+<h2>🌐 도메인 상태</h2>
+<div class="table-wrap"><table><thead><tr><th>화면 글자</th><th>뜻</th></tr></thead><tbody>
+<tr><td>Active</td><td>잘 연결되어 쓰는 중</td></tr>
+<tr><td>Pending Nameserver Update</td><td>네임서버 바꾸기를 기다리는 중</td></tr>
+<tr><td>Your nameservers have been updated</td><td>네임서버가 바뀌었어요</td></tr>
+<tr><td>Free plan</td><td>무료 요금제</td></tr>
+</tbody></table></div>
+<h2>⚡ Pages 올리기</h2>
+<div class="table-wrap"><table><thead><tr><th>화면 글자</th><th>뜻</th></tr></thead><tbody>
+<tr><td>Production</td><td>실제 홈페이지 (main)</td></tr>
+<tr><td>Preview</td><td>미리보기 (다른 가지)</td></tr>
+<tr><td>Success · Failed</td><td>올리기 성공 · 실패</td></tr>
+<tr><td>Build command / Build output directory</td><td>만드는 명령 / 결과 폴더 (그냥 파일 홈페이지는 비우거나 /)</td></tr>
+<tr><td>Retry deployment</td><td>다시 올리기</td></tr>
+<tr><td>Rollback to this deployment</td><td>이 옛 판으로 되돌리기</td></tr>
+</tbody></table></div>
+<h2>🔒 SSL 자물쇠 설정</h2>
+<div class="table-wrap"><table><thead><tr><th>화면 글자</th><th>뜻</th></tr></thead><tbody>
+<tr><td>Off</td><td>자물쇠 없음 (쓰지 마세요)</td></tr>
+<tr><td>Flexible</td><td>손님 쪽만 잠금</td></tr>
+<tr><td>Full</td><td>양쪽 다 잠금</td></tr>
+<tr><td>Full (strict)</td><td>양쪽 다 잠그고 열쇠까지 확인 (가장 안전)</td></tr>
+<tr><td>Always Use HTTPS</td><td>항상 자물쇠 주소(https)로 보내기</td></tr>
+</tbody></table></div>
+<h2>🚧 오류 화면</h2>
+<div class="table-wrap"><table><thead><tr><th>화면 글자</th><th>뜻</th></tr></thead><tbody>
+<tr><td>Error 522 · Connection timed out</td><td>뒤쪽 서버가 대답을 안 해요</td></tr>
+<tr><td>Error 526 · Invalid SSL certificate</td><td>뒤쪽 서버 자물쇠가 잘못됐어요</td></tr>
+<tr><td>404 Not Found</td><td>그 주소에 파일이 없어요</td></tr>
+<tr><td>Checking your browser / Verify you are human</td><td>사람인지 확인 중 (로봇 막기)</td></tr>
+</tbody></table></div>
+<div class="box tip">💡 Cloudflare 화면과 메뉴 이름은 자주 바뀌어요. 이 공부는 2026년 11월 모습을 기준으로 했어요. 조금 달라도 비슷한 자리에 있어요.</div>
+<nav class="pager2" aria-label="앞뒤 과"><a href="tour.html">← Cloudflare 안을 하나씩 눌러 보면?</a><a href="basic.html">전체 기본 사용법 →</a></nav>
+</main>
+</body>
+</html>
