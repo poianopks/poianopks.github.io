@@ -1,96 +1,266 @@
 [
   {
-    "id": "CNBC-3-2026-11-30T19:51:29.000Z",
+    "id": "CNBC-4-2026-12-01T11:53:11.000Z",
+    "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+    "description": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
+    "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T11:53:11.000Z"
+  },
+  {
+    "id": "MarketWatch-0-2026-12-01T11:39:00.000Z",
+    "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
+    "description": "BCA’s Arthur Budaghyan has been bearish for a while, but now sees a rising number of risks such as potential overinvestment in AI capex that’s starting to show up in credit markets.",
+    "url": "https://www.marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T11:39:00.000Z"
+  },
+  {
+    "id": "CNBC-17-2026-12-01T11:23:18.000Z",
+    "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+    "description": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+    "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T11:23:18.000Z"
+  },
+  {
+    "id": "MarketWatch-1-2026-12-01T11:15:00.000Z",
+    "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+    "description": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+    "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T11:15:00.000Z"
+  },
+  {
+    "id": "MarketWatch-2-2026-12-01T11:11:00.000Z",
+    "title": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
+    "description": "Saxo Bank included J.D. Vance becoming president, Nvidia plunging 65% and a major economy shifting toward banning human drivers as predictions for next year.",
+    "url": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T11:11:00.000Z"
+  },
+  {
+    "id": "CNBC-6-2026-12-01T11:08:58.000Z",
+    "title": "NATO member Estonia closes road border with Russia, says other countries may follow",
+    "description": "Estonia Prime Minister Kristen Michal said he sees little prospect of the border reopening soon and suggested other countries could follow Estonia’s lead.",
+    "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T11:08:58.000Z"
+  },
+  {
+    "id": "CNBC-2-2026-12-01T11:00:01.000Z",
+    "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
+    "description": "Lawmakers worry an affair the Nvidia CEO had may have jeopardized U.S. national security and artificial intelligence dominance.",
+    "url": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T11:00:01.000Z"
+  },
+  {
+    "id": "MarketWatch-3-2026-12-01T10:50:00.000Z",
+    "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+    "description": "As the market rallies, the central bank is more likely to focus on the U.S. inflation problem",
+    "url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T10:50:00.000Z"
+  },
+  {
+    "id": "MarketWatch-5-2026-12-01T10:03:00.000Z",
+    "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
+    "description": "Actor Hugh Jackman has sold the New York City apartment he once shared with his ex-wife, Deborra-Lee Furness—months after they put the property back on the market with a trimmed price tag.",
+    "url": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T10:03:00.000Z"
+  },
+  {
+    "id": "CNBC-7-2026-12-01T09:32:00.000Z",
+    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+    "description": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+    "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T09:32:00.000Z"
+  },
+  {
+    "id": "CNBC-5-2026-12-01T08:33:20.000Z",
+    "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+    "description": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
+    "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T08:33:20.000Z"
+  },
+  {
+    "id": "CNBC-1-2026-12-01T08:30:14.000Z",
+    "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+    "description": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+    "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T08:30:14.000Z"
+  },
+  {
+    "id": "CNBC-14-2026-12-01T08:27:32.000Z",
+    "title": "South Korea exports more than double in November as chip shipments surge 265%",
+    "description": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+    "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T08:27:32.000Z"
+  },
+  {
+    "id": "CNBC-12-2026-12-01T06:00:01.000Z",
+    "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+    "description": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies.",
+    "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T06:00:01.000Z"
+  },
+  {
+    "id": "CNBC-3-2026-12-01T05:50:51.000Z",
+    "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+    "description": "An \"incompatibility\" between network routers caused the Nov. 13 U.S. air traffic shutdown, L3Harris Technologies said.",
+    "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T05:50:51.000Z"
+  },
+  {
+    "id": "CNBC-16-2026-12-01T05:07:54.000Z",
+    "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+    "description": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
+    "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T05:07:54.000Z"
+  },
+  {
+    "id": "CNBC-11-2026-12-01T04:06:48.000Z",
+    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+    "description": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
+    "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T04:06:48.000Z"
+  },
+  {
+    "id": "CNBC-8-2026-12-01T02:56:04.000Z",
+    "title": "China restricts exports of humanoid robots — and underlying tech",
+    "description": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+    "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-01T02:56:04.000Z"
+  },
+  {
+    "id": "CNBC-9-2026-11-30T23:27:29.000Z",
+    "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+    "description": "The rebound in Anthropic shares changes everything for the AI trade, CNBC's Jim Cramer said Monday.",
+    "url": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-11-30T23:27:29.000Z"
+  },
+  {
+    "id": "MarketWatch-6-2026-11-30T22:30:00.000Z",
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "description": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+    "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-11-30T22:30:00.000Z"
+  },
+  {
+    "id": "MarketWatch-7-2026-11-30T22:29:00.000Z",
+    "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+    "description": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+    "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-11-30T22:29:00.000Z"
+  },
+  {
+    "id": "MarketWatch-8-2026-11-30T22:08:00.000Z",
+    "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+    "description": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+    "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-11-30T22:08:00.000Z"
+  },
+  {
+    "id": "CNBC-10-2026-11-30T22:00:35.000Z",
     "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
     "description": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
     "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-11-30T19:51:29.000Z"
+    "publishedAt": "2026-11-30T22:00:35.000Z"
   },
   {
-    "id": "CNBC-0-2026-11-30T19:31:33.000Z",
-    "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-    "description": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
-    "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+    "id": "MarketWatch-9-2026-11-30T22:00:00.000Z",
+    "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+    "description": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+    "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
     "imageUrl": null,
-    "source": "CNBC",
+    "source": "MarketWatch",
     "category": "글로벌",
-    "publishedAt": "2026-11-30T19:31:33.000Z"
+    "publishedAt": "2026-11-30T22:00:00.000Z"
   },
   {
-    "id": "CNBC-16-2026-11-30T19:25:53.000Z",
-    "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
-    "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-    "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-11-30T19:25:53.000Z"
-  },
-  {
-    "id": "CNBC-13-2026-11-30T19:25:19.000Z",
-    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-    "description": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
-    "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-11-30T19:25:19.000Z"
-  },
-  {
-    "id": "CNBC-5-2026-11-30T18:42:50.000Z",
+    "id": "CNBC-13-2026-11-30T20:58:36.000Z",
     "title": "Netflix taps seasoned WBD execs for new film label",
     "description": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
     "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-11-30T18:42:50.000Z"
+    "publishedAt": "2026-11-30T20:58:36.000Z"
   },
   {
-    "id": "CNBC-8-2026-11-30T18:26:38.000Z",
-    "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
-    "description": "Democratic party leaders have signaled that they want to restore enhanced Obamacare subsidies. Experts said they might succeed.",
-    "url": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
+    "id": "CNBC-15-2026-11-30T20:53:28.000Z",
+    "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+    "description": "Shoppers turned out in force on Friday, a promising sign for retailers heading into the year's most important sales stretch.",
+    "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-11-30T18:26:38.000Z"
+    "publishedAt": "2026-11-30T20:53:28.000Z"
   },
   {
-    "id": "CNBC-12-2026-11-30T17:37:30.000Z",
-    "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-    "description": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
-    "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-11-30T17:37:30.000Z"
-  },
-  {
-    "id": "CNBC-14-2026-11-30T17:16:12.000Z",
-    "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-    "description": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
-    "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-11-30T17:16:12.000Z"
-  },
-  {
-    "id": "CNBC-15-2026-11-30T17:05:01.000Z",
-    "title": "Don’t make yourself indispensable at work, says expert: You’ll ‘accidentally trap yourself’",
-    "description": "Executive coach Melody Wilding, author of \"Managing Up,\" shares signs you're indispensable — and unpromotable — and how to escape the trap and get ahead.",
-    "url": "https://www.cnbc.com/make-it/2026/11/30/dont-make-yourself-indispensable-at-work-executive-coach.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-11-30T17:05:01.000Z"
-  },
-  {
-    "id": "CNBC-9-2026-11-30T15:26:52.000Z",
+    "id": "CNBC-19-2026-11-30T15:26:52.000Z",
     "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
     "description": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
     "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
@@ -98,56 +268,6 @@
     "source": "CNBC",
     "category": "글로벌",
     "publishedAt": "2026-11-30T15:26:52.000Z"
-  },
-  {
-    "id": "CNBC-11-2026-11-30T15:09:23.000Z",
-    "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-    "description": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-    "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-11-30T15:09:23.000Z"
-  },
-  {
-    "id": "CNBC-6-2026-11-30T13:39:19.000Z",
-    "title": "Bill Ackman sees a ‘bull run’ to end 2026",
-    "description": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
-    "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-11-30T13:39:19.000Z"
-  },
-  {
-    "id": "CNBC-7-2026-11-30T12:22:25.000Z",
-    "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
-    "description": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
-    "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-11-30T12:22:25.000Z"
-  },
-  {
-    "id": "CNBC-18-2026-11-30T10:58:32.000Z",
-    "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-    "description": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
-    "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-11-30T10:58:32.000Z"
-  },
-  {
-    "id": "CNBC-19-2026-11-30T07:20:26.000Z",
-    "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-    "description": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
-    "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-11-30T07:20:26.000Z"
   },
   {
     "id": "WSJ Markets-0-2025-01-27T19:26:00.000Z",
