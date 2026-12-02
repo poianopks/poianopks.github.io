@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="780" viewBox="0 0 1400 780" font-family="Malgun Gothic, 맑은 고딕, sans-serif">
+<rect width="1400" height="780" fill="#fbf8f1"></rect>
+<text x="700" y="52" text-anchor="middle" font-size="34" font-weight="bold" fill="#2b2118">워런 버핏의 96년 (1930 – 2026)</text>
+<text x="700" y="84" text-anchor="middle" font-size="17" fill="#6b5a45">오마하의 소년에서 '오마하의 현인'으로 · 성실피아노 조율사가 정리한 연표</text>
+<line x1="40" y1="400" x2="1360" y2="400" stroke="#8a6d3b" stroke-width="6" stroke-linecap="round"></line><line x1="70" y1="400" x2="70" y2="320" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="70" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="70" y="276" font-size="20" font-weight="bold" fill="#2b2118">1930</text>
+ <text x="70" y="298" font-size="15" font-weight="bold" fill="#3b2f25">오마하에서 태어남</text>
+ <text x="70" y="316" font-size="13" fill="#6b5a45">8월 30일, 대공황 시절</text></g><line x1="148.75" y1="400" x2="148.75" y2="480" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="148.75" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="148.75" y="502" font-size="20" font-weight="bold" fill="#2b2118">1941</text>
+ <text x="148.75" y="524" font-size="15" font-weight="bold" fill="#3b2f25">11살, 첫 주식</text>
+ <text x="148.75" y="543" font-size="13" fill="#6b5a45">시티즈 서비스 우선주</text></g><line x1="227.5" y1="400" x2="227.5" y2="210" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="227.5" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="227.5" y="166" font-size="20" font-weight="bold" fill="#2b2118">1951</text>
+ <text x="227.5" y="188" font-size="15" font-weight="bold" fill="#3b2f25">컬럼비아 경영대학원 졸업</text>
+ <text x="227.5" y="206" font-size="13" fill="#6b5a45">스승 벤저민 그레이엄</text></g><line x1="306.25" y1="400" x2="306.25" y2="590" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="306.25" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="306.25" y="612" font-size="20" font-weight="bold" fill="#2b2118">1956</text>
+ <text x="306.25" y="634" font-size="15" font-weight="bold" fill="#3b2f25">버핏 투자조합 시작</text>
+ <text x="306.25" y="653" font-size="13" fill="#6b5a45">가족·친구의 돈으로</text></g><line x1="385" y1="400" x2="385" y2="320" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="385" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="385" y="276" font-size="20" font-weight="bold" fill="#2f6b4f">1958</text>
+ <text x="385" y="298" font-size="15" font-weight="bold" fill="#3b2f25">오마하 집 구입</text>
+ <text x="385" y="316" font-size="13" fill="#6b5a45">31,500달러, 평생 산 집</text></g><line x1="463.75" y1="400" x2="463.75" y2="480" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="463.75" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="463.75" y="502" font-size="20" font-weight="bold" fill="#2b2118">1959</text>
+ <text x="463.75" y="524" font-size="15" font-weight="bold" fill="#3b2f25">찰리 멍거를 만남</text>
+ <text x="463.75" y="543" font-size="13" fill="#6b5a45">60여 년 우정의 시작</text></g><line x1="542.5" y1="400" x2="542.5" y2="210" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="542.5" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="542.5" y="166" font-size="20" font-weight="bold" fill="#2b2118">1965</text>
+ <text x="542.5" y="188" font-size="15" font-weight="bold" fill="#3b2f25">버크셔 해서웨이 인수</text>
+ <text x="542.5" y="206" font-size="13" fill="#6b5a45">기울던 섬유 공장</text></g><line x1="621.25" y1="400" x2="621.25" y2="590" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="621.25" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="621.25" y="612" font-size="20" font-weight="bold" fill="#2b2118">1972</text>
+ <text x="621.25" y="634" font-size="15" font-weight="bold" fill="#3b2f25">씨즈캔디 인수</text>
+ <text x="621.25" y="653" font-size="13" fill="#6b5a45">좋은 회사를 적정 가격에</text></g><line x1="700" y1="400" x2="700" y2="320" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="700" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="700" y="276" font-size="20" font-weight="bold" fill="#2b2118">1988</text>
+ <text x="700" y="298" font-size="15" font-weight="bold" fill="#3b2f25">코카콜라 대량 매수</text>
+ <text x="700" y="316" font-size="13" fill="#6b5a45">"가장 좋아하는 보유 기간은 영원"</text></g><line x1="778.75" y1="400" x2="778.75" y2="480" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="778.75" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="778.75" y="502" font-size="20" font-weight="bold" fill="#2f6b4f">2006</text>
+ <text x="778.75" y="524" font-size="15" font-weight="bold" fill="#3b2f25">애스트리드와 재혼</text>
+ <text x="778.75" y="543" font-size="13" fill="#6b5a45">76번째 생일</text></g><line x1="857.5" y1="400" x2="857.5" y2="210" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="857.5" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="857.5" y="166" font-size="20" font-weight="bold" fill="#2f6b4f">2010</text>
+ <text x="857.5" y="188" font-size="15" font-weight="bold" fill="#3b2f25">기빙 플레지</text>
+ <text x="857.5" y="206" font-size="13" fill="#6b5a45">재산 99% 이상 기부 약속</text></g><line x1="936.25" y1="400" x2="936.25" y2="590" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="936.25" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="936.25" y="612" font-size="20" font-weight="bold" fill="#2b2118">2011</text>
+ <text x="936.25" y="634" font-size="15" font-weight="bold" fill="#3b2f25">대통령 자유훈장</text>
+ <text x="936.25" y="653" font-size="13" fill="#6b5a45">미국 민간인 최고 훈장</text></g><line x1="1015" y1="400" x2="1015" y2="320" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="1015" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="1015" y="276" font-size="20" font-weight="bold" fill="#2b2118">2016</text>
+ <text x="1015" y="298" font-size="15" font-weight="bold" fill="#3b2f25">애플 투자 시작</text>
+ <text x="1015" y="316" font-size="13" fill="#6b5a45">배우고 또 배움</text></g><line x1="1093.75" y1="400" x2="1093.75" y2="480" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="1093.75" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="1093.75" y="502" font-size="20" font-weight="bold" fill="#2b2118">2023</text>
+ <text x="1093.75" y="524" font-size="15" font-weight="bold" fill="#3b2f25">찰리 멍거 별세</text>
+ <text x="1093.75" y="543" font-size="13" fill="#6b5a45">11월 28일, 99세</text></g><line x1="1172.5" y1="400" x2="1172.5" y2="210" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="1172.5" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="1172.5" y="166" font-size="20" font-weight="bold" fill="#2b2118">2025</text>
+ <text x="1172.5" y="188" font-size="15" font-weight="bold" fill="#3b2f25">CEO를 에이블에게</text>
+ <text x="1172.5" y="206" font-size="13" fill="#6b5a45">2025년 말 물러남</text></g><line x1="1251.25" y1="400" x2="1251.25" y2="590" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="1251.25" cy="400" r="9" fill="#d4af37" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="1251.25" y="612" font-size="20" font-weight="bold" fill="#2b2118">2026.9</text>
+ <text x="1251.25" y="634" font-size="15" font-weight="bold" fill="#3b2f25">이사회 의장 사임</text>
+ <text x="1251.25" y="653" font-size="13" fill="#6b5a45">9월 18일, 명예회장</text></g><line x1="1330" y1="400" x2="1330" y2="320" stroke="#c9b48a" stroke-width="2" stroke-dasharray="4 4"></line>
+ <circle cx="1330" cy="400" r="13" fill="#7a2e2e" stroke="#fff" stroke-width="3"></circle>
+ <g text-anchor="middle"><text x="1330" y="276" font-size="20" font-weight="bold" fill="#7a2e2e">2026.12</text>
+ <text x="1330" y="298" font-size="15" font-weight="bold" fill="#3b2f25">평온하게 별세</text>
+ <text x="1330" y="316" font-size="13" fill="#6b5a45">12월 1일, 96세</text></g><text x="1380" y="764" text-anchor="end" font-size="13" fill="#8a7a66">출처: 버크셔 해서웨이 발표(2026.12.1), 위키백과, SBS 등 · 그림: 성실피아노 직접 제작</text></svg>

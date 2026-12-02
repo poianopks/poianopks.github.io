@@ -227,3 +227,9 @@
 
 
 ## 2026-11-27 LG Aside: github-study/my-sites.html 맨 위(인사 상자 아래)에 「🔗 내 도메인 URL 주소 (누르면 열림)」 섹션 추가. 공개 주소 11개를 <a target=_blank> 링크로, 실제 열림/준비 중 상태(2026-11-27 직접 확인)와 함께. 다른 파일과 robots.txt 안 건드림. 이유: 선생님 요청.
+
+
+## 2026-12-02 LG Aside: /buffett-tribute/ 추가 예정 (워런 버핏 추모 움직이는 페이지)
+- 새 폴더 buffett-tribute/ : index.html(한국어 본문, SVG 애니메이션, three.js 3D 촛불·동전 탑), vendor/three.module.min.js(MIT, 자체 보관), img/(위키미디어 공용 퍼블릭 도메인·CC BY 2.0 사진 4장, 출처 표기), 직접 만든 GIF/PNG.
+- 외부 추적기·광고·외부 스크립트 없음. 경제 성격 글이라 noindex,follow 로 두고 sitemap·홈 링크는 넣지 않음 (애드센스 방침 존중). robots.txt 안 건드림.
+- 이유: 선생님 요청 (버핏 별세 2026-12-01 미국시간, 네이버 블로그 추모 글에서 「움직이는 추모 페이지」로 연결).
