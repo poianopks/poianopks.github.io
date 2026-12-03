@@ -6,19 +6,19 @@
       "nameKo": "삼성전자",
       "role": "DRAM/NAND/파운드리",
       "currency": "KRW",
-      "price": 195500,
-      "change": 2300,
-      "changePercent": 1.1904762,
-      "volume": "N/A",
+      "price": 199300,
+      "change": 3800,
+      "changePercent": 1.943734,
+      "volume": "4.41M",
       "week52High": 374500,
-      "week52Low": 0,
-      "distFromHigh": -47.79706275033378,
-      "priceToBook": 2.07,
+      "week52Low": 102700,
+      "distFromHigh": -46.78237650200267,
+      "priceToBook": 2.15,
       "bps": 92903,
-      "trailingPE": 6.04,
-      "forwardPE": 4.22,
+      "trailingPE": 6.27,
+      "forwardPE": 4.39,
       "eps": 31809,
-      "cnsEps": 45515
+      "cnsEps": 45487
     },
     {
       "symbol": "000660.KS",
@@ -26,19 +26,19 @@
       "nameKo": "SK하이닉스",
       "role": "DRAM/HBM",
       "currency": "KRW",
-      "price": 1291000,
-      "change": 31000,
-      "changePercent": 2.4603176,
-      "volume": "N/A",
+      "price": 1314000,
+      "change": 23000,
+      "changePercent": 1.7815647,
+      "volume": "829.86K",
       "week52High": 2987000,
-      "week52Low": 0,
-      "distFromHigh": -56.779377301640444,
-      "priceToBook": 2.92,
+      "week52Low": 525000,
+      "distFromHigh": -56.0093739537998,
+      "priceToBook": 3.05,
       "bps": 433826,
-      "trailingPE": 4.84,
-      "forwardPE": 3.57,
+      "trailingPE": 5.06,
+      "forwardPE": 3.74,
       "eps": 261625,
-      "cnsEps": 354118
+      "cnsEps": 353926
     },
     {
       "symbol": "NVDA",
@@ -46,15 +46,15 @@
       "nameKo": "엔비디아",
       "role": "AI GPU",
       "currency": "USD",
-      "price": 152.74,
-      "change": -3.6799927,
-      "changePercent": -2.3527863,
-      "volume": "129.19M",
+      "price": 151.72,
+      "change": -4.7,
+      "changePercent": -3.00473,
+      "volume": "201.56M",
       "week52High": 243.37,
       "week52Low": 124.5,
-      "distFromHigh": -37.23959403377573,
-      "trailingPE": 15.976987,
-      "forwardPE": 9.198279
+      "distFromHigh": -37.658708961663315,
+      "trailingPE": 15.870293,
+      "forwardPE": 9.136853
     },
     {
       "symbol": "ASML",
@@ -62,15 +62,15 @@
       "nameKo": "ASML",
       "role": "EUV 장비",
       "currency": "USD",
-      "price": 1318.7075,
-      "change": -13.79248,
-      "changePercent": -1.035081,
-      "volume": "842.73K",
+      "price": 1311.45,
+      "change": -21.05,
+      "changePercent": -1.57974,
+      "volume": "1.30M",
       "week52High": 1999.96,
       "week52Low": 1010.01,
-      "distFromHigh": -34.06330626612532,
-      "trailingPE": 31.891356,
-      "forwardPE": 20.613474
+      "distFromHigh": -34.42618852377047,
+      "trailingPE": 31.715841,
+      "forwardPE": 20.500027
     },
     {
       "symbol": "TSM",
@@ -78,15 +78,15 @@
       "nameKo": "TSMC",
       "role": "파운드리",
       "currency": "USD",
-      "price": 374.005,
-      "change": -4.3150024,
-      "changePercent": -1.1404036,
-      "volume": "5.02M",
+      "price": 370.61,
+      "change": -7.71002,
+      "changePercent": -2.03796,
+      "volume": "8.73M",
       "week52High": 487.47,
       "week52Low": 275.08,
-      "distFromHigh": -23.276304182821512,
-      "trailingPE": 23.40457,
-      "forwardPE": 15.972682
+      "distFromHigh": -23.972757297885,
+      "trailingPE": 23.192116,
+      "forwardPE": 15.827691
     },
     {
       "symbol": "MU",
@@ -94,15 +94,15 @@
       "nameKo": "마이크론",
       "role": "DRAM/NAND",
       "currency": "USD",
-      "price": 730.245,
-      "change": -1.335022,
-      "changePercent": -0.18248475,
-      "volume": "23.23M",
+      "price": 719.51,
+      "change": -12.07,
+      "changePercent": -1.64985,
+      "volume": "32.40M",
       "week52High": 1255,
       "week52Low": 221.69,
-      "distFromHigh": -41.81314741035857,
-      "trailingPE": 9.271774,
-      "forwardPE": 3.5797348
+      "distFromHigh": -42.668525896414344,
+      "trailingPE": 9.135475,
+      "forwardPE": 3.5271108
     },
     {
       "symbol": "AMAT",
@@ -110,15 +110,15 @@
       "nameKo": "어플라이드머티리얼스",
       "role": "반도체 장비",
       "currency": "USD",
-      "price": 335.16,
-      "change": -10.399994,
-      "changePercent": -3.009606,
-      "volume": "3.25M",
+      "price": 331.23,
+      "change": -14.33,
+      "changePercent": -4.14689,
+      "volume": "7.13M",
       "week52High": 739.67,
       "week52Low": 246.92,
-      "distFromHigh": -54.68790136141792,
-      "trailingPE": 25.487453,
-      "forwardPE": 13.528536
+      "distFromHigh": -55.21921938161613,
+      "trailingPE": 25.188595,
+      "forwardPE": 13.3699045
     },
     {
       "symbol": "LRCX",
@@ -126,15 +126,15 @@
       "nameKo": "램리서치",
       "role": "식각 장비",
       "currency": "USD",
-      "price": 201.84142,
-      "change": -4.968582,
-      "changePercent": -2.4024863,
-      "volume": "4.98M",
+      "price": 199.11,
+      "change": -7.7,
+      "changePercent": -3.72322,
+      "volume": "11.27M",
       "week52High": 438.5,
       "week52Low": 153.15,
-      "distFromHigh": -53.970029646522235,
-      "trailingPE": 30.080688,
-      "forwardPE": 16.446775
+      "distFromHigh": -54.59293044469783,
+      "trailingPE": 29.673622,
+      "forwardPE": 16.22421
     },
     {
       "symbol": "KLAC",
@@ -142,15 +142,15 @@
       "nameKo": "KLA",
       "role": "검사 장비",
       "currency": "USD",
-      "price": 149.06,
-      "change": -3.600006,
-      "changePercent": -2.3581855,
-      "volume": "3.79M",
+      "price": 146.96,
+      "change": -5.7,
+      "changePercent": -3.73379,
+      "volume": "9.54M",
       "week52High": 307.37,
       "week52Low": 116.622,
-      "distFromHigh": -51.504701174480275,
-      "trailingPE": 32.474945,
-      "forwardPE": 21.026112
+      "distFromHigh": -52.187916842892925,
+      "trailingPE": 32.01743,
+      "forwardPE": 20.72989
     },
     {
       "symbol": "AMD",
@@ -158,15 +158,15 @@
       "nameKo": "AMD",
       "role": "CPU/GPU",
       "currency": "USD",
-      "price": 464.005,
-      "change": 0.30499268,
-      "changePercent": 0.0657737,
-      "volume": "13.94M",
+      "price": 457.75,
+      "change": -5.95001,
+      "changePercent": -1.28316,
+      "volume": "22.79M",
       "week52High": 658.52,
       "week52Low": 188.22,
-      "distFromHigh": -29.53820688817348,
-      "trailingPE": 99.14637,
-      "forwardPE": 26.306747
+      "distFromHigh": -30.488064143837697,
+      "trailingPE": 97.80983,
+      "forwardPE": 25.95212
     },
     {
       "symbol": "INTC",
@@ -174,14 +174,14 @@
       "nameKo": "인텔",
       "role": "CPU",
       "currency": "USD",
-      "price": 61.175,
-      "change": -1.3650017,
-      "changePercent": -2.1826057,
-      "volume": "56.37M",
+      "price": 60.5,
+      "change": -2.04,
+      "changePercent": -3.26191,
+      "volume": "92.16M",
       "week52High": 142.35,
       "week52Low": 34.95,
-      "distFromHigh": -57.02493853178785,
-      "forwardPE": 34.208656
+      "distFromHigh": -57.499121882683525,
+      "forwardPE": 33.8312
     },
     {
       "symbol": "QCOM",
@@ -189,15 +189,15 @@
       "nameKo": "퀄컴",
       "role": "모바일 반도체",
       "currency": "USD",
-      "price": 168.275,
-      "change": -2.3950043,
-      "changePercent": -1.4032954,
-      "volume": "3.32M",
+      "price": 166.6,
+      "change": -4.06999,
+      "changePercent": -2.38471,
+      "volume": "9.25M",
       "week52High": 259.92,
       "week52Low": 121.99,
-      "distFromHigh": -35.25892582333026,
-      "trailingPE": 13.25,
-      "forwardPE": 13.813753
+      "distFromHigh": -35.90335487842414,
+      "trailingPE": 13.118111,
+      "forwardPE": 13.676253
     },
     {
       "symbol": "AVGO",
@@ -205,15 +205,15 @@
       "nameKo": "브로드컴",
       "role": "통신 반도체",
       "currency": "USD",
-      "price": 342.15,
-      "change": 0.29000854,
-      "changePercent": 0.08483255,
-      "volume": "8.25M",
+      "price": 340.36,
+      "change": -1.5,
+      "changePercent": -0.438776,
+      "volume": "17.02M",
       "week52High": 495,
       "week52Low": 278,
-      "distFromHigh": -30.878787878787882,
-      "trailingPE": 41.472725,
-      "forwardPE": 17.722359
+      "distFromHigh": -31.240404040404034,
+      "trailingPE": 41.255756,
+      "forwardPE": 17.629642
     },
     {
       "symbol": "TXN",
@@ -221,59 +221,59 @@
       "nameKo": "텍사스인스트루먼트",
       "role": "아날로그 반도체",
       "currency": "USD",
-      "price": 287.81,
-      "change": -7.1900024,
-      "changePercent": -2.437289,
-      "volume": "2.38M",
+      "price": 284.85,
+      "change": -10.15,
+      "changePercent": -3.44068,
+      "volume": "6.13M",
       "week52High": 334.03,
       "week52Low": 173.44,
-      "distFromHigh": -13.83708050175133,
-      "trailingPE": 35.97625,
-      "forwardPE": 24.471746
+      "distFromHigh": -14.72322845253419,
+      "trailingPE": 35.60625,
+      "forwardPE": 24.220064
     }
   ],
   "cyclePosition": "하락",
   "cycleSignal": "red",
-  "cycleSummary": "반도체 섹터가 52주 고점 대비 평균 40.5% 하회 중입니다. 싸이클 하락 국면 — 저가 매수 타이밍인지 추가 데이터 확인 필요.",
+  "cycleSummary": "반도체 섹터가 52주 고점 대비 평균 41.0% 하회 중입니다. 싸이클 하락 국면 — 저가 매수 타이밍인지 추가 데이터 확인 필요.",
   "signals": [
     {
       "label": "섹터 평균 등락",
-      "value": "-1.05%",
+      "value": "-1.93%",
       "signal": "red",
-      "description": "12종목 평균 -1.05% — 섹터 전반 하락, 추가 약세 주의"
+      "description": "12종목 평균 -1.93% — 섹터 전반 하락, 추가 약세 주의"
     },
     {
       "label": "52주 고점 거리",
-      "value": "평균 -40.55%",
+      "value": "평균 -40.96%",
       "signal": "green",
-      "description": "고점 40.5% 하회 — 저가 구간 진입 가능성"
+      "description": "고점 41.0% 하회 — 저가 구간 진입 가능성"
     },
     {
       "label": "상승 종목 수",
-      "value": "4 / 14",
+      "value": "2 / 14",
       "signal": "red",
-      "description": "4개만 상승 — 대부분 하락, 섹터 전반 약세"
+      "description": "2개만 상승 — 대부분 하락, 섹터 전반 약세"
     },
     {
       "label": "장비주 CAPEX 선행지표",
-      "value": "-2.59%",
+      "value": "-3.87%",
       "signal": "red",
-      "description": "AMAT·LRCX·KLAC 평균 -2.59% — 장비주 약세, CAPEX 축소 우려"
+      "description": "AMAT·LRCX·KLAC 평균 -3.87% — 장비주 약세, CAPEX 축소 우려"
     },
     {
       "label": "NVDA — AI 수요 온도계",
-      "value": "-2.35%",
+      "value": "-3.00%",
       "signal": "red",
-      "description": "엔비디아 -2.35% 약세 — AI 수요 둔화 우려 반영"
+      "description": "엔비디아 -3.00% 약세 — AI 수요 둔화 우려 반영"
     },
     {
       "label": "MU — DRAM/NAND 직접 지표",
-      "value": "-0.18%",
-      "signal": "yellow",
-      "description": "마이크론 -0.18% 보합 — DRAM/NAND 가격 방향 확인 필요"
+      "value": "-1.65%",
+      "signal": "red",
+      "description": "마이크론 -1.65% 약세 — 메모리 재고 부담·가격 하락 우려"
     }
   ],
-  "updatedAt": "2026-12-02T18:30:35.688Z",
-  "marketStatus": "장마감",
-  "isRealtime": false
+  "updatedAt": "2026-12-03T02:04:16.477Z",
+  "marketStatus": "장개장중",
+  "isRealtime": true
 }
