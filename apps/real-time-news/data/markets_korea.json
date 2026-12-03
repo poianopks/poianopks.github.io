@@ -4,7 +4,7 @@
     "change": 169.41016,
     "changePercent": 3.1672199,
     "previousClose": 5348.86,
-    "marketState": "POST"
+    "marketState": "PREPRE"
   },
   "kosdaq": {
     "value": 756.13,
@@ -13,8 +13,8 @@
     "previousClose": 731.72
   },
   "bondYield10y": 5.0759997,
-  "bondYield30y": 5.425,
-  "vixLevel": 18.93,
+  "bondYield30y": 5.418,
+  "vixLevel": 18.46,
   "riskItems": [
     {
       "title": "미국 30년물 금리 5.42%",
@@ -27,7 +27,7 @@
       "level": "high"
     },
     {
-      "title": "VIX 공포지수 18.9",
+      "title": "VIX 공포지수 18.5",
       "detail": "안정 구간. 과도한 낙관 시 역설적 경계 신호 — 공포가 없을 때가 위험한 때.",
       "level": "low"
     },
@@ -136,55 +136,55 @@
   "kospiReturns": [
     {
       "label": "1주일",
-      "fromDate": "2026-11-26",
-      "fromClose": 4711,
-      "toClose": 5518,
-      "returnPct": 17.13,
+      "fromDate": "2026-11-27",
+      "fromClose": 4916,
+      "toClose": 5349,
+      "returnPct": 8.81,
       "isATH": false
     },
     {
       "label": "1개월",
-      "fromDate": "2026-11-03",
-      "fromClose": 5649,
-      "toClose": 5518,
-      "returnPct": -2.31,
+      "fromDate": "2026-11-04",
+      "fromClose": 5684,
+      "toClose": 5349,
+      "returnPct": -5.89,
       "isATH": false
     },
     {
       "label": "3개월",
-      "fromDate": "2026-09-03",
-      "fromClose": 6579,
-      "toClose": 5518,
-      "returnPct": -16.13,
+      "fromDate": "2026-09-04",
+      "fromClose": 6687,
+      "toClose": 5349,
+      "returnPct": -20.01,
       "isATH": false
     },
     {
       "label": "6개월",
-      "fromDate": "2026-06-04",
-      "fromClose": 8639,
-      "toClose": 5518,
-      "returnPct": -36.13,
+      "fromDate": "2026-06-05",
+      "fromClose": 8161,
+      "toClose": 5349,
+      "returnPct": -34.45,
       "isATH": false
     },
     {
       "label": "1년",
-      "fromDate": "2025-12-03",
-      "fromClose": 4036,
-      "toClose": 5518,
-      "returnPct": 36.72,
+      "fromDate": "2025-12-04",
+      "fromClose": 4029,
+      "toClose": 5349,
+      "returnPct": 32.78,
       "isATH": false
     },
     {
       "label": "2년",
-      "fromDate": "2024-12-03",
-      "fromClose": 2500,
-      "toClose": 5518,
-      "returnPct": 120.72,
+      "fromDate": "2024-12-04",
+      "fromClose": 2464,
+      "toClose": 5349,
+      "returnPct": 117.08,
       "isATH": false
     }
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2026-12-03T08:58:37.386Z",
+  "updatedAt": "2026-12-03T22:19:58.343Z",
   "isRealtime": false
 }
