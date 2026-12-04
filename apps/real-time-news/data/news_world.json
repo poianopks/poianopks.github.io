@@ -1,6 +1,106 @@
 [
   {
-    "id": "CNBC-3-2026-12-04T02:48:30.000Z",
+    "id": "MarketWatch-0-2026-12-04T11:32:00.000Z",
+    "title": "Fortune 500 companies aren’t driving the AI boom, JPMorgan warns. Who’s actually buying is a red flag.",
+    "description": "Just as the leadership of Nvidia is being questioned by Congress, one veteran market commentator is illustrating some of the drawback’s of the company’s  growth strategy",
+    "url": "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T11:32:00.000Z"
+  },
+  {
+    "id": "MarketWatch-1-2026-12-04T11:26:00.000Z",
+    "title": "Cybersecurity stocks rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
+    "description": "For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.",
+    "url": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T11:26:00.000Z"
+  },
+  {
+    "id": "MarketWatch-2-2026-12-04T11:15:00.000Z",
+    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+    "description": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+    "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T11:15:00.000Z"
+  },
+  {
+    "id": "CNBC-3-2026-12-04T11:03:42.000Z",
+    "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+    "description": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
+    "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T11:03:42.000Z"
+  },
+  {
+    "id": "MarketWatch-4-2026-12-04T08:11:00.000Z",
+    "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+    "description": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T08:11:00.000Z"
+  },
+  {
+    "id": "CNBC-7-2026-12-04T07:19:31.000Z",
+    "title": "AI, quantum computing and encryption security explained",
+    "description": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
+    "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T07:19:31.000Z"
+  },
+  {
+    "id": "CNBC-6-2026-12-04T06:57:20.000Z",
+    "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+    "description": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
+    "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T06:57:20.000Z"
+  },
+  {
+    "id": "CNBC-10-2026-12-04T06:55:42.000Z",
+    "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+    "description": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
+    "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T06:55:42.000Z"
+  },
+  {
+    "id": "CNBC-12-2026-12-04T06:50:38.000Z",
+    "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+    "description": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
+    "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T06:50:38.000Z"
+  },
+  {
+    "id": "CNBC-16-2026-12-04T06:19:31.000Z",
+    "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+    "description": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
+    "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T06:19:31.000Z"
+  },
+  {
+    "id": "CNBC-13-2026-12-04T02:48:30.000Z",
     "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
     "description": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
     "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
@@ -10,7 +110,7 @@
     "publishedAt": "2026-12-04T02:48:30.000Z"
   },
   {
-    "id": "MarketWatch-0-2026-12-04T02:34:00.000Z",
+    "id": "MarketWatch-5-2026-12-04T02:34:00.000Z",
     "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
     "description": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
     "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
@@ -20,17 +120,7 @@
     "publishedAt": "2026-12-04T02:34:00.000Z"
   },
   {
-    "id": "CNBC-4-2026-12-04T01:57:58.000Z",
-    "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-    "description": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
-    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T01:57:58.000Z"
-  },
-  {
-    "id": "CNBC-1-2026-12-04T01:49:17.000Z",
+    "id": "CNBC-19-2026-12-04T01:49:17.000Z",
     "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
     "description": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
     "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
@@ -40,17 +130,7 @@
     "publishedAt": "2026-12-04T01:49:17.000Z"
   },
   {
-    "id": "MarketWatch-1-2026-12-04T01:45:00.000Z",
-    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-    "description": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-    "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T01:45:00.000Z"
-  },
-  {
-    "id": "MarketWatch-2-2026-12-04T01:30:00.000Z",
+    "id": "MarketWatch-6-2026-12-04T01:30:00.000Z",
     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
     "description": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
     "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
@@ -60,7 +140,7 @@
     "publishedAt": "2026-12-04T01:30:00.000Z"
   },
   {
-    "id": "MarketWatch-3-2026-12-04T00:17:00.000Z",
+    "id": "MarketWatch-7-2026-12-04T00:17:00.000Z",
     "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
     "description": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
     "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
@@ -70,17 +150,7 @@
     "publishedAt": "2026-12-04T00:17:00.000Z"
   },
   {
-    "id": "CNBC-5-2026-12-03T23:47:56.000Z",
-    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-    "description": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
-    "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-03T23:47:56.000Z"
-  },
-  {
-    "id": "MarketWatch-4-2026-12-03T23:23:00.000Z",
+    "id": "MarketWatch-8-2026-12-03T23:23:00.000Z",
     "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
     "description": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
     "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
@@ -90,17 +160,17 @@
     "publishedAt": "2026-12-03T23:23:00.000Z"
   },
   {
-    "id": "MarketWatch-6-2026-12-03T23:00:00.000Z",
-    "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-    "description": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-    "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+    "id": "CNBC-15-2026-12-03T23:08:47.000Z",
+    "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+    "description": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
+    "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
     "imageUrl": null,
-    "source": "MarketWatch",
+    "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-03T23:00:00.000Z"
+    "publishedAt": "2026-12-03T23:08:47.000Z"
   },
   {
-    "id": "CNBC-2-2026-12-03T22:50:01.000Z",
+    "id": "CNBC-4-2026-12-03T22:50:01.000Z",
     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
     "description": "Trump said the pair discussed the economy and the labor market.",
     "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
@@ -110,17 +180,7 @@
     "publishedAt": "2026-12-03T22:50:01.000Z"
   },
   {
-    "id": "MarketWatch-8-2026-12-03T22:26:00.000Z",
-    "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
-    "description": "AI is coming for encryption, and the fix will be costly.",
-    "url": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-03T22:26:00.000Z"
-  },
-  {
-    "id": "CNBC-0-2026-12-03T22:08:09.000Z",
+    "id": "CNBC-1-2026-12-03T22:08:09.000Z",
     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
     "description": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
@@ -130,17 +190,7 @@
     "publishedAt": "2026-12-03T22:08:09.000Z"
   },
   {
-    "id": "CNBC-10-2026-12-03T21:40:08.000Z",
-    "title": "Anthropic rises 8%, closing above $111.50 debut price",
-    "description": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
-    "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-03T21:40:08.000Z"
-  },
-  {
-    "id": "CNBC-9-2026-12-03T21:37:14.000Z",
+    "id": "CNBC-14-2026-12-03T21:37:14.000Z",
     "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
     "description": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
     "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
@@ -150,17 +200,7 @@
     "publishedAt": "2026-12-03T21:37:14.000Z"
   },
   {
-    "id": "CNBC-13-2026-12-03T20:59:41.000Z",
-    "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-    "description": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
-    "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-03T20:59:41.000Z"
-  },
-  {
-    "id": "CNBC-14-2026-12-03T20:31:42.000Z",
+    "id": "CNBC-17-2026-12-03T20:31:42.000Z",
     "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
     "description": "It's a big, thesis-reaffirming day for cybersecurity stocks.",
     "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
@@ -170,34 +210,14 @@
     "publishedAt": "2026-12-03T20:31:42.000Z"
   },
   {
-    "id": "CNBC-19-2026-12-03T20:11:59.000Z",
-    "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-    "description": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
-    "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+    "id": "CNBC-18-2026-12-03T18:01:31.000Z",
+    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "description": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+    "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-03T20:11:59.000Z"
-  },
-  {
-    "id": "CNBC-11-2026-12-03T19:55:57.000Z",
-    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-    "description": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
-    "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-03T19:55:57.000Z"
-  },
-  {
-    "id": "CNBC-16-2026-12-03T13:46:23.000Z",
-    "title": "Buffett's best advice for most individual investors",
-    "description": "Buffett's advice to stick with index funds and avoid high fees is often overlooked — at investors' peril.",
-    "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-03T13:46:23.000Z"
+    "publishedAt": "2026-12-03T18:01:31.000Z"
   },
   {
     "id": "WSJ Markets-0-2025-01-27T19:26:00.000Z",
