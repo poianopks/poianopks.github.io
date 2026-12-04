@@ -62,16 +62,16 @@
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "price": 424.76,
-      "change": 0.17001343,
-      "changePercent": 0.04004179,
+      "change": 0.170013,
+      "changePercent": 0.0400418,
       "volume": "24.07M"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
       "price": 291.71,
-      "change": 0.07998657,
-      "changePercent": 0.027427414,
+      "change": 0.0799866,
+      "changePercent": 0.0274274,
       "volume": "27.54M"
     },
     {
@@ -88,24 +88,24 @@
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
       "price": 627.51,
-      "change": -18.789978,
-      "changePercent": -2.9073153,
+      "change": -18.79,
+      "changePercent": -2.90732,
       "volume": "10.40M"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
       "price": 467.11,
-      "change": -9.430023,
-      "changePercent": -1.9788524,
+      "change": -9.43002,
+      "changePercent": -1.97885,
       "volume": "20.27M"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
       "price": 258.78,
-      "change": -3.6900024,
-      "changePercent": -1.4058758,
+      "change": -3.69,
+      "changePercent": -1.40588,
       "volume": "34.56M"
     },
     {
@@ -125,7 +125,7 @@
       "volume": "5.76M"
     }
   ],
-  "updatedAt": "2026-12-03T22:19:54.302Z",
-  "marketStatus": "애프터마켓",
-  "isRealtime": true
+  "updatedAt": "2026-12-04T04:09:58.391Z",
+  "marketStatus": "장마감",
+  "isRealtime": false
 }

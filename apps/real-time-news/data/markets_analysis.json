@@ -7,9 +7,9 @@
     "방향성 불명확 (평균 +0.07%) — 개별 종목·섹터 선별 접근 필요"
   ],
   "sentiment": "혼조",
-  "updatedAt": "2026-12-03T22:19:54.303Z",
-  "marketStatus": "애프터마켓",
+  "updatedAt": "2026-12-04T04:09:58.392Z",
+  "marketStatus": "장마감",
   "vixLevel": 18.46,
   "vixChange": 0.43525532,
-  "isRealtime": true
+  "isRealtime": false
 }
