@@ -1,6 +1,206 @@
 [
   {
-    "id": "CNBC-0-2026-12-04T15:52:20.000Z",
+    "id": "CNBC-3-2026-12-05T06:00:01.000Z",
+    "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+    "description": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+    "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-05T06:00:01.000Z"
+  },
+  {
+    "id": "MarketWatch-1-2026-12-05T02:02:00.000Z",
+    "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+    "description": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+    "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-05T02:02:00.000Z"
+  },
+  {
+    "id": "MarketWatch-3-2026-12-04T23:38:00.000Z",
+    "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+    "description": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+    "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T23:38:00.000Z"
+  },
+  {
+    "id": "MarketWatch-5-2026-12-04T23:08:00.000Z",
+    "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+    "description": "The company says senior leaders “failed to set an appropriate tone.”",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T23:08:00.000Z"
+  },
+  {
+    "id": "MarketWatch-6-2026-12-04T23:07:00.000Z",
+    "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+    "description": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+    "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T23:07:00.000Z"
+  },
+  {
+    "id": "MarketWatch-8-2026-12-04T23:00:00.000Z",
+    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+    "description": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+    "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T23:00:00.000Z"
+  },
+  {
+    "id": "CNBC-1-2026-12-04T22:49:55.000Z",
+    "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+    "description": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T22:49:55.000Z"
+  },
+  {
+    "id": "MarketWatch-9-2026-12-04T22:30:00.000Z",
+    "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+    "description": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+    "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T22:30:00.000Z"
+  },
+  {
+    "id": "CNBC-8-2026-12-04T22:03:36.000Z",
+    "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+    "description": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+    "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T22:03:36.000Z"
+  },
+  {
+    "id": "CNBC-0-2026-12-04T21:28:07.000Z",
+    "title": "Bitcoin faces a race against time to prepare for quantum threat",
+    "description": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T21:28:07.000Z"
+  },
+  {
+    "id": "CNBC-13-2026-12-04T21:24:04.000Z",
+    "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+    "description": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+    "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T21:24:04.000Z"
+  },
+  {
+    "id": "CNBC-4-2026-12-04T21:11:46.000Z",
+    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+    "description": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+    "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T21:11:46.000Z"
+  },
+  {
+    "id": "CNBC-11-2026-12-04T20:52:36.000Z",
+    "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+    "description": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T20:52:36.000Z"
+  },
+  {
+    "id": "CNBC-2-2026-12-04T20:51:32.000Z",
+    "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+    "description": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+    "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T20:51:32.000Z"
+  },
+  {
+    "id": "CNBC-5-2026-12-04T20:44:17.000Z",
+    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+    "description": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+    "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T20:44:17.000Z"
+  },
+  {
+    "id": "CNBC-14-2026-12-04T20:25:04.000Z",
+    "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+    "description": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end. But there are key things to know, experts say.",
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T20:25:04.000Z"
+  },
+  {
+    "id": "CNBC-12-2026-12-04T19:53:37.000Z",
+    "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
+    "description": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
+    "url": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T19:53:37.000Z"
+  },
+  {
+    "id": "CNBC-16-2026-12-04T19:49:21.000Z",
+    "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+    "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+    "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T19:49:21.000Z"
+  },
+  {
+    "id": "CNBC-7-2026-12-04T19:08:18.000Z",
+    "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+    "description": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
+    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T19:08:18.000Z"
+  },
+  {
+    "id": "CNBC-10-2026-12-04T17:38:35.000Z",
+    "title": "How cryptography guards what matters most: Visualization",
+    "description": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
+    "url": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-04T17:38:35.000Z"
+  },
+  {
+    "id": "CNBC-17-2026-12-04T15:52:20.000Z",
     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
     "description": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
@@ -8,196 +208,6 @@
     "source": "CNBC",
     "category": "글로벌",
     "publishedAt": "2026-12-04T15:52:20.000Z"
-  },
-  {
-    "id": "CNBC-1-2026-12-04T15:47:23.000Z",
-    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-    "description": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
-    "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T15:47:23.000Z"
-  },
-  {
-    "id": "CNBC-3-2026-12-04T15:18:57.000Z",
-    "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
-    "description": "Elon Musk donated roughly $515 million trying to keep Republicans in power in 2026. Now, even the billionaire is questioning whether it was worth it.",
-    "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T15:18:57.000Z"
-  },
-  {
-    "id": "CNBC-7-2026-12-04T15:15:11.000Z",
-    "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
-    "description": "Between record U.S. production, a South American energy renewal, OPEC boosting output, and now non-OPEC member UAE raising volumes, 2027 is a year that could bring a lot of oil to market.",
-    "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T15:15:11.000Z"
-  },
-  {
-    "id": "MarketWatch-1-2026-12-04T15:15:00.000Z",
-    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-    "description": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-    "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T15:15:00.000Z"
-  },
-  {
-    "id": "CNBC-2-2026-12-04T15:10:47.000Z",
-    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-    "description": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-    "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T15:10:47.000Z"
-  },
-  {
-    "id": "MarketWatch-2-2026-12-04T15:03:00.000Z",
-    "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
-    "description": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
-    "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T15:03:00.000Z"
-  },
-  {
-    "id": "CNBC-5-2026-12-04T15:02:30.000Z",
-    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-    "description": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
-    "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T15:02:30.000Z"
-  },
-  {
-    "id": "MarketWatch-4-2026-12-04T14:59:00.000Z",
-    "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-    "description": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
-    "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T14:59:00.000Z"
-  },
-  {
-    "id": "MarketWatch-5-2026-12-04T14:47:00.000Z",
-    "title": "There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem",
-    "description": "Some recommendations to take advantage of the “buy” signals for the S&P 500 and other stocks using options.",
-    "url": "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T14:47:00.000Z"
-  },
-  {
-    "id": "MarketWatch-6-2026-12-04T14:29:00.000Z",
-    "title": "A new memory stock could soon be headed to the U.S. market",
-    "description": "Japan’s Kioxia is targeting a U.S. listing, following in SK Hynix’s footsteps.",
-    "url": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T14:29:00.000Z"
-  },
-  {
-    "id": "CNBC-6-2026-12-04T13:58:13.000Z",
-    "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-    "description": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
-    "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T13:58:13.000Z"
-  },
-  {
-    "id": "CNBC-12-2026-12-04T13:57:27.000Z",
-    "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-    "description": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
-    "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T13:57:27.000Z"
-  },
-  {
-    "id": "CNBC-4-2026-12-04T13:39:52.000Z",
-    "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
-    "description": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
-    "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T13:39:52.000Z"
-  },
-  {
-    "id": "MarketWatch-8-2026-12-04T13:31:00.000Z",
-    "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
-    "description": "Michael Hartnett wants to see the Fed’s tightening cycle completed and positioning flushed out completely before pivoting to a bullish, pro-cyclical portfolio toward the end of the first half of the 2027.",
-    "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T13:31:00.000Z"
-  },
-  {
-    "id": "CNBC-18-2026-12-04T13:25:44.000Z",
-    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "description": "Trump said the pair discussed the economy and the labor market.",
-    "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T13:25:44.000Z"
-  },
-  {
-    "id": "MarketWatch-9-2026-12-04T13:09:00.000Z",
-    "title": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
-    "description": "Banks are concerned that consumers themselves are willingly handing their passwords over to AI agents.",
-    "url": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T13:09:00.000Z"
-  },
-  {
-    "id": "CNBC-19-2026-12-04T12:50:03.000Z",
-    "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
-    "description": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
-    "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T12:50:03.000Z"
-  },
-  {
-    "id": "CNBC-16-2026-12-04T10:35:14.000Z",
-    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-    "description": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
-    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-04T10:35:14.000Z"
-  },
-  {
-    "id": "CNBC-17-2026-12-03T22:08:09.000Z",
-    "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-    "description": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
-    "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-03T22:08:09.000Z"
   },
   {
     "id": "WSJ Markets-0-2025-01-27T19:26:00.000Z",
