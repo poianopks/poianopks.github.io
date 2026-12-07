@@ -6,16 +6,16 @@
       "nameKo": "삼성전자",
       "role": "DRAM/NAND/파운드리",
       "currency": "KRW",
-      "price": 185900,
-      "change": -2900,
-      "changePercent": -1.5356103,
-      "volume": "11.15M",
+      "price": 185500,
+      "change": -3300,
+      "changePercent": -1.7478814,
+      "volume": "17.37M",
       "week52High": 374500,
       "week52Low": 102700,
-      "distFromHigh": -50.360480640854476,
+      "distFromHigh": -50.467289719626166,
       "priceToBook": 2,
       "bps": 92903,
-      "trailingPE": 5.84,
+      "trailingPE": 5.85,
       "forwardPE": 4.09,
       "eps": 31809,
       "cnsEps": 45487
@@ -28,15 +28,15 @@
       "currency": "KRW",
       "price": 1234000,
       "change": -19000,
-      "changePercent": -1.5163608,
-      "volume": "2.23M",
+      "changePercent": -1.5163606,
+      "volume": "3.23M",
       "week52High": 2987000,
       "week52Low": 525000,
       "distFromHigh": -58.68764646802812,
-      "priceToBook": 2.84,
+      "priceToBook": 2.83,
       "bps": 433826,
-      "trailingPE": 4.71,
-      "forwardPE": 3.48,
+      "trailingPE": 4.69,
+      "forwardPE": 3.47,
       "eps": 261625,
       "cnsEps": 353926
     },
@@ -70,7 +70,7 @@
       "week52Low": 1010.01,
       "distFromHigh": -33.83117662353248,
       "trailingPE": 32.562744,
-      "forwardPE": 20.873262
+      "forwardPE": 20.672735
     },
     {
       "symbol": "TSM",
@@ -102,7 +102,7 @@
       "week52Low": 221.69,
       "distFromHigh": -42.06533864541832,
       "trailingPE": 9.781784,
-      "forwardPE": 3.5660942
+      "forwardPE": 3.5482175
     },
     {
       "symbol": "AMAT",
@@ -149,7 +149,7 @@
       "week52High": 307.37,
       "week52Low": 116.939,
       "distFromHigh": -52.61411328366464,
-      "trailingPE": 36.503757,
+      "trailingPE": 31.732023,
       "forwardPE": 20.545103
     },
     {
@@ -212,8 +212,8 @@
       "week52High": 495,
       "week52Low": 278,
       "distFromHigh": -35.92323232323233,
-      "trailingPE": 40.5083,
-      "forwardPE": 16.406551
+      "trailingPE": 38.44606,
+      "forwardPE": 16.428988
     },
     {
       "symbol": "TXN",
@@ -238,13 +238,13 @@
   "signals": [
     {
       "label": "섹터 평균 등락",
-      "value": "-5.27%",
+      "value": "-5.28%",
       "signal": "red",
-      "description": "12종목 평균 -5.27% — 섹터 전반 하락, 추가 약세 주의"
+      "description": "12종목 평균 -5.28% — 섹터 전반 하락, 추가 약세 주의"
     },
     {
       "label": "52주 고점 거리",
-      "value": "평균 -42.73%",
+      "value": "평균 -42.74%",
       "signal": "green",
       "description": "고점 42.7% 하회 — 저가 구간 진입 가능성"
     },
@@ -273,7 +273,7 @@
       "description": "마이크론 -4.47% 약세 — 메모리 재고 부담·가격 하락 우려"
     }
   ],
-  "updatedAt": "2026-12-07T04:37:10.752Z",
-  "marketStatus": "장개장중",
-  "isRealtime": true
+  "updatedAt": "2026-12-07T13:09:38.354Z",
+  "marketStatus": "장마감",
+  "isRealtime": false
 }
