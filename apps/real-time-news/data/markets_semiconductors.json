@@ -9,14 +9,14 @@
       "price": 187000,
       "change": 1500,
       "changePercent": 0.8086253,
-      "volume": "12.42M",
+      "volume": "13.73M",
       "week52High": 374500,
       "week52Low": 102700,
       "distFromHigh": -50.06675567423231,
-      "priceToBook": 2.01,
+      "priceToBook": 2,
       "bps": 92903,
-      "trailingPE": 5.87,
-      "forwardPE": 4.11,
+      "trailingPE": 5.85,
+      "forwardPE": 4.1,
       "eps": 31809,
       "cnsEps": 45460
     },
@@ -29,14 +29,14 @@
       "price": 1270000,
       "change": 36000,
       "changePercent": 2.917342,
-      "volume": "3.36M",
+      "volume": "3.46M",
       "week52High": 2987000,
       "week52Low": 525000,
       "distFromHigh": -57.48242383662537,
       "priceToBook": 2.91,
       "bps": 433826,
-      "trailingPE": 4.83,
-      "forwardPE": 3.57,
+      "trailingPE": 4.82,
+      "forwardPE": 3.56,
       "eps": 261625,
       "cnsEps": 354185
     },
@@ -70,7 +70,7 @@
       "week52Low": 1010.01,
       "distFromHigh": -33.320166403328074,
       "trailingPE": 32.81422,
-      "forwardPE": 21.034462
+      "forwardPE": 20.832386
     },
     {
       "symbol": "TSM",
@@ -102,7 +102,7 @@
       "week52Low": 221.69,
       "distFromHigh": -45.96653386454183,
       "trailingPE": 9.123099,
-      "forwardPE": 3.3123763
+      "forwardPE": 3.3149402
     },
     {
       "symbol": "AMAT",
@@ -118,7 +118,7 @@
       "week52Low": 246.92,
       "distFromHigh": -57.810915678613426,
       "trailingPE": 24.727417,
-      "forwardPE": 12.49532
+      "forwardPE": 12.480897
     },
     {
       "symbol": "LRCX",
@@ -134,7 +134,7 @@
       "week52Low": 153.6,
       "distFromHigh": -56.57468643101483,
       "trailingPE": 28.378538,
-      "forwardPE": 15.516117
+      "forwardPE": 15.543095
     },
     {
       "symbol": "KLAC",
@@ -149,7 +149,7 @@
       "week52High": 307.37,
       "week52Low": 116.939,
       "distFromHigh": -54.39372742948238,
-      "trailingPE": 35.13283,
+      "trailingPE": 30.540302,
       "forwardPE": 19.773516
     },
     {
@@ -212,8 +212,8 @@
       "week52High": 495,
       "week52Low": 278,
       "distFromHigh": -37.329292929292926,
-      "trailingPE": 39.61941,
-      "forwardPE": 16.046537
+      "trailingPE": 37.602425,
+      "forwardPE": 16.06848
     },
     {
       "symbol": "TXN",
@@ -273,7 +273,7 @@
       "description": "마이크론 -6.73% 약세 — 메모리 재고 부담·가격 하락 우려"
     }
   ],
-  "updatedAt": "2026-12-08T08:35:38.674Z",
-  "marketStatus": "애프터마켓",
-  "isRealtime": true
+  "updatedAt": "2026-12-08T14:16:49.459Z",
+  "marketStatus": "장마감",
+  "isRealtime": false
 }

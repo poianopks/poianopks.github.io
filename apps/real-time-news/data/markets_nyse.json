@@ -3,9 +3,9 @@
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "value": 50420.6,
-      "change": -340.19922,
-      "changePercent": -0.67020065,
+      "value": 50420.61,
+      "change": -340.1797,
+      "changePercent": -0.6701623,
       "previousClose": 50760.8
     },
     {
@@ -35,9 +35,9 @@
     {
       "name": "VIX 공포지수",
       "symbol": "^VIX",
-      "value": 22.38,
-      "change": -0.88000107,
-      "changePercent": -3.7849505,
+      "value": 22.67,
+      "change": -0.59000015,
+      "changePercent": -2.535454,
       "previousClose": 23.26
     }
   ],
@@ -125,7 +125,7 @@
       "volume": "4.43M"
     }
   ],
-  "updatedAt": "2026-12-08T08:35:30.021Z",
-  "marketStatus": "장마감",
-  "isRealtime": false
+  "updatedAt": "2026-12-08T14:16:40.162Z",
+  "marketStatus": "프리마켓",
+  "isRealtime": true
 }
