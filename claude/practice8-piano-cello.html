@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>피아노 + 첼로 8마디 연습곡 「새벽 조율」 | 성실피아노 공부방</title>
+<meta name="description" content="피아노와 첼로가 함께하는 쉬운 8마디 연습곡. 악기별로 따로 듣기, 3D 피아노 롤, 화음과 손가락 번호까지.">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#0f1530;color:#eef1ff;font-family:"Malgun Gothic","맑은 고딕","Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:19px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:900px;margin:0 auto;padding:14px 12px 60px}
+h1{font-size:28px;line-height:1.3;margin:10px 0 4px;color:#ffe08a}
+.sub{color:#b9c2ee;margin:0 0 12px}
+.box{background:#18204a;border:1px solid #2c3770;border-radius:16px;padding:12px 14px;margin:14px 0}
+.box h2{margin:0 0 8px;font-size:22px;color:#ffe08a}
+.box h3{margin:12px 0 4px;font-size:19px;color:#cfe0ff}
+a{color:#8fd3ff;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:17px;margin:6px 0}
+th,td{border:1px solid #33407e;padding:6px 8px;text-align:center}
+th{background:#222c63}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.btn{flex:1 1 140px;border:0;border-radius:12px;padding:12px 10px;font-size:18px;font-weight:700;cursor:pointer;font-family:inherit;background:#2c3770;color:#fff}
+.btn.on{background:#ffd34d;color:#1b1b1f}
+.btn.play{background:#3ccf78;color:#08210f;flex-basis:100%}
+.tip{background:#13324a;border:1px solid #2c6a8f;border-radius:12px;padding:8px 12px;margin:8px 0}
+.small{font-size:15px;color:#aab3e0}
+canvas{width:100%;height:auto;display:block;border-radius:12px;background:#0b1026}
+svg{max-width:100%;height:auto;display:block;margin:6px auto}
+.links a{display:block;padding:9px 12px;border-radius:10px;background:#222c63;margin:6px 0;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>🎹 + 🎻 피아노와 첼로 8마디 연습곡 「새벽 조율」</h1>
+<p class="sub">가단조(A minor) · 4/4박자 · 빠르기 72 · 약 27초. 피아노는 멜로디와 화음, 첼로는 낮은 소리로 받쳐 줘요.</p>
+
+<div class="box">
+<h2>▶ 듣기 · 악기별로 켜고 끄기</h2>
+<div class="btns">
+  <button class="btn play" id="play">▶ 재생</button>
+  <button class="btn on" data-m="full">🎹+🎻 함께</button>
+  <button class="btn" data-m="piano">🎹 피아노만</button>
+  <button class="btn" data-m="cello">🎻 첼로만</button>
+</div>
+<canvas id="roll" width="1200" height="640" aria-label="3D 피아노 롤: 위에서부터 피아노 오른손, 피아노 왼손, 첼로 층"></canvas>
+<p class="small" style="margin:6px 0 0">노란 막대 = 피아노 오른손(멜로디) · 하늘색 = 피아노 왼손(화음) · 초록 = 첼로. 빨간 선이 지금 소리 나는 곳이에요.</p>
+<audio id="a-full" src="media/practice8/full.mp3" preload="auto"></audio>
+<audio id="a-piano" src="media/practice8/piano.mp3" preload="auto"></audio>
+<audio id="a-cello" src="media/practice8/cello.mp3" preload="auto"></audio>
+</div>
+
+<div class="box">
+<h2>🧱 3D 그림: 악기마다 따로 쌓인 층(트랙)</h2>
+<svg viewBox="0 0 860 300" role="img" aria-label="피아노 오른손, 피아노 왼손, 첼로 세 층이 쌓인 3D 그림">
+<g font-family="Malgun Gothic, sans-serif">
+<polygon points="120,240 520,240 630,190 230,190" fill="#164a3c" stroke="#3ccf78" stroke-width="2"/>
+<polygon points="120,240 520,240 520,258 120,258" fill="#0f3a2e" stroke="#3ccf78"/>
+<polygon points="520,240 630,190 630,208 520,258" fill="#0c3026" stroke="#3ccf78"/>
+<text x="650" y="222" font-size="17" font-weight="700" fill="#3ccf78">🎻 첼로 (베이스)</text>
+<polygon points="120,170 520,170 630,120 230,120" fill="#173b63" stroke="#7cc6ff" stroke-width="2"/>
+<polygon points="120,170 520,170 520,188 120,188" fill="#11304f" stroke="#7cc6ff"/>
+<polygon points="520,170 630,120 630,138 520,188" fill="#0e2842" stroke="#7cc6ff"/>
+<text x="650" y="152" font-size="17" font-weight="700" fill="#7cc6ff">🎹 왼손 (화음)</text>
+<polygon points="120,100 520,100 630,50 230,50" fill="#5a4b12" stroke="#ffd34d" stroke-width="2"/>
+<polygon points="120,100 520,100 520,118 120,118" fill="#4a3d0e" stroke="#ffd34d"/>
+<polygon points="520,100 630,50 630,68 520,118" fill="#3d320b" stroke="#ffd34d"/>
+<text x="650" y="82" font-size="17" font-weight="700" fill="#ffd34d">🎹 오른손 (멜로디)</text>
+<g fill="#ffd34d"><polygon points="160,90 210,90 222,84 172,84"/><polygon points="240,82 290,82 302,76 252,76"/><polygon points="330,88 380,88 392,82 342,82"/><polygon points="410,80 470,80 482,74 422,74"/></g>
+<g fill="#7cc6ff"><polygon points="150,160 180,160 192,154 162,154"/><polygon points="200,156 230,156 242,150 212,150"/><polygon points="260,162 290,162 302,156 272,156"/><polygon points="330,158 360,158 372,152 342,152"/><polygon points="400,162 430,162 442,156 412,156"/></g>
+<g fill="#3ccf78"><polygon points="150,230 240,230 252,224 162,224"/><polygon points="270,230 360,230 372,224 282,224"/><polygon points="390,230 480,230 492,224 402,224"/></g>
+<text x="380" y="290" text-anchor="middle" font-size="14" fill="#b9c2ee">층이 따로라서 "피아노만", "첼로만" 따로 듣고 연습할 수 있어요</text>
+</g>
+</svg>
+</div>
+
+<div class="box">
+<h2>🎼 화음 길(코드 진행)</h2>
+<table>
+<tr><th>마디</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+<tr><th>화음</th><td>Am</td><td>F</td><td>C</td><td>G</td><td>Am</td><td>Dm</td><td>E</td><td>Am</td></tr>
+<tr><th>첼로</th><td>라</td><td>파</td><td>도</td><td>솔</td><td>라 → 미</td><td>레</td><td>미</td><td>라</td></tr>
+</table>
+<p class="small">가단조에서 가장 많이 쓰는 길이에요. 7마디의 E(미·솔#·시)가 "곧 집(Am)에 돌아간다"는 느낌을 만들어요. 왼손 화음에 <b>솔#</b>이 한 번 나와요.</p>
+</div>
+
+<div class="box">
+<h2>✋ 오른손 멜로디와 손가락 번호</h2>
+<p style="margin:0">손 모양: <b>라=1(엄지) · 시=2 · 도=3 · 레=4 · 미=5(새끼)</b>. 파가 나오는 2마디와 6마디는 손을 한 칸 오른쪽으로 옮겨 <b>레=3 · 미=4 · 파=5</b>로 쳐요.</p>
+<table>
+<tr><th>마디</th><th>음 (박자)</th><th>손가락</th></tr>
+<tr><td>1</td><td>라(2) 도(1) 미(1)</td><td>1 · 3 · 5</td></tr>
+<tr><td>2</td><td>파(2) 미(1) 레(1)</td><td>5 · 4 · 3</td></tr>
+<tr><td>3</td><td>미(2) 도(2)</td><td>5 · 3</td></tr>
+<tr><td>4</td><td>레(3) 시(1)</td><td>4 · 2</td></tr>
+<tr><td>5</td><td>도 시 라 도 (각 1)</td><td>3 · 2 · 1 · 3</td></tr>
+<tr><td>6</td><td>레(2) 파(1) 미(1)</td><td>3 · 5 · 4</td></tr>
+<tr><td>7</td><td>미 레 도 시 (각 1)</td><td>5 · 4 · 3 · 2</td></tr>
+<tr><td>8</td><td>라(4)</td><td>1</td></tr>
+</table>
+<div class="tip">💡 연습 순서: ① 첼로만 들으며 화음 길 익히기 → ② 오른손만 천천히 → ③ "함께"를 틀어 놓고 오른손 따라 치기 → ④ 왼손 화음 더하기.</div>
+</div>
+
+<div class="box links">
+<h2>🔗 함께 보면 좋은 음악 페이지</h2>
+<a href="schubert-serenade.html">🌙 슈베르트 「세레나데」 쉬운 피아노 3D (손가락 번호 + 3D 손 + 악보)</a>
+<a href="https://youtu.be/fSDjIIqmNmg">▶ 세레나데 유튜브 (가로 영상)</a>
+<a href="https://youtube.com/shorts/0BMbCk03_jA">▶ 세레나데 유튜브 쇼츠</a>
+</div>
+
+<div class="box">
+<h2>📝 만든 방법과 출처</h2>
+<ul style="margin:0;padding-left:1.2em">
+<li>곡: 이 페이지를 위해 새로 쓴 짧은 연습곡이에요. 다른 곡을 옮기지 않았어요.</li>
+<li>피아노 음색: YDP Grand Piano (FreePats, CC BY 3.0)</li>
+<li>첼로 음색: 배음을 합쳐 직접 만든 소리예요. 진짜 첼로 녹음은 아니라서 조금 단순하게 들릴 수 있어요.</li>
+<li>악보 파일(MIDI): <a href="media/practice8/full.mid">함께</a> · <a href="media/practice8/piano.mid">피아노</a> · <a href="media/practice8/cello.mid">첼로</a> — 작곡 프로그램(밴드랩 등)에 불러와 직접 고쳐 볼 수 있어요.</li>
+</ul>
+<p class="small" style="margin:8px 0 0">ⓒ 성실피아노 · 피아노조율사 박근성 · 피아노 조율·운반 010-8756-8740</p>
+</div>
+</div>
+
+<script>
+const NT={C:0,"C#":1,D:2,"D#":3,E:4,F:5,"F#":6,G:7,"G#":8,A:9,"A#":10,B:11};
+const midi=s=>12*(+s.slice(-1)+1)+NT[s.slice(0,-1)];
+const D={"tempo":72,"RH":[["A4",2],["C5",1],["E5",1],["F5",2],["E5",1],["D5",1],["E5",2],["C5",2],["D5",3],["B4",1],["C5",1],["B4",1],["A4",1],["C5",1],["D5",2],["F5",1],["E5",1],["E5",1],["D5",1],["C5",1],["B4",1],["A4",4]],"LH":[["A2",1],["E3",1],["C4",1],["E3",1],["F2",1],["C3",1],["A3",1],["C3",1],["C3",1],["G3",1],["E4",1],["G3",1],["G2",1],["D3",1],["B3",1],["D3",1],["A2",1],["E3",1],["C4",1],["E3",1],["D3",1],["A3",1],["F4",1],["A3",1],["E2",1],["B2",1],["G#3",1],["B2",1],["A2",4]],"cello":[["A2",2],["A2",2],["F2",2],["F2",2],["C3",2],["C3",2],["G2",2],["G2",2],["A2",2],["E2",2],["D2",2],["D2",2],["E2",2],["E2",2],["A2",4]]};
+const SPB=60/D.tempo;
+function evs(part){let t=0;return part.map(([n,b])=>{const e={m:midi(n),t:t*SPB,d:b*SPB};t+=b;return e;});}
+const LAYERS=[{k:"RH",c:"#ffd34d",lo:57,hi:77,name:"오른손"},{k:"LH",c:"#7cc6ff",lo:40,hi:65,name:"왼손"},{k:"cello",c:"#3ccf78",lo:38,hi:50,name:"첼로"}].map(L=>({...L,ev:evs(D[L.k])}));
+const cv=document.getElementById("roll"),g=cv.getContext("2d");let mode="full";
+const AU={full:document.getElementById("a-full"),piano:document.getElementById("a-piano"),cello:document.getElementById("a-cello")};
+const TOTAL=32*SPB, VIEW=8; // seconds visible
+function draw(now){
+  g.clearRect(0,0,1200,640);
+  const ox=110, w=1000, lh=150, skew=40;
+  LAYERS.forEach((L,i)=>{
+    const y0=70+i*185; const dim=(mode==="piano"&&L.k==="cello")||(mode==="cello"&&L.k!=="cello");
+    // slab
+    g.fillStyle=dim?"#141a38":"#1b2452";g.beginPath();g.moveTo(ox,y0+lh);g.lineTo(ox+w,y0+lh);g.lineTo(ox+w+skew,y0+lh-30);g.lineTo(ox+skew,y0+lh-30);g.closePath();g.fill();
+    g.fillStyle=dim?"#10152e":"#212c63";g.fillRect(ox,y0,w,lh);
+    g.fillStyle="#cfd6ff";g.font="bold 22px Malgun Gothic";g.fillText(L.name,10,y0+lh/2+8);
+    const t0=Math.max(0,now-2);
+    L.ev.forEach(e=>{
+      if(e.t+e.d<t0||e.t>t0+VIEW)return;
+      const x=ox+(e.t-t0)/VIEW*w, ww=Math.max(6,e.d/VIEW*w-4), y=y0+lh-12-(e.m-L.lo)/(L.hi-L.lo)*(lh-30);
+      const on=now>=e.t&&now<e.t+e.d;
+      g.fillStyle=dim?"#3a4370":(on?"#ffffff":L.c);g.fillRect(x,y-9,ww,16);
+      g.fillStyle=dim?"#2a3160":"rgba(0,0,0,.35)";g.fillRect(x+4,y+7,ww,5);
+    });
+  });
+  const px=ox+(now-Math.max(0,now-2))/VIEW*w; g.strokeStyle="#ff4d6d";g.lineWidth=4;g.beginPath();g.moveTo(px,50);g.lineTo(px,620);g.stroke();
+  const bar=Math.min(8,Math.floor(now/(4*SPB))+1); g.fillStyle="#ffe08a";g.font="bold 22px Malgun Gothic";g.fillText(bar+" / 8 마디",1040,36);
+}
+function loop(){const a=AU[mode];draw(a.currentTime||0);if(!a.paused)requestAnimationFrame(loop);}
+const pb=document.getElementById("play");
+pb.onclick=()=>{const a=AU[mode];if(a.paused){a.play();pb.textContent="⏸ 멈춤";loop();}else{a.pause();pb.textContent="▶ 재생";}};
+Object.values(AU).forEach(a=>a.onended=()=>{pb.textContent="▶ 재생";});
+document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{const cur=AU[mode],t=cur.currentTime,playing=!cur.paused;cur.pause();mode=b.dataset.m;document.querySelectorAll("[data-m]").forEach(x=>x.classList.toggle("on",x===b));const a=AU[mode];a.currentTime=t;if(playing){a.play();loop();}else draw(t);});
+draw(0);
+</script>
+</body>
+</html>
