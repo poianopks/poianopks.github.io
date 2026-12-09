@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>슈베르트 세레나데 3D 영상 화면</title>
+<meta name="robots" content="noindex"/>
+<style>
+html,body{margin:0;background:#0b0820}
+body{display:grid;place-items:center;min-height:100vh}
+#wrap{position:relative;overflow:hidden}
+#stage{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden;font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#fff;background:#0b0820}
+#gl{position:absolute;left:0;top:0}
+#sc{position:absolute;left:0;background:#fffaf2;overflow:hidden}
+#cur{position:absolute;top:0;width:5px;background:#e0413a;box-shadow:0 0 14px rgba(224,65,58,.8);z-index:2;border-radius:3px}
+.chunk{position:absolute;left:0;top:0;width:1000px;transform-origin:0 0;display:none}.chunk.show{display:block}
+.fing{position:absolute;font:900 19px sans-serif;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;transform:translate(-50%,-50%)}
+#words{position:absolute;left:0;right:0;text-align:center;color:#5a3a1a;font-weight:800;z-index:3}
+#barno{position:absolute;right:20px;color:#c21f35;font:900 24px sans-serif;z-index:3}
+#title{position:absolute;left:0;right:0;top:20px;text-align:center;text-shadow:0 3px 12px #000;pointer-events:none;z-index:4}
+#title .a{font-weight:800;color:#ffd9a0}#title .b{font-weight:900}
+#legend{position:absolute;left:18px;font-weight:800;text-shadow:0 2px 6px #000;z-index:4}
+#card{position:absolute;inset:0;display:none;place-items:center;text-align:center;background:rgba(11,8,32,.86);z-index:6}
+#card .h{font-weight:900;color:#ffd166;text-shadow:0 0 30px rgba(255,180,80,.7)}
+#card .s{font-weight:800;margin-top:14px}#card small{display:block;margin-top:22px;color:#cfd6ff;line-height:1.6}
+.score{--staff:#000;--ink:#000;--sub:#333;--card:#fffaf2;--accent:#e0413a}
+.score svg{display:block;width:100%;height:auto}
+.score .staffline{stroke:#000;stroke-width:1.4}.score .ink{fill:#000;stroke:#000}
+.score .n .hd{fill:#000}.score .n .hd.open{fill:#fffaf2;stroke:#000;stroke-width:1.7}.score .n .st{stroke:#000;stroke-width:1.6}
+.score .beam{fill:#000}.score .acc{fill:#000;font-size:16px}.score .cnt{fill:#555;font-size:11px;text-anchor:middle}
+.score .n.on .st{stroke:#e0413a}.score .n.on .acc{fill:#e0413a}.score .n.on .hd{fill:#e0413a;stroke:#e0413a}
+.score text{font-weight:800}.score .ksig{fill:#000;font-size:20px}.score .ott{fill:#000;font-size:12px;font-weight:900;font-style:italic}
+.score .ottl{stroke:#000;stroke-dasharray:5 4}.score .tie{fill:none;stroke:#000;stroke-width:1.6}
+.score .tup{fill:#000;font-size:11px;font-weight:800;text-anchor:middle;font-style:italic}.score .sec{fill:#c21f35;font-size:13px;font-weight:900}
+</style>
+</head>
+<body>
+<div id="wrap"><div id="stage">
+  <canvas id="gl"></canvas>
+  <div id="sc"><div id="cur"></div><div id="words"></div></div>
+  <div id="barno"></div>
+  <div id="legend"></div>
+  <div id="title"><div class="a">🎹 성실피아노 · Schubert</div><div class="b">세레나데 Ständchen · 쉬운 피아노</div></div>
+  <div id="card"><div id="cardIn"></div></div>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/music-engine.js"></script>
+<script src="js/score-engine.js"></script>
+<script>
+(function(){
+"use strict";
+var Q=new URLSearchParams(location.search),REC=Q.get("rec")==="1",MODE=Q.get("mode")==="short"?"short":"long";
+var W=MODE==="short"?1080:1920,H=MODE==="short"?1920:1080,GH=MODE==="short"?1250:700,SCH=H-GH;
+var $=function(i){return document.getElementById(i);};
+var wrap=$("wrap"),stage=$("stage");
+wrap.style.width=REC?W+"px":"min(100vw,"+(W/H*100)+"vh)";wrap.style.aspectRatio=W+"/"+H;
+stage.style.width=W+"px";stage.style.height=H+"px";
+function fit(){if(REC)return;stage.style.transform="scale("+(wrap.clientWidth/W)+")";}
+addEventListener("resize",fit);fit();
+var gl=$("gl");gl.width=W;gl.height=GH;gl.style.width=W+"px";gl.style.height=GH+"px";
+var sc=$("sc");sc.style.top=GH+"px";sc.style.width=W+"px";sc.style.height=SCH+"px";
+$("words").style.bottom=(MODE==="short"?40:18)+"px";$("words").style.fontSize=(MODE==="short"?40:30)+"px";
+$("barno").style.top=(GH+12)+"px";
+$("legend").style.top=(GH-56)+"px";$("legend").style.fontSize=(MODE==="short"?30:24)+"px";
+$("title").querySelector(".a").style.fontSize=(MODE==="short"?34:30)+"px";$("title").querySelector(".b").style.fontSize=(MODE==="short"?58:52)+"px";
+var FC=["#000","#ff5a5f","#ffa630","#3ccf6e","#4ea8ff","#b77bff"];
+$("legend").innerHTML='손가락 번호 '+[1,2,3,4,5].map(function(f){return '<span style="display:inline-block;width:1.3em;height:1.3em;line-height:1.3em;text-align:center;border-radius:50%;background:'+FC[f]+';margin-left:6px">'+f+'</span>';}).join("")+' <span style="margin-left:14px;color:#ffd166">● 오른손</span> <span style="color:#8fb8ff">● 왼손</span>';
+fetch("media/schubert/ser-"+MODE+".json").then(function(r){return r.json();}).then(init);
+function init(D){
+var BARS=D.bars,NB=BARS.length,NOTES=D.notes,END=D.end,BEAT=D.beat;
+function barT(b){return b<NB?BARS[b].t:BARS[NB-1].t+3*BEAT*1.6;}
+function ease(x){x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);}
+/* ---------- 3D ---------- */
+var R=new THREE.WebGLRenderer({canvas:gl,antialias:true,preserveDrawingBuffer:REC});R.setPixelRatio(1);R.setSize(W,GH,false);R.setClearColor(0x0b0820);
+var scene=new THREE.Scene();scene.fog=new THREE.Fog(0x0b0820,40,90);
+scene.add(new THREE.AmbientLight(0xffffff,.55));var dl=new THREE.DirectionalLight(0xffffff,.8);dl.position.set(4,14,12);scene.add(dl);
+var cam=new THREE.PerspectiveCamera(MODE==="short"?44:34,W/GH,.1,200);
+if(MODE==="short"){cam.position.set(0,15.5,20.5);cam.lookAt(0,6.4,-1);}else{cam.position.set(0,7.5,21);cam.lookAt(0,3.6,-1);}
+var LO=41,HI=84;function isB(m){return [1,3,6,8,10].indexOf(m%12)>=0;}
+var whites=[];for(var m=LO;m<=HI;m++)if(!isB(m))whites.push(m);
+var WW=MODE==="short"?0.6:1.15,KX={},KEYS={};
+var x0=-(whites.length*WW)/2+WW/2;
+whites.forEach(function(m,i){KX[m]=x0+i*WW;});for(m=LO;m<=HI;m++)if(isB(m))KX[m]=KX[m-1]+WW/2;
+var wMat=new THREE.MeshStandardMaterial({color:0xf7f3ea,roughness:.4}),bMat=new THREE.MeshStandardMaterial({color:0x151518,roughness:.35});
+for(m=LO;m<=HI;m++){var bk=isB(m);var g=new THREE.BoxGeometry(bk?WW*.58:WW*.95,bk?.7:.6,bk?3.4:5.4);var mesh=new THREE.Mesh(g,(bk?bMat:wMat).clone());
+  mesh.position.set(KX[m],bk?.45:0,bk?-1.0:0);scene.add(mesh);KEYS[m]={mesh:mesh,bk:bk,y:mesh.position.y};}
+var body=new THREE.Mesh(new THREE.BoxGeometry(whites.length*WW+2,1.2,2),new THREE.MeshStandardMaterial({color:0x2a160c,roughness:.5,metalness:.2}));body.position.set(0,.5,-3.6);scene.add(body);
+/* 떨어지는 음표 막대 (뒤쪽 세로 판) */
+var SPEED=MODE==="short"?3.6:3.6,TOPY=MODE==="short"?15:10,ZF=-3.2;
+var numTex={};function digitTex(f){if(numTex[f])return numTex[f];var c=document.createElement("canvas");c.width=c.height=64;var x=c.getContext("2d");x.fillStyle=FC[f];x.beginPath();x.arc(32,32,30,0,7);x.fill();x.fillStyle="#fff";x.font="900 44px sans-serif";x.textAlign="center";x.textBaseline="middle";x.fillText(String(f),32,35);return numTex[f]=new THREE.CanvasTexture(c);}
+var BARM=NOTES.map(function(n){var col=n.h==="R"?new THREE.Color(0xffc24d):new THREE.Color(0x6fa8ff);
+  var w=isB(n.m)?WW*.5:WW*.78;var g=new THREE.BoxGeometry(w,1,.5);var mm=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:col,emissive:col,emissiveIntensity:.35,roughness:.3}));
+  mm.visible=false;scene.add(mm);var sp=new THREE.Sprite(new THREE.SpriteMaterial({map:digitTex(n.f),depthTest:false}));var s=Math.min(.9,WW*.75);sp.scale.set(s,s,1);sp.visible=false;scene.add(sp);return {m:mm,s:sp,n:n};});
+/* 손 */
+function makeHand(col,dir){var gH=new THREE.Group();var mat=new THREE.MeshStandardMaterial({color:col,roughness:.6});
+  var palm=new THREE.Mesh(new THREE.SphereGeometry(1,20,14),mat);palm.scale.set(WW*2.3,.38,1.05);palm.position.set(dir*WW*2.1,.25,2.45);gH.add(palm);
+  var wrist=new THREE.Mesh(new THREE.CylinderGeometry(.55,.62,2.2,14),mat);wrist.rotation.x=Math.PI/2;wrist.position.set(dir*WW*2.3,.35,4.4);gH.add(wrist);
+  var F=[];for(var f=1;f<=5;f++){var fg=new THREE.Group();var len=(f===1?1.5:(f===5?1.8:(f===3?2.35:2.15)))*Math.max(.75,WW/1.15);
+    var seg=new THREE.Mesh(new THREE.CylinderGeometry(.2*Math.max(.7,WW/1.15),.24*Math.max(.7,WW/1.15),len,10),mat);seg.rotation.x=Math.PI/2;seg.position.z=-len/2;fg.add(seg);
+    var tip=new THREE.Mesh(new THREE.SphereGeometry(.24*Math.max(.7,WW/1.15),12,10),mat);tip.position.z=-len;fg.add(tip);
+    var lab=new THREE.Sprite(new THREE.SpriteMaterial({map:digitTex(f),depthTest:false}));lab.scale.set(.75,.75,1);lab.position.set(0,.65,-len+.1);fg.add(lab);
+    fg.userData={len:len,f:f};gH.add(fg);F.push(fg);}
+  scene.add(gH);return {g:gH,F:F,dir:dir,base:0};}
+var HR=makeHand(0xf2c9a8,1),HL=makeHand(0xe8bc98,-1);
+/* 손 위치 계산: 다음/지금 음의 (손가락, 건반) */
+var RN=NOTES.filter(function(n){return n.h==="R";}),LN=NOTES.filter(function(n){return n.h==="L";});
+function anchor(list,dir,t){var cur=null,nxt=null;for(var i=0;i<list.length;i++){var n=list[i];if(n.t<=t+.02)cur=n;else{nxt=n;break;}}
+  function b(n){return n?KX[n.m]-dir*(n.f-1)*WW:null;}
+  var bc=b(cur),bn=b(nxt);if(bc===null)return bn===null?0:bn;if(bn===null)return bc;
+  var gap=nxt.t-t,mv=Math.min(.35,(nxt.t-cur.t)*.6);var k=gap<mv?ease(1-gap/mv):0;return bc+(bn-bc)*k;}
+function poseHand(H,list,t){var base=anchor(list,H.dir,t);H.g.position.set(base,1.25,.2);
+  var act={};list.forEach(function(n){if(t>=n.t-.04&&t<n.t+Math.max(.12,n.d*.92))act[n.f]=n;});
+  H.F.forEach(function(fg){var f=fg.userData.f,n=act[f];var rx=-H.dir*(f-1)*WW;var tx=n?KX[n.m]-base:H.dir*(f-1)*WW;
+    var press=0;if(n){var a=t-n.t;press=a<0?ease((a+.04)/.04):1;}
+    fg.position.set(0,.1-press*.42,f===1?2.0:1.45);fg.position.x=n?KX[n.m]-base:H.dir*(f-1)*WW;
+    fg.rotation.x=-.22-press*.25;fg.rotation.y=f===1?H.dir*.45:0;});}
+/* ---------- 악보 (2마디씩) ---------- */
+var SE=window.SE,CH=[],B2C=[],PER=2;
+var RHT=BARS.map(function(b){return b.rh;}),LHT=BARS.map(function(b){return b.lh;});
+for(var q=0;q<NB;q+=PER){CH.push({a:q,b:Math.min(NB,q+PER)});for(var z=q;z<Math.min(NB,q+PER);z++)B2C[z]=CH.length-1;}
+var RNbar={};RN.forEach(function(n){(RNbar[n.bar]=RNbar[n.bar]||[]).push(n);});
+function buildChunk(c){var ch=CH[c];if(ch.div)return ch;var div=document.createElement("div");div.className="chunk score show";sc.insertBefore(div,$("cur"));
+  var R2=SE.parseBars(RHT.slice(ch.a,ch.b)),L2=SE.parseBars(LHT.slice(ch.a,ch.b));
+  SE.render(div,{maxW:MODE==="short"?560:900,staves:[{clef:"treble",items:R2,prefix:"R"+c+"-",labels:false,ott:true},{clef:"bass",items:L2,prefix:"L"+c+"-",labels:false}],bars:BARS.slice(ch.a,ch.b).map(function(x){return {sig:3,key:-1,bpm:66};}),startBar:ch.a+1});
+  var h=div.scrollHeight,box=div.getBoundingClientRect(),xs=[],its=[],fings=[];
+  var maxH=SCH-(MODE==="short"?120:80),sc0=Math.min(W*.96/1000,maxH/h);
+  [["R",R2],["L",L2]].forEach(function(p){var rn=[];for(var bb=ch.a;bb<ch.b;bb++)rn=rn.concat(RNbar[bb]||[]);var ri=0;
+    p[1].forEach(function(it){var nd=div.querySelector('[data-i="'+p[0]+c+"-"+it.i+'"]');if(!nd)return;var r=nd.getBoundingClientRect();if(!r.width)return;
+      xs.push([it.gpos,(r.left+r.width/2-box.left)/box.width*1000]);if(!it.rest){its.push({el:nd,a:it.gpos,b:it.gpos+it.len});
+        if(p[0]==="R"&&!it.cont){var n=rn[ri++];if(n){var hd=nd.querySelector(".hd")||nd;var rr=hd.getBoundingClientRect();fings.push({x:(rr.left+rr.width/2-box.left)/box.width*1000,y:(r.top-box.top)/box.width*1000-14,f:n.f});}}}});});
+  xs.sort(function(p1,p2){return p1[0]-p2[0];});
+  ch.sc=sc0;ch.left=Math.round((W-1000*sc0)/2);ch.top=Math.round((maxH-h*sc0)/2)+10;ch.h=h;ch.xs=xs;ch.its=its;
+  div.style.transform="scale("+sc0+")";div.style.left=ch.left+"px";div.style.top=ch.top+"px";
+  fings.forEach(function(F){var e=document.createElement("div");e.className="fing";e.style.background=FC[F.f];e.textContent=F.f;e.style.left=F.x+"px";e.style.top=Math.max(8,F.y)+"px";div.appendChild(e);});
+  ch.div=div;div.classList.remove("show");return ch;}
+function curX(ch,g){var xs=ch.xs;if(!xs.length)return 40;if(g<=xs[0][0])return xs[0][1];for(var k=0;k<xs.length-1;k++)if(g<xs[k+1][0])return xs[k][1]+(xs[k+1][1]-xs[k][1])*(g-xs[k][0])/Math.max(1e-6,xs[k+1][0]-xs[k][0]);return Math.min(990,xs[xs.length-1][1]+30);}
+var shown=-1;
+for(var c0=0;c0<CH.length;c0++)buildChunk(c0);
+function render(t){
+  /* 막대 */
+  BARM.forEach(function(o){var n=o.n,y0=(n.t-t)*SPEED,y1=y0+n.d*SPEED;var vis=y1>-.2&&y0<TOPY+2;o.m.visible=vis;o.s.visible=vis&&y0>.3&&y0<TOPY;
+    if(!vis)return;var yb=Math.max(.65,y0+.65),yt=y1+.65;if(yt<=yb+.05){o.m.visible=false;o.s.visible=false;return;}
+    o.m.scale.y=yt-yb;o.m.position.set(KX[n.m],(yb+yt)/2,ZF+(isB(n.m)?.3:0));o.s.position.set(KX[n.m],yb+.55,ZF+.6);});
+  /* 건반 눌림 */
+  for(var m2 in KEYS){var K=KEYS[m2];K.mesh.position.y=K.y;K.mesh.material.color.set(K.bk?0x151518:0xf7f3ea);}
+  NOTES.forEach(function(n){if(t>=n.t&&t<n.t+n.d){var K=KEYS[n.m];K.mesh.position.y=K.y-.22;K.mesh.material.color.set(n.h==="R"?0xffc24d:0x6fa8ff);}});
+  poseHand(HR,RN,t);poseHand(HL,LN,t);
+  R.render(scene,cam);
+  /* 악보 */
+  var b=0;while(b<NB-1&&t>=BARS[b+1].t)b++;
+  var c=B2C[b],ch=CH[c];if(shown!==c){if(shown>=0)CH[shown].div.classList.remove("show");ch.div.classList.add("show");shown=c;}
+  var fr=Math.max(0,Math.min(1,(t-barT(b))/(barT(b+1)-barT(b)))),g=(b-ch.a)*3+fr*3,x=curX(ch,g);
+  var cur=$("cur");cur.style.left=(ch.left+x*ch.sc-2)+"px";cur.style.top=(ch.top-6)+"px";cur.style.height=(ch.h*ch.sc+12)+"px";cur.style.display=t<BARS[0].t?"none":"block";
+  ch.its.forEach(function(it){var on=t>=BARS[0].t&&g>=it.a-1e-6&&g<it.b-1e-6;if(on!==it._on){it._on=on;it.el.classList.toggle("on",on);}});
+  $("barno").textContent=t>=BARS[0].t?(b+1)+" / "+NB+" 마디":"";
+  $("words").textContent=BARS[b].words||"";
+  $("title").style.opacity=t<BARS[0].t+4?1:Math.max(0,1-(t-BARS[0].t-4)/1.5);
+  var cd=$("card");
+  if(t<D.intro){cd.style.display="grid";cd.style.opacity=t<D.intro-.6?1:(D.intro-t)/.6;
+    $("cardIn").innerHTML='<div class="s" style="font-size:'+(MODE==="short"?36:32)+'px;color:#9fd0ff">🎹 성실피아노 쉬운 피아노</div><div class="h" style="font-size:'+(MODE==="short"?92:84)+'px">슈베르트 「세레나데」</div><div class="s" style="font-size:'+(MODE==="short"?40:34)+'px">Schubert · Ständchen D.957 No.4</div><small style="font-size:'+(MODE==="short"?28:24)+'px">위에서 내려오는 음표 · 3D 손가락 번호 · 악보</small>';}
+  else if(t>END-4.2){cd.style.display="grid";cd.style.opacity=Math.min(1,(t-(END-4.2))/1);
+    $("cardIn").innerHTML='<div class="h" style="font-size:'+(MODE==="short"?72:64)+'px">🎹 쉬운 악보 · 손가락 번호</div><div class="s" style="font-size:'+(MODE==="short"?34:30)+'px">poianopks.github.io/claude/schubert-serenade.html</div><small style="font-size:'+(MODE==="short"?26:22)+'px">원곡: 프란츠 슈베르트 (1828) · 퍼블릭 도메인<br>쉬운 편곡 · 영상: 성실피아노 · 피아노 음색 Salamander Grand Piano (CC BY 3.0)</small>';}
+  else cd.style.display="none";
+}
+window.VTOTAL=END;window.renderVideo=render;
+if(REC){window.READY=true;render(0);return;}
+var au=new Audio("media/schubert/ser-"+MODE+".mp3"),pl=false;
+stage.addEventListener("click",function(){if(pl){au.pause();pl=false;}else{au.play();pl=true;}});
+(function loop(){render(au.currentTime||0);requestAnimationFrame(loop);})();
+}
+})();
+</script>
+</body>
+</html>
