@@ -130,7 +130,7 @@ fetch("media/schubert/ser-short.json").then(function(r){return r.json();}).then(
     return SAL.load(ms).then(function(k){if(k==="salamander"||k==="ydp"){salOn=true;ME.piano=function(m,t,d,v){SAL.note(m,t,d,v);};}});}
   $("playBtn").onclick=function(){var b=this;useSal().then(function(){SE.play([{el:el,bars:bars,parts:[{items:R,prefix:"SR",vel:.55,light:true},{items:L,prefix:"SL",vel:.3,light:true}],kb:$("kb")}],{btn:b,mul:+$("speed").value,countIn:true,scrollBox:el});});};
 });
-var YT="";if(YT)$("ytlink").innerHTML='▶ 유튜브: <a href="'+YT+'">'+YT+'</a>';
+$("ytlink").innerHTML='▶ 유튜브 롱폼: <a href="https://youtu.be/fSDjIIqmNmg">youtu.be/fSDjIIqmNmg</a> · 쇼츠: <a href="https://youtube.com/shorts/0BMbCk03_jA">youtube.com/shorts/0BMbCk03_jA</a>';
 })();
 </script>
 </body>
