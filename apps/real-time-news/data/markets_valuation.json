@@ -7,12 +7,12 @@
   "pbrScore": 92,
   "pbrLabel": "극단 과열",
   "pbrDesc": "PBR 2.39배 — 역사적 최고권 (2021년 버블 구간 수준). 극단적 낙관론 경계. 안전마진 없는 상태.",
-  "buffettPct": 273,
+  "buffettPct": 255,
   "buffettZone": "고평가",
   "buffettScore": 93,
   "buffettLabel": "극단 과열",
-  "buffettDesc": "버핏지수 273% — GDP 2배 초과. 사상 최고권. 버핏이 \"위험한 영역\"이라 경고한 레벨.",
-  "buffettGdpYear": "2024",
+  "buffettDesc": "버핏지수 255% — GDP 2배 초과. 사상 최고권. 버핏이 \"위험한 영역\"이라 경고한 레벨.",
+  "buffettGdpYear": "2025",
   "disparityMa20": 2.8,
   "disparityMa60": -9.9,
   "disparityMa120": 0,
@@ -29,6 +29,6 @@
   "compositeZone": "고평가",
   "compositeLabel": "고평가 — 위험 구간",
   "compositeDesc": "대다수 지표가 과열·고평가를 시사합니다. 역사적으로 향후 1-3년 기대수익률 낮은 구간. 방어적 포지션 고려 시점.",
-  "updatedAt": "2026-12-09T16:29:45.906Z",
+  "updatedAt": "2026-12-09T22:22:11.846Z",
   "isRealtime": false
 }
