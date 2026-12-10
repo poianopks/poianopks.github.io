@@ -1,23 +1,213 @@
 [
   {
-    "id": "CNBC-0-2026-12-09T22:21:05.000Z",
-    "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-    "description": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-    "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+    "id": "CNBC-11-2026-12-10T11:15:20.000Z",
+    "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
+    "description": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
+    "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-09T22:21:05.000Z"
+    "publishedAt": "2026-12-10T11:15:20.000Z"
   },
   {
-    "id": "MarketWatch-0-2026-12-09T22:15:00.000Z",
+    "id": "CNBC-2-2026-12-10T11:09:20.000Z",
+    "title": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+    "description": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+    "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T11:09:20.000Z"
+  },
+  {
+    "id": "MarketWatch-0-2026-12-10T11:06:00.000Z",
+    "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+    "description": "Nscale announced that it would be delaying construction of the major data center in West Virginia.",
+    "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T11:06:00.000Z"
+  },
+  {
+    "id": "MarketWatch-1-2026-12-10T10:42:00.000Z",
+    "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+    "description": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
+    "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T10:42:00.000Z"
+  },
+  {
+    "id": "MarketWatch-3-2026-12-10T10:09:00.000Z",
+    "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+    "description": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
+    "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T10:09:00.000Z"
+  },
+  {
+    "id": "MarketWatch-4-2026-12-10T10:03:00.000Z",
+    "title": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
+    "description": "A historic piece of New York’s Upper East Side is up for grabs for the first time in 30 years as the grand townhouse that once belonged to legendary jewelry Pierre Cartier has hit the market for $65 million.",
+    "url": "https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T10:03:00.000Z"
+  },
+  {
+    "id": "MarketWatch-5-2026-12-10T10:02:00.000Z",
+    "title": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock tumbling.",
+    "description": "Software maker’s revenue projections, growth rate are red flags for investors.",
+    "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T10:02:00.000Z"
+  },
+  {
+    "id": "CNBC-9-2026-12-10T09:51:53.000Z",
+    "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+    "description": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
+    "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T09:51:53.000Z"
+  },
+  {
+    "id": "MarketWatch-6-2026-12-10T09:28:00.000Z",
+    "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+    "description": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+    "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T09:28:00.000Z"
+  },
+  {
+    "id": "CNBC-7-2026-12-10T09:16:23.000Z",
+    "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+    "description": "U.S. Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy “ungrateful” for questioning the Trump administration’s support for Kyiv.",
+    "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T09:16:23.000Z"
+  },
+  {
+    "id": "CNBC-19-2026-12-10T07:24:51.000Z",
+    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "description": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+    "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T07:24:51.000Z"
+  },
+  {
+    "id": "CNBC-15-2026-12-10T05:56:26.000Z",
+    "title": "TSMC’s November sales jump as AI chip demand stays strong",
+    "description": "TSMC's November sales jump as global demand for AI chips remains strong.",
+    "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T05:56:26.000Z"
+  },
+  {
+    "id": "CNBC-3-2026-12-10T05:47:09.000Z",
+    "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+    "description": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
+    "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T05:47:09.000Z"
+  },
+  {
+    "id": "CNBC-13-2026-12-10T03:25:23.000Z",
+    "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+    "description": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
+    "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T03:25:23.000Z"
+  },
+  {
+    "id": "CNBC-6-2026-12-10T03:13:46.000Z",
+    "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+    "description": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
+    "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T03:13:46.000Z"
+  },
+  {
+    "id": "MarketWatch-9-2026-12-10T01:05:00.000Z",
     "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
     "description": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
     "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
     "imageUrl": null,
     "source": "MarketWatch",
     "category": "글로벌",
-    "publishedAt": "2026-12-09T22:15:00.000Z"
+    "publishedAt": "2026-12-10T01:05:00.000Z"
+  },
+  {
+    "id": "CNBC-18-2026-12-09T23:53:13.000Z",
+    "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+    "description": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+    "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-09T23:53:13.000Z"
+  },
+  {
+    "id": "CNBC-17-2026-12-09T23:24:29.000Z",
+    "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+    "description": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
+    "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-09T23:24:29.000Z"
+  },
+  {
+    "id": "CNBC-10-2026-12-09T23:24:09.000Z",
+    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+    "description": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
+    "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-09T23:24:09.000Z"
+  },
+  {
+    "id": "CNBC-4-2026-12-09T23:12:12.000Z",
+    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "description": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-09T23:12:12.000Z"
+  },
+  {
+    "id": "CNBC-5-2026-12-09T22:59:12.000Z",
+    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+    "description": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+    "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-09T22:59:12.000Z"
   },
   {
     "id": "CNBC-1-2026-12-09T22:10:57.000Z",
@@ -30,37 +220,7 @@
     "publishedAt": "2026-12-09T22:10:57.000Z"
   },
   {
-    "id": "MarketWatch-1-2026-12-09T22:10:00.000Z",
-    "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-    "description": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
-    "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T22:10:00.000Z"
-  },
-  {
-    "id": "CNBC-3-2026-12-09T22:04:49.000Z",
-    "title": "Congressional stock trading bans with GOP support up for House votes",
-    "description": "Congressional Republicans are racing to pass legislation to curb members of Congress and other government officials from profiting off the stock market.",
-    "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T22:04:49.000Z"
-  },
-  {
-    "id": "CNBC-17-2026-12-09T22:01:47.000Z",
-    "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
-    "description": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
-    "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T22:01:47.000Z"
-  },
-  {
-    "id": "CNBC-16-2026-12-09T22:00:43.000Z",
+    "id": "CNBC-12-2026-12-09T22:00:43.000Z",
     "title": "How Lowe's plans to gain more market share in a slow housing market",
     "description": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
     "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
@@ -70,57 +230,7 @@
     "publishedAt": "2026-12-09T22:00:43.000Z"
   },
   {
-    "id": "MarketWatch-2-2026-12-09T21:55:00.000Z",
-    "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-    "description": "Software maker’s revenue projections, growth rate are red flags for investors.",
-    "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:55:00.000Z"
-  },
-  {
-    "id": "CNBC-13-2026-12-09T21:54:43.000Z",
-    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-    "description": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
-    "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:54:43.000Z"
-  },
-  {
-    "id": "MarketWatch-3-2026-12-09T21:48:00.000Z",
-    "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-    "description": "Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.",
-    "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:48:00.000Z"
-  },
-  {
-    "id": "MarketWatch-4-2026-12-09T21:41:00.000Z",
-    "title": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle",
-    "description": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
-    "url": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:41:00.000Z"
-  },
-  {
-    "id": "CNBC-5-2026-12-09T21:40:03.000Z",
-    "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-    "description": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
-    "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:40:03.000Z"
-  },
-  {
-    "id": "CNBC-4-2026-12-09T21:38:45.000Z",
+    "id": "CNBC-0-2026-12-09T21:38:45.000Z",
     "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
     "description": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
     "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
@@ -130,37 +240,7 @@
     "publishedAt": "2026-12-09T21:38:45.000Z"
   },
   {
-    "id": "CNBC-2-2026-12-09T21:38:39.000Z",
-    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "description": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:38:39.000Z"
-  },
-  {
-    "id": "MarketWatch-5-2026-12-09T21:36:00.000Z",
-    "title": "Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
-    "description": "The market “is barely giving credit” to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.",
-    "url": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:36:00.000Z"
-  },
-  {
-    "id": "MarketWatch-6-2026-12-09T21:23:00.000Z",
-    "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
-    "description": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-    "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:23:00.000Z"
-  },
-  {
-    "id": "CNBC-18-2026-12-09T21:17:47.000Z",
+    "id": "CNBC-14-2026-12-09T21:17:47.000Z",
     "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
     "description": "Trump, a major tariff proponent, has imposed multiple import duties on Canada, one of the U.S.'s top trading partners and closest allies.",
     "url": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
@@ -170,77 +250,7 @@
     "publishedAt": "2026-12-09T21:17:47.000Z"
   },
   {
-    "id": "MarketWatch-7-2026-12-09T21:06:00.000Z",
-    "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-    "description": "Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.",
-    "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:06:00.000Z"
-  },
-  {
-    "id": "MarketWatch-8-2026-12-09T21:03:00.000Z",
-    "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
-    "description": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t absorbed.",
-    "url": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:03:00.000Z"
-  },
-  {
-    "id": "CNBC-9-2026-12-09T21:01:06.000Z",
-    "title": "AI chip export controls added to defense bill with days before possible shutdown",
-    "description": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
-    "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:01:06.000Z"
-  },
-  {
-    "id": "MarketWatch-9-2026-12-09T21:00:00.000Z",
-    "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-    "description": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-    "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T21:00:00.000Z"
-  },
-  {
-    "id": "CNBC-7-2026-12-09T20:57:44.000Z",
-    "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-    "description": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-    "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T20:57:44.000Z"
-  },
-  {
-    "id": "CNBC-19-2026-12-09T20:29:48.000Z",
-    "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
-    "description": "For example trades in the S&P 500, Adobe, Nvidia, and other tech names, watch today's Options Action LIVE at 1:30 P.M. CT.",
-    "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T20:29:48.000Z"
-  },
-  {
-    "id": "CNBC-12-2026-12-09T20:26:38.000Z",
-    "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-    "description": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
-    "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T20:26:38.000Z"
-  },
-  {
-    "id": "CNBC-15-2026-12-09T20:11:45.000Z",
+    "id": "CNBC-16-2026-12-09T20:11:45.000Z",
     "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
     "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
     "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
@@ -248,46 +258,6 @@
     "source": "CNBC",
     "category": "글로벌",
     "publishedAt": "2026-12-09T20:11:45.000Z"
-  },
-  {
-    "id": "CNBC-8-2026-12-09T20:11:16.000Z",
-    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "description": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
-    "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T20:11:16.000Z"
-  },
-  {
-    "id": "CNBC-11-2026-12-09T19:41:29.000Z",
-    "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-    "description": "The Fed's December rate hike will impact a range of consumer borrowing and savings costs, including mortgages, credit cards, car loans and deposit rates.",
-    "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T19:41:29.000Z"
-  },
-  {
-    "id": "CNBC-10-2026-12-09T14:31:10.000Z",
-    "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-    "description": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
-    "url": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T14:31:10.000Z"
-  },
-  {
-    "id": "CNBC-6-2026-12-09T14:24:02.000Z",
-    "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-    "description": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
-    "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-09T14:24:02.000Z"
   },
   {
     "id": "WSJ Markets-0-2025-01-27T19:26:00.000Z",

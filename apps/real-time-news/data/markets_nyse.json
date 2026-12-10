@@ -30,15 +30,15 @@
       "value": 2734.8547,
       "change": 18.360107,
       "changePercent": 0.67587495,
-      "previousClose": 2716.4946
+      "previousClose": 2716.49
     },
     {
       "name": "VIX 공포지수",
       "symbol": "^VIX",
-      "value": 20.73,
-      "change": -1.1000004,
-      "changePercent": -5.038939,
-      "previousClose": 21.83
+      "value": 21.08,
+      "change": 0.35000038,
+      "changePercent": 1.6867489,
+      "previousClose": 20.73
     }
   ],
   "topGainers": [
@@ -46,8 +46,8 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "price": 132.82,
-      "change": 2.9600067,
-      "changePercent": 2.279383,
+      "change": 2.96001,
+      "changePercent": 2.27938,
       "volume": "258.62M"
     },
     {
@@ -88,24 +88,24 @@
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "price": 349.02,
-      "change": -15.680023,
-      "changePercent": -4.2994304,
+      "change": -15.68,
+      "changePercent": -4.29943,
       "volume": "38.12M"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
       "price": 457.89,
-      "change": -18.98999,
-      "changePercent": -3.982132,
+      "change": -18.99,
+      "changePercent": -3.98213,
       "volume": "25.98M"
     },
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
       "price": 651.17,
-      "change": -9.450012,
-      "changePercent": -1.4304763,
+      "change": -9.45001,
+      "changePercent": -1.43048,
       "volume": "12.22M"
     },
     {
@@ -120,12 +120,12 @@
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
       "price": 257.55,
-      "change": -1.8800049,
-      "changePercent": -0.7246675,
+      "change": -1.88,
+      "changePercent": -0.724667,
       "volume": "27.99M"
     }
   ],
-  "updatedAt": "2026-12-09T22:22:05.490Z",
-  "marketStatus": "애프터마켓",
+  "updatedAt": "2026-12-10T11:35:14.281Z",
+  "marketStatus": "프리마켓",
   "isRealtime": true
 }
