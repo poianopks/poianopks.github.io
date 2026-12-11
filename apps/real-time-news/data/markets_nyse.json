@@ -6,7 +6,7 @@
       "value": 49148.59,
       "change": -1586.582,
       "changePercent": -3.1271837,
-      "previousClose": 50735.17
+      "previousClose": 50735.2
     },
     {
       "name": "S&P 500",
@@ -30,15 +30,15 @@
       "value": 2653.026,
       "change": -81.82886,
       "changePercent": -2.9920733,
-      "previousClose": 2734.8547
+      "previousClose": 2734.86
     },
     {
       "name": "VIX 공포지수",
       "symbol": "^VIX",
-      "value": 26.23,
-      "change": 5.5,
-      "changePercent": 26.531597,
-      "previousClose": 20.73
+      "value": 25.11,
+      "change": -1.1199989,
+      "changePercent": -4.2715445,
+      "previousClose": 26.23
     }
   ],
   "topGainers": [
@@ -46,16 +46,16 @@
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
       "price": 649.34,
-      "change": -1.829956,
-      "changePercent": -0.28102586,
+      "change": -1.82996,
+      "changePercent": -0.281026,
       "volume": "14.74M"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "price": 347.87,
-      "change": -1.1499939,
-      "changePercent": -0.32949227,
+      "change": -1.14999,
+      "changePercent": -0.329492,
       "volume": "31.96M"
     },
     {
@@ -88,8 +88,8 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "price": 125.57,
-      "change": -7.2500076,
-      "changePercent": -5.458521,
+      "change": -7.25001,
+      "changePercent": -5.45852,
       "volume": "263.04M"
     },
     {
@@ -104,16 +104,16 @@
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
       "price": 271.98,
-      "change": -10.559998,
-      "changePercent": -3.737523,
+      "change": -10.56,
+      "changePercent": -3.73752,
       "volume": "34.65M"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
       "price": 441.6,
-      "change": -16.290009,
-      "changePercent": -3.5576246,
+      "change": -16.29,
+      "changePercent": -3.55762,
       "volume": "24.86M"
     },
     {
@@ -125,7 +125,7 @@
       "volume": "7.97M"
     }
   ],
-  "updatedAt": "2026-12-11T00:01:09.706Z",
-  "marketStatus": "애프터마켓",
+  "updatedAt": "2026-12-11T12:20:42.737Z",
+  "marketStatus": "프리마켓",
   "isRealtime": true
 }
