@@ -336,7 +336,7 @@ export function DramSpotContractChart() {
             {
               num: "③",
               when: "2025 Q1~",
-              desc: "CXMT 공급 과잉 + HBM 집중으로 일반 DDR4 Spot 하락. 삼성 현재 +74% 이격 — 주가 반응 모니터링 중",
+              desc: "CXMT 공급 과잉 + HBM 집중으로 일반 DDR4 Spot 하락 우려 — 주가 반응 모니터링 중",
               color: "border-yellow-400 bg-yellow-50",
               badge: "bg-yellow-500",
               result: "⚠️ 진행 중",

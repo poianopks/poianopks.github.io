@@ -2,7 +2,9 @@ name: cld_eco 주식 데이터 갱신
 
 # KOSPI 투자 분석 센터(https://poianopks.github.io/cld_eco/)의 데이터를
 # 공개 시세(Yahoo Finance·네이버 증권 등)로 새로 받아 cld_eco/ 폴더를 다시 만듭니다.
-# GitHub 예약 실행은 몇 분~수십 분 늦을 수 있어, 중요한 시각에는 여러 번 걸어 둡니다. (시간은 UTC, 한국 = UTC+9)
+# GitHub 예약 실행은 늦거나 아예 건너뛰는 일이 많아(하루 30여 번 예약 중 5~7번만 실행된 날도 있음),
+# 한국 평일 08:00~16:50에 한 번이라도 실행되면 그 실행이 끝까지 남아 30분마다 다시 갱신합니다.
+# 한 실행이 오래 걸려 시간 한도에 닿으면 스스로 다음 실행을 걸어 이어 갑니다. (시간은 UTC, 한국 = UTC+9)
 on:
   schedule:
     - cron: "17 * * * *"          # 1시간마다
@@ -20,6 +22,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # 장중 반복이 시간 한도에 닿으면 다음 실행을 스스로 거는 데 필요
 
 concurrency:
   group: cld-eco
@@ -28,6 +31,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 340
     defaults:
       run:
         working-directory: _cld_eco_src
@@ -46,28 +50,59 @@ jobs:
 
       - run: npm ci
 
-      - name: 공개 시세 수집
-        run: npm run data
-
-      - name: 정적 사이트 빌드
-        run: npm run build
+      - name: 공개 시세 수집 → 빌드 → cld_eco/ 저장 (장중에는 30분마다 반복)
         env:
           BASE_PATH: /cld_eco/
-
-      - name: cld_eco/ 폴더 교체 후 저장
+          GH_TOKEN: ${{ github.token }}
         run: |
-          rm -rf ../cld_eco
-          cp -r dist ../cld_eco
-          cd ..
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add cld_eco
-          # 보호: 자동 갱신은 cld_eco/ 폴더만 저장합니다. robots.txt·sitemap.xml 등 다른 파일은 절대 건드리지 않음 (애드센스 재심사용, Aside 관리)
-          if git diff --cached --name-only | grep -v "^cld_eco/"; then echo "::error::cld_eco/ 밖의 파일이 바뀌어 저장을 멈춥니다"; exit 1; fi
-          if git diff --cached --quiet; then
-            echo "바뀐 내용 없음"
-          else
-            git commit -m "cld_eco 데이터 자동 갱신 ($(date -u +%Y-%m-%dT%H:%MZ))"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          update_once() {
+            npm run data || return 1
+            npm run build || return 1
+            # (if 안에서 부른 함수는 set -e가 듣지 않으므로 단계마다 실패를 직접 확인)
+            (
+              rm -rf ../cld_eco && cp -r dist ../cld_eco && cd .. || exit 1
+              git add cld_eco || exit 1
+              # 보호: 자동 갱신은 cld_eco/ 폴더만 저장합니다. robots.txt·sitemap.xml 등 다른 파일은 절대 건드리지 않음 (애드센스 재심사용, Aside 관리)
+              if git diff --cached --name-only | grep -v "^cld_eco/"; then echo "::error::cld_eco/ 밖의 파일이 바뀌어 저장을 멈춥니다"; exit 1; fi
+              if git diff --cached --quiet; then
+                echo "바뀐 내용 없음"
+              else
+                git commit -m "cld_eco 데이터 자동 갱신 ($(date -u +%Y-%m-%dT%H:%MZ))" || exit 1
+                git pull --rebase origin main || exit 1
+                git push origin HEAD:main || exit 1
+              fi
+            )
+          }
+
+          # 한국 평일 장중 창: 08:00~16:50 (UTC 전날 23:00~07:50). 마지막 갱신은 16:35(투자자별 수급 확정 뒤)
+          in_window() {
+            local dow min
+            dow=$(date -u +%u); min=$(( 10#$(date -u +%H) * 60 + 10#$(date -u +%M) ))
+            if [ "$dow" -le 5 ] && [ "$min" -lt 470 ]; then return 0; fi                       # 월~금 00:00~07:50 UTC
+            if { [ "$dow" -eq 7 ] || [ "$dow" -le 4 ]; } && [ "$min" -ge 1380 ]; then return 0; fi  # 일~목 23:00 UTC 이후 = 다음날 08시
+            return 1
+          }
+
+          START=$(date +%s)
+          BUDGET=$(( 315 * 60 ))   # 한 실행에서 반복하는 최대 시간 (job 한도 340분 안쪽)
+          ok=0; fail=0
+          while true; do
+            if update_once; then ok=$((ok+1)); else fail=$((fail+1)); echo "::warning::이번 갱신 실패 — 다음 차례에 다시 시도"; git -C .. reset --hard -q HEAD; git -C .. clean -fdq -- cld_eco; fi
+            in_window || break
+            # 다음 :05 또는 :35 까지 대기
+            now=$(date -u +%s); m=$(( 10#$(date -u +%M) ))
+            if [ "$m" -lt 5 ]; then add=$((5-m)); elif [ "$m" -lt 35 ]; then add=$((35-m)); else add=$((65-m)); fi
+            next=$(( (now/60 + add) * 60 ))
+            if [ $(( next - START + 600 )) -gt "$BUDGET" ]; then
+              echo "시간 한도에 가까워 다음 실행을 걸고 마칩니다"
+              gh workflow run cld-eco.yml --ref main -R "$GITHUB_REPOSITORY" || echo "::warning::다음 실행 걸기 실패 — 예약 실행에 맡김"
+              break
+            fi
+            sleep $(( next - now ))
+            in_window || break
+          done
+          echo "갱신 성공 ${ok}번 · 실패 ${fail}번"
+          [ "$ok" -gt 0 ]

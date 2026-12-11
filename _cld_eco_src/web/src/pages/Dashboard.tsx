@@ -680,7 +680,15 @@ export function Dashboard({ stockData }: Props) {
           </div>
           <div className="p-3 bg-amber-500/10 border border-amber-500/20 rounded-lg text-sm">
             <strong className="text-amber-400">쏠림 진단:</strong>{" "}
-            <span className="text-muted-foreground">코스피 시총 상위 2종목 극단 과열 → 지수 전체 이격 왜곡. 2000년 나스닥 시스코(+140%→-90%) 패턴과 동일 구조.</span>
+            <span className="text-muted-foreground">{(() => {
+              const s = sam?.dev200d, k = sk?.dev200d;
+              if (s == null || k == null) return "데이터 확인 중";
+              const both = `삼성 ${fmtDev(s)}, 하이닉스 ${fmtDev(k)}`;
+              if (s >= 80 && k >= 80) return `코스피 시총 상위 2종목 극단 과열(${both}) → 지수 전체 이격 왜곡. 2000년 나스닥 시스코(+140%→-90%) 패턴과 동일 구조.`;
+              if (Math.max(s, k) >= 30) return `시총 상위 2종목이 200일선보다 크게 올라 있어(${both}) 지수 이격도를 끌어올리는 중. 쏠림이 더 커지면 지수 전체 이격이 왜곡될 수 있음.`;
+              if (s <= -15 && k <= -15) return `시총 상위 2종목 모두 200일선 아래로 크게 눌린 상태(${both}) → 두 종목이 지수 하락 폭을 키우는 중.`;
+              return `두 종목 이격도가 보통 범위(${both})라 지수 쏠림 왜곡은 크지 않음.`;
+            })()}</span>
           </div>
         </CardContent>
       </Card>

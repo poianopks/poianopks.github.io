@@ -156,6 +156,27 @@ export function SemiconductorSignal() {
     signalLevel === "sell" || signalLevel === "danger" ? "sell"
     : minDev <= -20 && !signal1_dram ? "buy"
     : "watch";
+  // 매도 판단 체크리스트 — 자동 계산되는 3개 항목 (나머지 3개는 직접 확인)
+  const fmtSignedPct = (v: number | null) => v == null ? "—" : `${v >= 0 ? "+" : ""}${v.toFixed(1)}%`;
+  const devDanger = samDev != null && skDev != null ? (samDev >= 80 || skDev >= 80) : null;
+  const checklistAuto: { ok: boolean | null; text: string; note: string }[] = [
+    {
+      ok: dram ? signal1_dram : null,
+      text: "DRAM Spot < Contract 데드크로스 발생",
+      note: dram ? `${dram.latest.date}${dram.latest.estimated ? " 추정" : ""} · ${signal1_dram ? "발생" : "미발생"}` : "자료 확인 중",
+    },
+    {
+      ok: devDanger,
+      text: "삼성·하이닉스 MA40 이격도 위험구간(80%+)",
+      note: samDev != null && skDev != null ? `삼성 ${fmtSignedPct(samDev)}, 하이닉스 ${fmtSignedPct(skDev)}` : "자료 확인 중",
+    },
+    {
+      ok: signal2_diverge,
+      text: `삼성 고점 + 하이닉스 ${divergenceWeeks}주+ 다이버전스`,
+      note: divergenceWeeks >= 12 ? "경보 발동" : "관찰 중",
+    },
+  ];
+  const checklistFired = checklistAuto.filter(c => c.ok === true).length;
   const stageLabel = { buy: "🟢 매수 신호", watch: "🟡 관망 신호", sell: "🔴 매도 신호" }[stage];
   const dramText = dram
     ? `${dram.latest.date}${dram.latest.estimated ? " 추정" : ""} ${signal1_dram ? "데드크로스 (Spot < Contract)" : "골든크로스 (Spot ≥ Contract)"}`
@@ -575,9 +596,7 @@ export function SemiconductorSignal() {
           <div className="font-black text-sm mb-3">✅ 매도 판단 종합 체크리스트 — 현재 상태</div>
           <div className="space-y-1.5 text-xs">
             {([
-              { ok: true,  text: "DRAM Spot < Contract 데드크로스 발생", note: "3차 진행 중 (추정)" },
-              { ok: true,  text: "삼성·하이닉스 MA40 이격도 위험구간(80%+)", note: "삼성 +74%, 하이닉스 +140%" },
-              { ok: signal2_diverge, text: `삼성 고점 + 하이닉스 ${divergenceWeeks}주+ 다이버전스`, note: divergenceWeeks >= 12 ? "경보 발동" : "관찰 중" },
+              ...checklistAuto,
               { ok: null,  text: "NVIDIA 분기 가이던스 확인", note: "직접 확인 필요" },
               { ok: null,  text: "빅4 CapEx 추세 확인", note: "직접 확인 필요" },
               { ok: null,  text: "SOX 이격도 확인", note: "직접 확인 필요" },
@@ -598,7 +617,9 @@ export function SemiconductorSignal() {
             ))}
           </div>
           <div className="mt-3 p-2 bg-amber-50 border border-amber-200 rounded-lg text-xs text-amber-800">
-            📌 <strong>현재 확인된 신호 3/6개 발동</strong> → 부분 매도 고려 구간.
+            📌 <strong>현재 확인된 신호 {checklistFired}/6개 발동</strong> → {
+              checklistFired >= 3 ? "부분 매도 고려 구간." : checklistFired >= 1 ? "경계하며 지켜볼 구간." : "자동 확인 신호 중 발동한 것 없음."
+            }{" "}
             NVIDIA 실적 + 빅4 CapEx까지 꺾이면 전량 매도 검토.
           </div>
         </div>
