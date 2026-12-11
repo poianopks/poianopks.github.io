@@ -1,36 +1,206 @@
 [
   {
-    "id": "MarketWatch-0-2026-12-10T17:46:00.000Z",
-    "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
-    "description": "You may be surprised by the stock market’s average return in the wake of past rate hikes",
-    "url": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
+    "id": "CNBC-10-2026-12-10T23:50:58.000Z",
+    "title": "Cramer's lightning round: Buy Nextpower",
+    "description": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+    "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T23:50:58.000Z"
+  },
+  {
+    "id": "CNBC-12-2026-12-10T23:43:37.000Z",
+    "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+    "description": "CNBC's Jim Cramer identifies the forces driving the market lower and how investors should respond.",
+    "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T23:43:37.000Z"
+  },
+  {
+    "id": "MarketWatch-0-2026-12-10T23:32:00.000Z",
+    "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+    "description": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+    "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
     "imageUrl": null,
     "source": "MarketWatch",
     "category": "글로벌",
-    "publishedAt": "2026-12-10T17:46:00.000Z"
+    "publishedAt": "2026-12-10T23:32:00.000Z"
   },
   {
-    "id": "CNBC-6-2026-12-10T17:43:33.000Z",
-    "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
-    "description": "Many - including some on Wall Street - disagree with my $60 oil theory.",
-    "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
+    "id": "CNBC-2-2026-12-10T23:14:15.000Z",
+    "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+    "description": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+    "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-10T17:43:33.000Z"
+    "publishedAt": "2026-12-10T23:14:15.000Z"
   },
   {
-    "id": "CNBC-5-2026-12-10T17:39:54.000Z",
-    "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
-    "description": "Cyberattacks have disrupted state unemployment sites. Here’s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.",
-    "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+    "id": "CNBC-16-2026-12-10T22:57:36.000Z",
+    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+    "description": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-10T17:39:54.000Z"
+    "publishedAt": "2026-12-10T22:57:36.000Z"
   },
   {
-    "id": "CNBC-3-2026-12-10T17:31:32.000Z",
+    "id": "CNBC-0-2026-12-10T22:53:34.000Z",
+    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    "description": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
+    "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T22:53:34.000Z"
+  },
+  {
+    "id": "MarketWatch-1-2026-12-10T22:45:00.000Z",
+    "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+    "description": "The Moneyist shares his five rules for downsizing.",
+    "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T22:45:00.000Z"
+  },
+  {
+    "id": "MarketWatch-2-2026-12-10T22:41:00.000Z",
+    "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+    "description": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+    "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T22:41:00.000Z"
+  },
+  {
+    "id": "MarketWatch-3-2026-12-10T22:26:00.000Z",
+    "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+    "description": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
+    "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T22:26:00.000Z"
+  },
+  {
+    "id": "MarketWatch-4-2026-12-10T22:25:00.000Z",
+    "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+    "description": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
+    "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T22:25:00.000Z"
+  },
+  {
+    "id": "MarketWatch-8-2026-12-10T21:39:00.000Z",
+    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+    "description": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+    "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T21:39:00.000Z"
+  },
+  {
+    "id": "CNBC-13-2026-12-10T21:36:33.000Z",
+    "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+    "description": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
+    "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T21:36:33.000Z"
+  },
+  {
+    "id": "MarketWatch-9-2026-12-10T21:28:00.000Z",
+    "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+    "description": "Nscale announced it would be delaying construction of a major data center in West Virginia.",
+    "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T21:28:00.000Z"
+  },
+  {
+    "id": "CNBC-8-2026-12-10T21:12:47.000Z",
+    "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+    "description": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+    "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T21:12:47.000Z"
+  },
+  {
+    "id": "CNBC-15-2026-12-10T20:59:16.000Z",
+    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+    "description": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
+    "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T20:59:16.000Z"
+  },
+  {
+    "id": "CNBC-9-2026-12-10T20:58:39.000Z",
+    "title": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
+    "description": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
+    "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T20:58:39.000Z"
+  },
+  {
+    "id": "CNBC-17-2026-12-10T20:00:01.000Z",
+    "title": "Art Basel Miami Beach sales signal a top-heavy art market",
+    "description": "Sales at Art Basel Miami Beach highlight an increasingly bifurcated art market, with soaring prices at the top and weaker demand at the bottom.",
+    "url": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T20:00:01.000Z"
+  },
+  {
+    "id": "CNBC-14-2026-12-10T19:51:51.000Z",
+    "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+    "description": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+    "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T19:51:51.000Z"
+  },
+  {
+    "id": "CNBC-7-2026-12-10T19:47:19.000Z",
+    "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+    "description": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
+    "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T19:47:19.000Z"
+  },
+  {
+    "id": "CNBC-5-2026-12-10T19:05:08.000Z",
+    "title": "Here's the inflation breakdown for November 2026 — in one chart",
+    "description": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
+    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-10T19:05:08.000Z"
+  },
+  {
+    "id": "CNBC-1-2026-12-10T17:31:32.000Z",
     "title": "Nvidia’s China problem: A map through the indictments",
     "description": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
     "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
@@ -40,17 +210,7 @@
     "publishedAt": "2026-12-10T17:31:32.000Z"
   },
   {
-    "id": "MarketWatch-3-2026-12-10T17:09:00.000Z",
-    "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
-    "description": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
-    "url": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T17:09:00.000Z"
-  },
-  {
-    "id": "CNBC-0-2026-12-10T17:06:47.000Z",
+    "id": "CNBC-11-2026-12-10T17:06:47.000Z",
     "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
     "description": "Trump's latest comments on the Fed's interest rate decision show him standing by Chairman Kevin Warsh, even as he hints at new shades of discontent.",
     "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
@@ -60,87 +220,7 @@
     "publishedAt": "2026-12-10T17:06:47.000Z"
   },
   {
-    "id": "CNBC-14-2026-12-10T17:01:28.000Z",
-    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-    "description": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
-    "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T17:01:28.000Z"
-  },
-  {
-    "id": "MarketWatch-4-2026-12-10T17:00:00.000Z",
-    "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-    "description": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-    "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T17:00:00.000Z"
-  },
-  {
-    "id": "CNBC-2-2026-12-10T16:53:07.000Z",
-    "title": "Congress tries to squeeze chip export controls through year-end logjam",
-    "description": "Chip export controls are stuck in the mire as Congress struggles to complete its work.",
-    "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T16:53:07.000Z"
-  },
-  {
-    "id": "CNBC-13-2026-12-10T16:52:13.000Z",
-    "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-    "description": "Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.",
-    "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T16:52:13.000Z"
-  },
-  {
-    "id": "CNBC-1-2026-12-10T16:46:10.000Z",
-    "title": "Here's the inflation breakdown for November 2026 — in one chart",
-    "description": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
-    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T16:46:10.000Z"
-  },
-  {
-    "id": "MarketWatch-5-2026-12-10T16:39:00.000Z",
-    "title": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
-    "description": "Nvidia’s delayed 10-Q included a more expansive discussion of governance and regulatory risks, and analysts are split on how manageable these issues will be.",
-    "url": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T16:39:00.000Z"
-  },
-  {
-    "id": "CNBC-10-2026-12-10T16:34:49.000Z",
-    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-    "description": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T16:34:49.000Z"
-  },
-  {
-    "id": "MarketWatch-6-2026-12-10T16:17:00.000Z",
-    "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
-    "description": "The Fed hiked its benchmark interest rate for the second time in 2026, and signaled more rate increases for next year",
-    "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T16:17:00.000Z"
-  },
-  {
-    "id": "CNBC-7-2026-12-10T16:11:12.000Z",
+    "id": "CNBC-18-2026-12-10T16:11:12.000Z",
     "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
     "description": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
     "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
@@ -148,66 +228,6 @@
     "source": "CNBC",
     "category": "글로벌",
     "publishedAt": "2026-12-10T16:11:12.000Z"
-  },
-  {
-    "id": "CNBC-11-2026-12-10T15:41:20.000Z",
-    "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-    "description": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
-    "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T15:41:20.000Z"
-  },
-  {
-    "id": "CNBC-15-2026-12-10T15:41:15.000Z",
-    "title": "Our top and bottom stocks over what has been a stunningly wild month in the market",
-    "description": "We're looking back at the past four weeks ahead of Thursday's December Monthly Meeting livestream, which begins at noon ET.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/10/our-top-and-bottom-stocks-over-what-has-been-a-stunningly-wild-month-in-the-market.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T15:41:15.000Z"
-  },
-  {
-    "id": "MarketWatch-8-2026-12-10T15:23:00.000Z",
-    "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-    "description": "Nscale announced it would be delaying construction of a major data center in West Virginia.",
-    "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T15:23:00.000Z"
-  },
-  {
-    "id": "CNBC-19-2026-12-10T14:31:54.000Z",
-    "title": "Why Gen Z is choosing screen-free gifts this holiday season",
-    "description": "Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook survey.",
-    "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T14:31:54.000Z"
-  },
-  {
-    "id": "CNBC-9-2026-12-10T13:26:08.000Z",
-    "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
-    "description": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
-    "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T13:26:08.000Z"
-  },
-  {
-    "id": "CNBC-17-2026-12-10T12:52:50.000Z",
-    "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-    "description": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
-    "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-10T12:52:50.000Z"
   },
   {
     "id": "WSJ Markets-0-2025-01-27T19:26:00.000Z",
