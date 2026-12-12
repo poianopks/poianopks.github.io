@@ -1,12 +1,12 @@
 {
   "kospiValue": 5064.32,
-  "kospiPbr": 1.62,
-  "kospiBps": 3135,
+  "kospiPbr": 1.61,
+  "kospiBps": 3137,
   "pbrSource": "EWY(MSCI Korea ETF) 실측값",
   "pbrZone": "고평가",
   "pbrScore": 92,
   "pbrLabel": "극단 과열",
-  "pbrDesc": "PBR 1.62배 — 역사적 최고권 (2021년 버블 구간 수준). 극단적 낙관론 경계. 안전마진 없는 상태.",
+  "pbrDesc": "PBR 1.61배 — 역사적 최고권 (2021년 버블 구간 수준). 극단적 낙관론 경계. 안전마진 없는 상태.",
   "buffettPct": 247,
   "buffettZone": "고평가",
   "buffettScore": 93,
@@ -29,6 +29,6 @@
   "compositeZone": "고평가",
   "compositeLabel": "고평가 — 위험 구간",
   "compositeDesc": "대다수 지표가 과열·고평가를 시사합니다. 역사적으로 향후 1-3년 기대수익률 낮은 구간. 방어적 포지션 고려 시점.",
-  "updatedAt": "2026-12-11T19:24:50.072Z",
+  "updatedAt": "2026-12-12T00:26:53.254Z",
   "isRealtime": false
 }

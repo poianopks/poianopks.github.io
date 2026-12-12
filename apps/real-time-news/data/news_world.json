@@ -1,5 +1,145 @@
 [
   {
+    "id": "CNBC-11-2026-12-11T23:39:15.000Z",
+    "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+    "description": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
+    "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T23:39:15.000Z"
+  },
+  {
+    "id": "MarketWatch-1-2026-12-11T22:33:00.000Z",
+    "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+    "description": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+    "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T22:33:00.000Z"
+  },
+  {
+    "id": "MarketWatch-2-2026-12-11T22:27:00.000Z",
+    "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+    "description": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+    "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T22:27:00.000Z"
+  },
+  {
+    "id": "MarketWatch-3-2026-12-11T22:23:00.000Z",
+    "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+    "description": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
+    "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T22:23:00.000Z"
+  },
+  {
+    "id": "MarketWatch-4-2026-12-11T22:08:00.000Z",
+    "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+    "description": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
+    "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T22:08:00.000Z"
+  },
+  {
+    "id": "MarketWatch-5-2026-12-11T22:00:00.000Z",
+    "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+    "description": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+    "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T22:00:00.000Z"
+  },
+  {
+    "id": "CNBC-1-2026-12-11T21:41:41.000Z",
+    "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+    "description": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+    "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T21:41:41.000Z"
+  },
+  {
+    "id": "MarketWatch-6-2026-12-11T21:41:00.000Z",
+    "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+    "description": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
+    "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T21:41:00.000Z"
+  },
+  {
+    "id": "MarketWatch-7-2026-12-11T21:29:00.000Z",
+    "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
+    "description": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
+    "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T21:29:00.000Z"
+  },
+  {
+    "id": "MarketWatch-9-2026-12-11T20:59:00.000Z",
+    "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+    "description": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+    "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T20:59:00.000Z"
+  },
+  {
+    "id": "CNBC-19-2026-12-11T20:37:45.000Z",
+    "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+    "description": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+    "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T20:37:45.000Z"
+  },
+  {
+    "id": "CNBC-6-2026-12-11T20:23:20.000Z",
+    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+    "description": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+    "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T20:23:20.000Z"
+  },
+  {
+    "id": "CNBC-10-2026-12-11T19:52:02.000Z",
+    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+    "description": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+    "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T19:52:02.000Z"
+  },
+  {
+    "id": "CNBC-13-2026-12-11T19:25:30.000Z",
+    "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+    "description": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
+    "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-11T19:25:30.000Z"
+  },
+  {
     "id": "CNBC-14-2026-12-11T19:23:22.000Z",
     "title": "Meta soars in a tough week for the market. What's going right there",
     "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
@@ -10,17 +150,7 @@
     "publishedAt": "2026-12-11T19:23:22.000Z"
   },
   {
-    "id": "CNBC-16-2026-12-11T19:21:19.000Z",
-    "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
-    "description": "The multi-year run for growth stocks has ended in 2026. Is value investing back in a way that should stick with investors?",
-    "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T19:21:19.000Z"
-  },
-  {
-    "id": "CNBC-3-2026-12-11T19:00:01.000Z",
+    "id": "CNBC-7-2026-12-11T19:00:01.000Z",
     "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
     "description": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
@@ -30,57 +160,7 @@
     "publishedAt": "2026-12-11T19:00:01.000Z"
   },
   {
-    "id": "MarketWatch-0-2026-12-11T18:56:00.000Z",
-    "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-    "description": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-    "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T18:56:00.000Z"
-  },
-  {
-    "id": "CNBC-2-2026-12-11T18:52:51.000Z",
-    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-    "description": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-    "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T18:52:51.000Z"
-  },
-  {
-    "id": "MarketWatch-1-2026-12-11T18:35:00.000Z",
-    "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-    "description": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
-    "url": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T18:35:00.000Z"
-  },
-  {
-    "id": "MarketWatch-2-2026-12-11T18:34:00.000Z",
-    "title": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?",
-    "description": "Also in Weekend Reads: A possible bottom for bitcoin, year-end tax moves and advice from the Moneyist.",
-    "url": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T18:34:00.000Z"
-  },
-  {
-    "id": "MarketWatch-3-2026-12-11T18:15:00.000Z",
-    "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
-    "description": "Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.",
-    "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T18:15:00.000Z"
-  },
-  {
-    "id": "CNBC-6-2026-12-11T18:05:32.000Z",
+    "id": "CNBC-12-2026-12-11T18:05:32.000Z",
     "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
     "description": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
     "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
@@ -90,67 +170,7 @@
     "publishedAt": "2026-12-11T18:05:32.000Z"
   },
   {
-    "id": "MarketWatch-4-2026-12-11T18:01:00.000Z",
-    "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-    "description": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
-    "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T18:01:00.000Z"
-  },
-  {
-    "id": "CNBC-5-2026-12-11T17:59:51.000Z",
-    "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
-    "description": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
-    "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T17:59:51.000Z"
-  },
-  {
-    "id": "CNBC-1-2026-12-11T17:57:33.000Z",
-    "title": "Congress gets closer to averting government shutdown after Senate vote",
-    "description": "House and Senate Republicans had been at odds over whether to include additional priorities, like the NDAA and the farm bill, in the funding package.",
-    "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T17:57:33.000Z"
-  },
-  {
-    "id": "CNBC-18-2026-12-11T17:51:51.000Z",
-    "title": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-    "description": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-    "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T17:51:51.000Z"
-  },
-  {
-    "id": "MarketWatch-6-2026-12-11T17:49:00.000Z",
-    "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
-    "description": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
-    "url": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T17:49:00.000Z"
-  },
-  {
-    "id": "MarketWatch-7-2026-12-11T17:49:00.000Z",
-    "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-    "description": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
-    "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T17:49:00.000Z"
-  },
-  {
-    "id": "CNBC-9-2026-12-11T17:46:22.000Z",
+    "id": "CNBC-16-2026-12-11T17:46:22.000Z",
     "title": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
     "description": "National Economic Council Director Kevin Hassett, a member of President Donald Trump's committee investigating Cook, said the process is transparent and fair.",
     "url": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
@@ -160,74 +180,14 @@
     "publishedAt": "2026-12-11T17:46:22.000Z"
   },
   {
-    "id": "CNBC-0-2026-12-11T17:19:37.000Z",
-    "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-    "description": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
-    "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+    "id": "CNBC-9-2026-12-11T15:29:07.000Z",
+    "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+    "description": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+    "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-11T17:19:37.000Z"
-  },
-  {
-    "id": "CNBC-19-2026-12-11T16:45:01.000Z",
-    "title": "Is it rude to skip your work holiday party? Etiquette experts say it’s ‘mandatory fun’",
-    "description": "The office holiday party might seem like a drag, but skipping it could have consequences, according to experts.",
-    "url": "https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T16:45:01.000Z"
-  },
-  {
-    "id": "CNBC-4-2026-12-11T16:23:44.000Z",
-    "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-    "description": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-    "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T16:23:44.000Z"
-  },
-  {
-    "id": "CNBC-7-2026-12-11T16:07:17.000Z",
-    "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-    "description": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
-    "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T16:07:17.000Z"
-  },
-  {
-    "id": "CNBC-10-2026-12-11T14:46:51.000Z",
-    "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-    "description": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
-    "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T14:46:51.000Z"
-  },
-  {
-    "id": "CNBC-13-2026-12-11T14:01:23.000Z",
-    "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-    "description": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-    "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T14:01:23.000Z"
-  },
-  {
-    "id": "CNBC-17-2026-12-11T12:42:27.000Z",
-    "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-    "description": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
-    "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-11T12:42:27.000Z"
+    "publishedAt": "2026-12-11T15:29:07.000Z"
   },
   {
     "id": "WSJ Markets-0-2025-01-27T19:26:00.000Z",
