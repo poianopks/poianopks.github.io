@@ -9,7 +9,7 @@
       "price": 175900,
       "change": -11000,
       "changePercent": -5.8855,
-      "volume": "17.61M",
+      "volume": "15.84M",
       "week52High": 374500,
       "week52Low": 102700,
       "distFromHigh": -53.03070761014686,
@@ -29,7 +29,7 @@
       "price": 1165000,
       "change": -103000,
       "changePercent": -8.123028,
-      "volume": "3.36M",
+      "volume": "3.03M",
       "week52High": 2987000,
       "week52Low": 525000,
       "distFromHigh": -60.99765651155005,
@@ -134,7 +134,7 @@
       "week52Low": 153.6,
       "distFromHigh": -58.460661345496014,
       "trailingPE": 27.14605,
-      "forwardPE": 14.842247
+      "forwardPE": 14.8680525
     },
     {
       "symbol": "KLAC",
@@ -181,7 +181,7 @@
       "week52High": 142.35,
       "week52Low": 34.95,
       "distFromHigh": -61.608710923779405,
-      "forwardPE": 30.559921
+      "forwardPE": 30.507889
     },
     {
       "symbol": "QCOM",
@@ -212,8 +212,8 @@
       "week52High": 495,
       "week52Low": 278,
       "distFromHigh": -29.13131313131313,
-      "trailingPE": 44.517765,
-      "forwardPE": 18.190378
+      "trailingPE": 37.679913,
+      "forwardPE": 11.41652
     },
     {
       "symbol": "TXN",
@@ -273,7 +273,7 @@
       "description": "마이크론 +6.62% 강세 — 메모리 가격 상승·재고 정상화 기대"
     }
   ],
-  "updatedAt": "2026-12-12T00:26:56.983Z",
+  "updatedAt": "2026-12-12T14:57:27.846Z",
   "marketStatus": "장마감",
   "isRealtime": false
 }

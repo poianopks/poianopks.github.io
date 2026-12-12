@@ -46,8 +46,8 @@
     }
   ],
   "overallSignal": "yellow",
-  "updatedAt": "2026-12-12T00:26:56.984Z",
-  "marketStatus": "애프터마켓",
+  "updatedAt": "2026-12-12T14:57:27.848Z",
+  "marketStatus": "장마감",
   "vixLevel": 23.25,
-  "isRealtime": true
+  "isRealtime": false
 }

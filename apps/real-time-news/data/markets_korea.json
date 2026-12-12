@@ -136,55 +136,55 @@
   "kospiReturns": [
     {
       "label": "1주일",
-      "fromDate": "2026-12-04",
-      "fromClose": 5242,
-      "toClose": 5351,
-      "returnPct": 2.09,
+      "fromDate": "2026-12-07",
+      "fromClose": 5224,
+      "toClose": 5064,
+      "returnPct": -3.06,
       "isATH": false
     },
     {
       "label": "1개월",
-      "fromDate": "2026-11-12",
-      "fromClose": 5343,
-      "toClose": 5351,
-      "returnPct": 0.16,
+      "fromDate": "2026-11-13",
+      "fromClose": 5291,
+      "toClose": 5064,
+      "returnPct": -4.28,
       "isATH": false
     },
     {
       "label": "3개월",
-      "fromDate": "2026-09-11",
-      "fromClose": 6910,
-      "toClose": 5351,
-      "returnPct": -22.56,
+      "fromDate": "2026-09-14",
+      "fromClose": 6684,
+      "toClose": 5064,
+      "returnPct": -24.24,
       "isATH": false
     },
     {
       "label": "6개월",
-      "fromDate": "2026-06-12",
-      "fromClose": 8124,
-      "toClose": 5351,
-      "returnPct": -34.13,
+      "fromDate": "2026-06-15",
+      "fromClose": 8546,
+      "toClose": 5064,
+      "returnPct": -40.74,
       "isATH": false
     },
     {
       "label": "1년",
       "fromDate": "2025-12-12",
       "fromClose": 4167,
-      "toClose": 5351,
-      "returnPct": 28.41,
+      "toClose": 5064,
+      "returnPct": 21.53,
       "isATH": false
     },
     {
       "label": "2년",
-      "fromDate": "2024-12-12",
-      "fromClose": 2482,
-      "toClose": 5351,
-      "returnPct": 115.59,
+      "fromDate": "2024-12-13",
+      "fromClose": 2494,
+      "toClose": 5064,
+      "returnPct": 103.02,
       "isATH": false
     }
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2026-12-12T00:26:52.377Z",
+  "updatedAt": "2026-12-12T14:57:22.898Z",
   "isRealtime": false
 }
