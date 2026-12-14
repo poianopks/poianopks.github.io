@@ -30,6 +30,7 @@ for n in notes:
     m=n['m'];s0=min(keys,key=lambda q:abs(q-m));x=smp[s0];rate=2**((m-s0)/12)
     d=n['d']
     if n['g']=='ballad' and n['h']=='L': d=max(d,barEnd[n['bar']]-n['t']-.03)   # 페달
+    if n['g']=='trot' and n['h']=='L' and n['pos']!=0: d=min(d,.16)
     L=int((d+1.4)*SR);idx=np.arange(L)*rate;idx=idx[idx<len(x)-1]
     i0=idx.astype(int);fr=(idx-i0)[:,None];y=x[i0]*(1-fr)+x[i0+1]*fr
     env=np.ones(len(y),np.float32);r=int(d*SR)
@@ -39,6 +40,10 @@ for n in notes:
     if n['g']=='tango' and n['h']=='L' and n['pos'] in (0,2): v*=1.2
     if n['g']=='jazz' and n['h']=='R' and abs(n['pos']%1)>.1: v*=.82
     if n['g']=='ballad': v*=.85
+    if n['g']=='trot' and n['h']=='L':
+        if n['pos']==0: v*=1.5
+        else: v*=1.25; d=min(d,.16)
+    if n['g']=='trot' and n['h']=='R': v*=1.08
     v*=1+rng.uniform(-.05,.05);t=n['t']+rng.uniform(-.006,.006)
     st=int(t*SR);e=min(len(buf),st+len(y));buf[st:e]+=(y*env[:,None]*v)[:e-st]
 irL=int(2.2*SR);xx=np.arange(irL)/SR

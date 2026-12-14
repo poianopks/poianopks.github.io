@@ -17,7 +17,7 @@ CT={"Eb":("Eb2","Bb2","Eb3","G3"),"Fm/Ab":("Ab2","C3","F3","Ab3"),"Bb7":("Bb2","
 def lh(style,ch):
     r,a,b,c=CT[ch]
     if style=="tango": return f"{r}:de {r}:s {a}:e {b}:e {r}:de {r}:s {a}:e {b}:e","5 5 2 1 5 5 2 1"
-    if style=="trot":  return f"{r}:q {b}+{c}:q {a}:q {b}+{c}:q","5 2+1 3 2+1"
+    if style=="trot":  return f"{r}:q {b}+{c}:e {b}+{c}:e {b}+{c}:q {b}+{c}:q","5 2+1 2+1 2+1 2+1"
     if style=="jazz":  return f"{r}:q {a}:q {b}:q {a}:q","5 2 1 2"
     if style=="ballad":return f"{r}:e {a}:e {b}:e {c}:e {b}:e {a}:e {b}:e {c}:e","5 3 2 1 2 3 2 1"
     if style=="waltz": return f"{r}:q {a}+{b}+{c}:q {a}+{b}+{c}:q","5 3+2+1 3+2+1"
@@ -50,7 +50,8 @@ waltz["bars"][-1][3:]=["Eb2+Eb3:dh","5+1"]
 G=[g44("tango","탱고","Tango",112,"tango",False,"왼손 하바네라 '쿵-따 쿵 쿵'. 오른손은 또박또박 끊어서(스타카토). 끝은 '빰! 빰!'",
       end=["Eb","Eb5:q r:e Eb4:e r:h","5 1","Eb2+Eb3:q r:e Eb2:e r:h","5+1 5"]),
    waltz,
-   g44("trot","트로트","Trot",126,"trot",False,"'쿵짝 쿵짝' 2박 리듬. 오른손은 '따-안 따'(점8분+16분)로 흥겹게 꺾어서.",mel=trotify),
+   g44("trot","트로트","Trot",138,"trot",False,"왼손 '쿵 짜작 짝 짝'! 첫 박 '쿵'은 낮은 베이스를 묵직하게, '짜작 짝 짝'은 화음을 짧게 톡톡 끊어서. 오른손은 '따-안 따'(점8분+16분)로 꺾어서 구성지게. 끝은 '빰 빠바 빰!'",mel=trotify,
+      end=["Eb","Eb5:q Bb4:e G4:e Eb4:q r:q","5 3 2 1","Eb2:q Bb2+Eb3+G3:e Bb2+Eb3+G3:e Eb2+Eb3:q r:q","5 3+2+1 3+2+1 5+1"]),
    g44("jazz","재즈 스윙","Jazz Swing",132,"jazz",True,"8분음표를 '따-다 따-다' 튕기듯(스윙). 왼손은 한 박에 한 음씩 걸어가는 베이스(워킹 베이스).",),
    g44("ballad","발라드","Ballad",78,"ballad",False,"느리고 부드럽게. 왼손은 8분음표로 화음을 펼쳐서(아르페지오) 물 흐르듯. 페달을 마디마다 갈아 밟아요.")]
 for g in G:
