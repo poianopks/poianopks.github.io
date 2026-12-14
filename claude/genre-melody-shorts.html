@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>왼손만 바꾸면 장르가 바뀐다 · 쇼츠 모음</title>
+<meta name="description" content="같은 멜로디, 왼손 반주만 바꿔 장르가 바뀌는 피아노 쇼츠. 엘리제를 위하여 (클래식·재즈·보사노바), 소녀의 기도 (탱고·왈츠·트로트). 손가락 번호와 반주 악보."/>
+<style>
+:root{--bg:#fffaf3;--fg:#1d1b26;--card:#fff;--line:#e6dccb;--accent:#b8461e}
+@media (prefers-color-scheme:dark){:root{--bg:#16141c;--fg:#f3efe6;--card:#221f2b;--line:#3a3546;--accent:#ff8a5c}}
+body{margin:0;background:var(--bg);color:var(--fg);font:20px/1.7 "Noto Sans KR",system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:18px 16px 80px}
+h1{font-size:30px;line-height:1.35;margin:.3em 0}
+h2{font-size:25px;margin:1.6em 0 .5em;border-left:6px solid var(--accent);padding-left:10px}
+.lead{font-size:21px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.vids{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.vids .v{width:300px;max-width:100%}
+.v iframe,.v video{width:100%;aspect-ratio:9/16;border:0;border-radius:12px;background:#000}
+.v p{margin:.3em 0;font-size:17px;text-align:center}
+.g{display:inline-block;color:#fff;border-radius:999px;padding:2px 14px;font-weight:800;margin:2px 4px 2px 0}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td,th{border:1px solid var(--line);padding:6px 8px;vertical-align:top}
+td:first-child,th:first-child{white-space:nowrap}
+th{background:rgba(184,70,30,.12)}
+code{font-size:15px;word-break:break-all}
+.small{font-size:16px;opacity:.85}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main class="wrap">
+<p class="small"><a href="index.html">← 피아노 음악 공부방</a></p>
+<h1>🎹 왼손만 바꾸면 장르가 바뀐다!</h1>
+<p class="lead">오른손 멜로디는 그대로 두고, <b>왼손 반주 리듬만</b> 바꿨어요. 같은 곡이 클래식도 되고 재즈, 탱고, 트로트도 돼요. 두 곡 모두 저작권이 끝난 옛 명곡이에요.</p>
+
+<h2>📺 쇼츠 두 편</h2>
+<div class="vids">
+ <div class="v"><iframe src="https://www.youtube.com/embed/hWIPRJq4Rks" title="소녀의 기도 3장르" loading="lazy" allowfullscreen></iframe>
+  <p><b>소녀의 기도</b> (바다르제프스카, 1856)<br><span class="g" style="background:#d62b45">탱고</span><span class="g" style="background:#d6a21e">왈츠</span><span class="g" style="background:#e8409a">트로트</span><br><a href="https://youtube.com/shorts/hWIPRJq4Rks">유튜브에서 보기</a></p></div>
+ <div class="v"><iframe src="https://www.youtube.com/embed/vC9kXZX-JxI" title="엘리제를 위하여 3장르" loading="lazy" allowfullscreen></iframe>
+  <p><b>엘리제를 위하여</b> (베토벤, 1810)<br><span class="g" style="background:#8a5cf6">클래식</span><span class="g" style="background:#e8a317">재즈</span><span class="g" style="background:#16a3a3">보사노바</span><br><a href="https://youtube.com/shorts/vC9kXZX-JxI">유튜브에서 보기</a></p></div>
+</div>
+<p class="small">유튜브가 안 열리면: <a href="media/prayer-genre/prayer-genre-shorts.mp4">소녀의 기도 영상 파일</a></p>
+
+<h2>🎼 장르마다 바뀌는 왼손</h2>
+<div id="tables"></div>
+
+<h2>👀 영상 보는 법</h2>
+<div class="card">
+<p>① 위에서 막대가 내려와 건반에 닿으면 그 건반을 눌러요.</p>
+<p>② 막대 위 숫자는 <b>손가락 번호</b>예요. 1 = 엄지, 2 = 검지, 3 = 가운뎃손가락, 4 = 약지, 5 = 새끼.</p>
+<p>③ 하늘색 막대는 <b>왼손</b>, 장르 색 막대는 <b>오른손</b>이에요.</p>
+<p>④ 처음엔 왼손만 따라 쳐 보세요. 리듬이 몸에 붙으면 오른손을 더해요.</p>
+</div>
+
+<p class="small">소리와 그림은 악보를 바탕으로 직접 만들었어요 (남의 녹음, 남의 그림 없음). 데이터: <code>js/prayer-genre-data.js</code>, <code>js/elise-genre-data.js</code></p>
+</main>
+<script src="js/prayer-genre-data.js"></script>
+<script src="js/elise-genre-data.js"></script>
+<script>
+(function(){
+var NM={"Eb":"미♭","Bb":"시♭","Ab":"라♭","F#":"파♯","G#":"솔♯","D#":"레♯","C":"도","D":"레","E":"미","F":"파","G":"솔","A":"라","B":"시"};
+var LEN={s:"16분",e:"8분",de:"점8분",q:"4분",dq:"점4분",h:"2분",dh:"점2분",w:"온"};
+function nm(n){var m=/^([A-G][#b]?)(\d)$/.exec(n);return m?(NM[m[1]]||m[1]):n;}
+function tok(t){var p=t.split(":");if(p[0]==="r")return "쉼("+LEN[p[1]]+")";return p[0].split("+").map(nm).join("·")+"("+LEN[p[1]]+")";}
+function sec(title,G,colors){
+ var h='<h3 style="font-size:23px">'+title+'</h3>';
+ G.forEach(function(g,gi){
+  var b=g.bars[0];
+  h+='<div class="card"><p><span class="g" style="background:'+colors[gi]+'">'+g.name+'</span> '+g.sig+' 박자, 빠르기 '+g.bpm+'</p><p>'+g.note+'</p>';
+  h+='<table><tr><th>첫 마디</th><th>음</th><th>손가락</th></tr>';
+  h+='<tr><td>오른손</td><td>'+b[1].split(" ").map(tok).join(" ")+'</td><td>'+b[2]+'</td></tr>';
+  h+='<tr><td>왼손</td><td>'+b[3].split(" ").map(tok).join(" ")+'</td><td>'+b[4]+'</td></tr></table></div>';
+ });
+ return h;
+}
+var el=document.getElementById("tables"),h="";
+if(window.PRAYER_GENRE)h+=sec("소녀의 기도 (내림마장조 ♭3)",window.PRAYER_GENRE,["#d62b45","#d6a21e","#e8409a"]);
+if(window.ELISE)h+=sec("엘리제를 위하여 (가단조)",window.ELISE,["#8a5cf6","#e8a317","#16a3a3"]);
+el.innerHTML=h;
+})();
+</script>
+</body>
+</html>
