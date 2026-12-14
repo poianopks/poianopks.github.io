@@ -34,6 +34,17 @@
 - 녹화·소리 도구: `_handoff/2026-12-10_엘리제_맥스튜디오에게/tools/` (rec.js 프레임 캡처, render.sh 병렬 녹화와 합치기, ser.py 의 render() 는 Salamander Grand Piano 샘플(CC BY 3.0)로 wav 만들기). 경로만 윈도우 폴더로 바꾸세요.
 - 소리: 남의 녹음 금지. Salamander 샘플로 음을 붙여 만들기. 발라드는 페달 느낌으로 길게.
 
+## 🎹 소리: 야마하 그랜드 피아노 음색 (선생님 말씀 「야마하 피아노 음색으로, 성의 있게」)
+- **Salamander Grand Piano V3 = 야마하 C5 그랜드 피아노**를 녹음한 무료 샘플이에요 (만든 이 Alexander Holm, 라이선스 CC BY 3.0, 출처 표기만 하면 됨). 이것을 써 주세요.
+- 이번에는 tonejs 의 가벼운 판(단3도마다 1개, 세기 1단계) 말고 **전체 판**(모든 음 가까이, 세기 여러 단계, 48kHz)을 받아서 써 주세요. 예: archive.org 의 「SalamanderGrandPianoV3」 또는 sfz 판. 받은 곳과 라이선스를 README 에 적어 주세요.
+- 다른 야마하 샘플을 쓸 때는 **무료이고 영상에 써도 되는 라이선스**인지 꼭 확인. 상용 음원(예: 유료 VST) 소리는 못 써요.
+- 성의 있게:
+  - 세기(벨로시티): 멜로디는 크게, 왼손 반주는 작게. 마디 첫 박 살짝 강조. 프레이즈 끝은 여리게.
+  - 장르마다 맛: 탱고 짧게 끊고 강하게, 왈츠 첫 박 무겁게, 트로트 흥겹게, 재즈 스윙 가볍게, 발라드 페달 길게 부드럽게.
+  - 사람처럼: 시간 ±10ms, 세기 ±5 정도 살짝 흔들기. 음 끝은 뚝 끊지 말고 짧게 줄어들게 (릴리스).
+  - 잔향은 작은 홀 정도, 마지막 음량 맞추기 (loudnorm -16 LUFS).
+- 영상 설명 끝에: "Piano sound: Salamander Grand Piano V3 (Yamaha C5) by Alexander Holm, CC BY 3.0"
+
 ## 결과물 두는 곳
 - 새 브랜치에서 작업 → PR (main 에 바로 push 하지 말고). 화면 `claude/prayer-genre5-video.html`, 영상 `claude/media/prayer-genre5/prayer-genre5-shorts.mp4` (25MB 이하), 썸네일 jpg.
 - 다 되면 **음악장르** 창으로 쪽지 (영상 위치, PR 번호). 서로 소통 쪽지방 https://pianopks-studio.com/mailbox/ 에도 한 줄.
