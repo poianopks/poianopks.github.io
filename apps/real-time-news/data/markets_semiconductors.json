@@ -6,17 +6,17 @@
       "nameKo": "삼성전자",
       "role": "DRAM/NAND/파운드리",
       "currency": "KRW",
-      "price": 175900,
-      "change": -11000,
-      "changePercent": -5.8855,
-      "volume": "15.84M",
+      "price": 175500,
+      "change": -400,
+      "changePercent": -0.22740194,
+      "volume": "16.91M",
       "week52High": 374500,
       "week52Low": 102700,
-      "distFromHigh": -53.03070761014686,
-      "priceToBook": 1.93,
+      "distFromHigh": -53.13751668891856,
+      "priceToBook": 1.89,
       "bps": 92903,
-      "trailingPE": 5.64,
-      "forwardPE": 3.95,
+      "trailingPE": 5.51,
+      "forwardPE": 3.85,
       "eps": 31809,
       "cnsEps": 45451
     },
@@ -26,17 +26,17 @@
       "nameKo": "SK하이닉스",
       "role": "DRAM/HBM",
       "currency": "KRW",
-      "price": 1165000,
-      "change": -103000,
-      "changePercent": -8.123028,
-      "volume": "3.03M",
+      "price": 1191000,
+      "change": 26000,
+      "changePercent": 2.2317595,
+      "volume": "2.76M",
       "week52High": 2987000,
       "week52Low": 525000,
-      "distFromHigh": -60.99765651155005,
-      "priceToBook": 2.75,
+      "distFromHigh": -60.12721794442585,
+      "priceToBook": 2.74,
       "bps": 433826,
-      "trailingPE": 4.56,
-      "forwardPE": 3.37,
+      "trailingPE": 4.54,
+      "forwardPE": 3.35,
       "eps": 261625,
       "cnsEps": 354185
     },
@@ -49,12 +49,12 @@
       "price": 127.53,
       "change": 1.9599991,
       "changePercent": 1.5608816,
-      "volume": "271.59M",
+      "volume": "273.73M",
       "week52High": 243.37,
       "week52Low": 123.88,
       "distFromHigh": -47.598307104408924,
       "trailingPE": 13.6981735,
-      "forwardPE": 7.658668
+      "forwardPE": 7.6634364
     },
     {
       "symbol": "ASML",
@@ -97,12 +97,12 @@
       "price": 756.75,
       "change": 46.97998,
       "changePercent": 6.619043,
-      "volume": "43.17M",
+      "volume": "43.56M",
       "week52High": 1255,
       "week52Low": 221.69,
       "distFromHigh": -39.701195219123505,
       "trailingPE": 10.180949,
-      "forwardPE": 3.716985
+      "forwardPE": 3.7257898
     },
     {
       "symbol": "AMAT",
@@ -113,7 +113,7 @@
       "price": 309.87,
       "change": 12.970001,
       "changePercent": 4.3684745,
-      "volume": "7.04M",
+      "volume": "7.13M",
       "week52High": 739.67,
       "week52Low": 246.92,
       "distFromHigh": -58.10699365933456,
@@ -129,7 +129,7 @@
       "price": 182.15,
       "change": 4.279999,
       "changePercent": 2.406251,
-      "volume": "12.00M",
+      "volume": "12.37M",
       "week52High": 438.5,
       "week52Low": 153.6,
       "distFromHigh": -58.460661345496014,
@@ -145,7 +145,7 @@
       "price": 142.1,
       "change": 5.850006,
       "changePercent": 4.2935824,
-      "volume": "9.76M",
+      "volume": "9.83M",
       "week52High": 307.37,
       "week52Low": 116.939,
       "distFromHigh": -53.769073104076526,
@@ -161,7 +161,7 @@
       "price": 420.28,
       "change": 12.829987,
       "changePercent": 3.1488492,
-      "volume": "24.01M",
+      "volume": "24.16M",
       "week52High": 658.52,
       "week52Low": 188.22,
       "distFromHigh": -36.17809633724109,
@@ -177,7 +177,7 @@
       "price": 54.65,
       "change": 1.3700027,
       "changePercent": 2.5713265,
-      "volume": "79.99M",
+      "volume": "80.29M",
       "week52High": 142.35,
       "week52Low": 34.95,
       "distFromHigh": -61.608710923779405,
@@ -192,11 +192,11 @@
       "price": 155.65,
       "change": 3.6899872,
       "changePercent": 2.4282622,
-      "volume": "7.74M",
+      "volume": "7.75M",
       "week52High": 259.92,
       "week52Low": 121.99,
       "distFromHigh": -40.11618959679902,
-      "trailingPE": 11.927202,
+      "trailingPE": 12.255905,
       "forwardPE": 12.818052
     },
     {
@@ -208,7 +208,7 @@
       "price": 350.8,
       "change": 28.139984,
       "changePercent": 8.72125,
-      "volume": "58.05M",
+      "volume": "59.67M",
       "week52High": 495,
       "week52Low": 278,
       "distFromHigh": -29.13131313131313,
@@ -234,25 +234,25 @@
   ],
   "cyclePosition": "하락",
   "cycleSignal": "red",
-  "cycleSummary": "반도체 섹터가 52주 고점 대비 평균 44.5% 하회 중입니다. 싸이클 하락 국면 — 저가 매수 타이밍인지 추가 데이터 확인 필요.",
+  "cycleSummary": "반도체 섹터가 52주 고점 대비 평균 44.4% 하회 중입니다. 싸이클 하락 국면 — 저가 매수 타이밍인지 추가 데이터 확인 필요.",
   "signals": [
     {
       "label": "섹터 평균 등락",
-      "value": "+2.27%",
+      "value": "+3.41%",
       "signal": "green",
-      "description": "12종목 평균 +2.27% — 섹터 전반 강세, 싸이클 모멘텀 확인"
+      "description": "12종목 평균 +3.41% — 섹터 전반 강세, 싸이클 모멘텀 확인"
     },
     {
       "label": "52주 고점 거리",
-      "value": "평균 -44.47%",
+      "value": "평균 -44.41%",
       "signal": "green",
-      "description": "고점 44.5% 하회 — 저가 구간 진입 가능성"
+      "description": "고점 44.4% 하회 — 저가 구간 진입 가능성"
     },
     {
       "label": "상승 종목 수",
-      "value": "12 / 14",
+      "value": "13 / 14",
       "signal": "green",
-      "description": "12개 상승 — 광범위한 강세, 섹터 전반 모멘텀 강"
+      "description": "13개 상승 — 광범위한 강세, 섹터 전반 모멘텀 강"
     },
     {
       "label": "장비주 CAPEX 선행지표",
@@ -273,7 +273,7 @@
       "description": "마이크론 +6.62% 강세 — 메모리 가격 상승·재고 정상화 기대"
     }
   ],
-  "updatedAt": "2026-12-12T14:57:27.846Z",
+  "updatedAt": "2026-12-14T11:00:33.790Z",
   "marketStatus": "장마감",
   "isRealtime": false
 }

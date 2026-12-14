@@ -35,10 +35,10 @@
     {
       "name": "VIX 공포지수",
       "symbol": "^VIX",
-      "value": 23.25,
-      "change": -2.9799995,
-      "changePercent": -11.361034,
-      "previousClose": 26.23
+      "value": 23.84,
+      "change": 0.59000015,
+      "changePercent": 2.536544,
+      "previousClose": 23.25
     }
   ],
   "topGainers": [
@@ -48,7 +48,7 @@
       "price": 687.34,
       "change": 38,
       "changePercent": 5.8520956,
-      "volume": "22.20M"
+      "volume": "22.30M"
     },
     {
       "symbol": "NVDA",
@@ -56,7 +56,7 @@
       "price": 127.53,
       "change": 1.9599991,
       "changePercent": 1.5608816,
-      "volume": "271.59M"
+      "volume": "273.73M"
     },
     {
       "symbol": "AMZN",
@@ -64,7 +64,7 @@
       "price": 252.39,
       "change": 2.5,
       "changePercent": 1.0004402,
-      "volume": "36.14M"
+      "volume": "36.23M"
     },
     {
       "symbol": "JNJ",
@@ -80,7 +80,7 @@
       "price": 349.17,
       "change": 1.3000183,
       "changePercent": 0.37370807,
-      "volume": "31.09M"
+      "volume": "31.27M"
     }
   ],
   "topLosers": [
@@ -106,7 +106,7 @@
       "price": 268.85,
       "change": -3.130005,
       "changePercent": -1.1508217,
-      "volume": "42.48M"
+      "volume": "44.91M"
     },
     {
       "symbol": "AAPL",
@@ -114,7 +114,7 @@
       "price": 338.65,
       "change": -2.7799988,
       "changePercent": -0.81422216,
-      "volume": "40.73M"
+      "volume": "41.33M"
     },
     {
       "symbol": "BRK-B",
@@ -125,7 +125,7 @@
       "volume": "4.71M"
     }
   ],
-  "updatedAt": "2026-12-12T14:57:18.503Z",
-  "marketStatus": "장마감",
-  "isRealtime": false
+  "updatedAt": "2026-12-14T11:00:18.896Z",
+  "marketStatus": "프리마켓",
+  "isRealtime": true
 }
