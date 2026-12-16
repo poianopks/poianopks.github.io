@@ -1,6 +1,76 @@
 [
   {
-    "id": "CNBC-0-2026-12-16T02:54:29.000Z",
+    "id": "CNBC-0-2026-12-16T10:12:03.000Z",
+    "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+    "description": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
+    "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T10:12:03.000Z"
+  },
+  {
+    "id": "MarketWatch-0-2026-12-16T10:11:00.000Z",
+    "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
+    "description": "With the unpredictability of geopolitics and markets’ reaction to them in mind, Indosuez Wealth Management outlined a list of potential surprises that might wrongfoot investors in 2027.",
+    "url": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T10:11:00.000Z"
+  },
+  {
+    "id": "CNBC-2-2026-12-16T10:08:15.000Z",
+    "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+    "description": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
+    "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T10:08:15.000Z"
+  },
+  {
+    "id": "MarketWatch-1-2026-12-16T09:23:00.000Z",
+    "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+    "description": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases next year.",
+    "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T09:23:00.000Z"
+  },
+  {
+    "id": "CNBC-4-2026-12-16T07:58:06.000Z",
+    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+    "description": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+    "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T07:58:06.000Z"
+  },
+  {
+    "id": "CNBC-1-2026-12-16T07:25:17.000Z",
+    "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+    "description": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+    "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T07:25:17.000Z"
+  },
+  {
+    "id": "CNBC-14-2026-12-16T03:40:23.000Z",
+    "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+    "description": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
+    "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T03:40:23.000Z"
+  },
+  {
+    "id": "CNBC-5-2026-12-16T02:54:29.000Z",
     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
     "description": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
@@ -10,7 +80,7 @@
     "publishedAt": "2026-12-16T02:54:29.000Z"
   },
   {
-    "id": "MarketWatch-0-2026-12-16T02:30:00.000Z",
+    "id": "MarketWatch-2-2026-12-16T02:30:00.000Z",
     "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
     "description": "‘I left the jewelry box at my father’s house for personal reasons’",
     "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
@@ -20,7 +90,7 @@
     "publishedAt": "2026-12-16T02:30:00.000Z"
   },
   {
-    "id": "MarketWatch-1-2026-12-16T02:15:00.000Z",
+    "id": "MarketWatch-3-2026-12-16T02:15:00.000Z",
     "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
     "description": "“My career was in finance, so I am savvier than many about money.”",
     "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
@@ -30,7 +100,7 @@
     "publishedAt": "2026-12-16T02:15:00.000Z"
   },
   {
-    "id": "MarketWatch-3-2026-12-16T01:35:00.000Z",
+    "id": "MarketWatch-5-2026-12-16T01:35:00.000Z",
     "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
     "description": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
     "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
@@ -40,7 +110,7 @@
     "publishedAt": "2026-12-16T01:35:00.000Z"
   },
   {
-    "id": "CNBC-1-2026-12-16T01:30:39.000Z",
+    "id": "CNBC-6-2026-12-16T01:30:39.000Z",
     "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
     "description": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
     "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
@@ -50,7 +120,7 @@
     "publishedAt": "2026-12-16T01:30:39.000Z"
   },
   {
-    "id": "CNBC-2-2026-12-16T01:16:48.000Z",
+    "id": "CNBC-10-2026-12-16T01:16:48.000Z",
     "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
     "description": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
     "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
@@ -60,27 +130,7 @@
     "publishedAt": "2026-12-16T01:16:48.000Z"
   },
   {
-    "id": "CNBC-14-2026-12-15T23:30:07.000Z",
-    "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
-    "description": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
-    "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-15T23:30:07.000Z"
-  },
-  {
-    "id": "CNBC-6-2026-12-15T22:12:47.000Z",
-    "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-    "description": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
-    "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-15T22:12:47.000Z"
-  },
-  {
-    "id": "CNBC-8-2026-12-15T21:48:51.000Z",
+    "id": "CNBC-9-2026-12-15T21:48:51.000Z",
     "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
     "description": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
     "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
@@ -90,7 +140,7 @@
     "publishedAt": "2026-12-15T21:48:51.000Z"
   },
   {
-    "id": "MarketWatch-7-2026-12-15T21:44:00.000Z",
+    "id": "MarketWatch-9-2026-12-15T21:44:00.000Z",
     "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
     "description": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
     "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
@@ -100,27 +150,7 @@
     "publishedAt": "2026-12-15T21:44:00.000Z"
   },
   {
-    "id": "MarketWatch-8-2026-12-15T21:24:00.000Z",
-    "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-    "description": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
-    "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-15T21:24:00.000Z"
-  },
-  {
-    "id": "MarketWatch-9-2026-12-15T21:08:00.000Z",
-    "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-    "description": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
-    "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-15T21:08:00.000Z"
-  },
-  {
-    "id": "CNBC-5-2026-12-15T20:34:26.000Z",
+    "id": "CNBC-13-2026-12-15T20:34:26.000Z",
     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
     "description": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
     "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
@@ -130,37 +160,7 @@
     "publishedAt": "2026-12-15T20:34:26.000Z"
   },
   {
-    "id": "CNBC-18-2026-12-15T20:28:45.000Z",
-    "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
-    "description": "IRS Taxpayer Assistance Centers have been \"consistently understaffed\" since at least fiscal year 2022, according to the Government Accountability Office.",
-    "url": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-15T20:28:45.000Z"
-  },
-  {
-    "id": "CNBC-16-2026-12-15T20:25:57.000Z",
-    "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-    "description": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
-    "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-15T20:25:57.000Z"
-  },
-  {
-    "id": "CNBC-13-2026-12-15T20:10:10.000Z",
-    "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-    "description": "Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.",
-    "url": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-15T20:10:10.000Z"
-  },
-  {
-    "id": "CNBC-15-2026-12-15T19:55:58.000Z",
+    "id": "CNBC-17-2026-12-15T19:55:58.000Z",
     "title": "How falling oil prices can take pressure off the Fed and help stocks",
     "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
     "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
@@ -170,27 +170,7 @@
     "publishedAt": "2026-12-15T19:55:58.000Z"
   },
   {
-    "id": "CNBC-19-2026-12-15T19:25:23.000Z",
-    "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-    "description": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
-    "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-15T19:25:23.000Z"
-  },
-  {
-    "id": "CNBC-17-2026-12-15T18:28:58.000Z",
-    "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-    "description": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
-    "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-15T18:28:58.000Z"
-  },
-  {
-    "id": "CNBC-12-2026-12-15T18:04:42.000Z",
+    "id": "CNBC-19-2026-12-15T18:04:42.000Z",
     "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
     "description": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
     "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
@@ -200,7 +180,7 @@
     "publishedAt": "2026-12-15T18:04:42.000Z"
   },
   {
-    "id": "CNBC-7-2026-12-15T13:30:01.000Z",
+    "id": "CNBC-8-2026-12-15T13:30:01.000Z",
     "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
     "description": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
@@ -210,7 +190,17 @@
     "publishedAt": "2026-12-15T13:30:01.000Z"
   },
   {
-    "id": "CNBC-9-2026-12-15T08:33:48.000Z",
+    "id": "CNBC-7-2026-12-15T12:45:08.000Z",
+    "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+    "description": "It marks the Reserve Bank of Australia’s first gold divestment in almost 30 years.",
+    "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-15T12:45:08.000Z"
+  },
+  {
+    "id": "CNBC-15-2026-12-15T08:33:48.000Z",
     "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
     "description": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
     "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
@@ -220,7 +210,7 @@
     "publishedAt": "2026-12-15T08:33:48.000Z"
   },
   {
-    "id": "CNBC-10-2026-12-15T04:43:03.000Z",
+    "id": "CNBC-16-2026-12-15T04:43:03.000Z",
     "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
     "description": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
     "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
