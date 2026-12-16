@@ -7,9 +7,9 @@
     "중간 강도 추세 (S&P500 -1.30%) — 방향성은 있으나 확신은 보통"
   ],
   "sentiment": "약세",
-  "updatedAt": "2026-12-15T22:58:28.034Z",
-  "marketStatus": "애프터마켓",
+  "updatedAt": "2026-12-16T02:56:27.656Z",
+  "marketStatus": "장마감",
   "vixLevel": 25.4,
   "vixChange": 3.210073,
-  "isRealtime": true
+  "isRealtime": false
 }
