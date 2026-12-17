@@ -1,156 +1,196 @@
 [
   {
-    "id": "CNBC-6-2026-12-16T17:52:01.000Z",
-    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-    "description": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
-    "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+    "id": "CNBC-3-2026-12-17T03:31:38.000Z",
+    "title": "Singapore exports growth plunges sharply in November, missing expectations by a wide margin",
+    "description": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+    "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-16T17:52:01.000Z"
+    "publishedAt": "2026-12-17T03:31:38.000Z"
   },
   {
-    "id": "CNBC-17-2026-12-16T17:42:22.000Z",
-    "title": "We're buying more of this high-quality stock as its sell-off continues",
-    "description": "In effect, we're getting that quarter's good news for free with today's purchase.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
+    "id": "CNBC-8-2026-12-17T01:39:29.000Z",
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "description": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+    "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-16T17:42:22.000Z"
+    "publishedAt": "2026-12-17T01:39:29.000Z"
   },
   {
-    "id": "CNBC-2-2026-12-16T17:37:36.000Z",
-    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-    "description": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-    "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+    "id": "CNBC-1-2026-12-17T01:34:16.000Z",
+    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+    "description": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+    "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-16T17:37:36.000Z"
+    "publishedAt": "2026-12-17T01:34:16.000Z"
   },
   {
-    "id": "MarketWatch-0-2026-12-16T17:35:00.000Z",
-    "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
-    "description": "Oracle, Snowflake and Twilio are among the software companies that don’t get enough credit from investors, according to Mizuho analysts.",
-    "url": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
+    "id": "CNBC-7-2026-12-17T01:22:57.000Z",
+    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+    "description": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+    "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T01:22:57.000Z"
+  },
+  {
+    "id": "CNBC-17-2026-12-17T01:16:01.000Z",
+    "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+    "description": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
+    "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T01:16:01.000Z"
+  },
+  {
+    "id": "CNBC-14-2026-12-17T01:14:18.000Z",
+    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+    "description": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
+    "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T01:14:18.000Z"
+  },
+  {
+    "id": "CNBC-2-2026-12-17T00:52:38.000Z",
+    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+    "description": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+    "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T00:52:38.000Z"
+  },
+  {
+    "id": "CNBC-6-2026-12-17T00:01:01.000Z",
+    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+    "description": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+    "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T00:01:01.000Z"
+  },
+  {
+    "id": "MarketWatch-3-2026-12-16T23:27:00.000Z",
+    "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+    "description": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+    "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
     "imageUrl": null,
     "source": "MarketWatch",
     "category": "글로벌",
-    "publishedAt": "2026-12-16T17:35:00.000Z"
+    "publishedAt": "2026-12-16T23:27:00.000Z"
   },
   {
-    "id": "CNBC-4-2026-12-16T17:30:02.000Z",
-    "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-    "description": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
-    "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+    "id": "CNBC-15-2026-12-16T23:14:02.000Z",
+    "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+    "description": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
+    "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-16T17:30:02.000Z"
+    "publishedAt": "2026-12-16T23:14:02.000Z"
   },
   {
-    "id": "CNBC-11-2026-12-16T17:18:16.000Z",
-    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-    "description": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department store.",
-    "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T17:18:16.000Z"
-  },
-  {
-    "id": "MarketWatch-1-2026-12-16T17:16:00.000Z",
-    "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-    "description": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
-    "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T17:16:00.000Z"
-  },
-  {
-    "id": "MarketWatch-2-2026-12-16T17:15:00.000Z",
-    "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-    "description": "“My career was in finance, so I am savvier than many about money.”",
-    "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T17:15:00.000Z"
-  },
-  {
-    "id": "CNBC-7-2026-12-16T17:00:01.000Z",
-    "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-    "description": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
-    "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T17:00:01.000Z"
-  },
-  {
-    "id": "MarketWatch-4-2026-12-16T16:54:00.000Z",
-    "title": "Micron’s stock pops as the company reveals an $8.5 billion chip deal with Apple",
-    "description": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
-    "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T16:54:00.000Z"
-  },
-  {
-    "id": "MarketWatch-6-2026-12-16T16:42:00.000Z",
-    "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-    "description": "The policy cannot act on the supply factors — military conflicts, trade wars, resource shortages — behind inflationary pressures.",
-    "url": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T16:42:00.000Z"
-  },
-  {
-    "id": "MarketWatch-7-2026-12-16T16:41:00.000Z",
+    "id": "MarketWatch-4-2026-12-16T22:48:00.000Z",
     "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
     "description": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
     "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
     "imageUrl": null,
     "source": "MarketWatch",
     "category": "글로벌",
-    "publishedAt": "2026-12-16T16:41:00.000Z"
+    "publishedAt": "2026-12-16T22:48:00.000Z"
   },
   {
-    "id": "CNBC-0-2026-12-16T16:39:42.000Z",
-    "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-    "description": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
-    "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T16:39:42.000Z"
-  },
-  {
-    "id": "MarketWatch-9-2026-12-16T16:04:00.000Z",
-    "title": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
-    "description": "Google’s latest cybersecurity model is capable of finding software vulnerabilities much faster than its other Gemini offerings, the company says.",
-    "url": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
+    "id": "MarketWatch-5-2026-12-16T22:46:00.000Z",
+    "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+    "description": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
     "imageUrl": null,
     "source": "MarketWatch",
     "category": "글로벌",
-    "publishedAt": "2026-12-16T16:04:00.000Z"
+    "publishedAt": "2026-12-16T22:46:00.000Z"
   },
   {
-    "id": "CNBC-15-2026-12-16T15:57:09.000Z",
-    "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-    "description": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
-    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+    "id": "CNBC-11-2026-12-16T22:45:46.000Z",
+    "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+    "description": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+    "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-16T15:57:09.000Z"
+    "publishedAt": "2026-12-16T22:45:46.000Z"
   },
   {
-    "id": "CNBC-13-2026-12-16T15:27:07.000Z",
+    "id": "CNBC-0-2026-12-16T22:44:02.000Z",
+    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "description": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+    "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T22:44:02.000Z"
+  },
+  {
+    "id": "CNBC-16-2026-12-16T22:11:21.000Z",
+    "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+    "description": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+    "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T22:11:21.000Z"
+  },
+  {
+    "id": "MarketWatch-6-2026-12-16T21:54:00.000Z",
+    "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+    "description": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+    "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T21:54:00.000Z"
+  },
+  {
+    "id": "MarketWatch-7-2026-12-16T21:41:00.000Z",
+    "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+    "description": "The S&P 500 is down around 5% so far this month",
+    "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T21:41:00.000Z"
+  },
+  {
+    "id": "MarketWatch-8-2026-12-16T21:13:00.000Z",
+    "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+    "description": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
+    "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T21:13:00.000Z"
+  },
+  {
+    "id": "CNBC-18-2026-12-16T20:33:01.000Z",
+    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+    "description": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+    "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-16T20:33:01.000Z"
+  },
+  {
+    "id": "CNBC-12-2026-12-16T15:27:07.000Z",
     "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
     "description": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
     "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
@@ -160,27 +200,7 @@
     "publishedAt": "2026-12-16T15:27:07.000Z"
   },
   {
-    "id": "CNBC-5-2026-12-16T14:37:13.000Z",
-    "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-    "description": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
-    "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T14:37:13.000Z"
-  },
-  {
-    "id": "CNBC-8-2026-12-16T14:00:01.000Z",
-    "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
-    "description": "American Airlines customers will have to spend more to earn some frequent flyer status levels in the upcoming earning year.",
-    "url": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T14:00:01.000Z"
-  },
-  {
-    "id": "CNBC-3-2026-12-16T12:55:28.000Z",
+    "id": "CNBC-9-2026-12-16T12:55:28.000Z",
     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
     "description": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
@@ -188,36 +208,6 @@
     "source": "CNBC",
     "category": "글로벌",
     "publishedAt": "2026-12-16T12:55:28.000Z"
-  },
-  {
-    "id": "CNBC-1-2026-12-16T12:44:33.000Z",
-    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-    "description": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
-    "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T12:44:33.000Z"
-  },
-  {
-    "id": "CNBC-16-2026-12-16T10:12:03.000Z",
-    "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-    "description": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-    "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T10:12:03.000Z"
-  },
-  {
-    "id": "CNBC-18-2026-12-16T07:58:06.000Z",
-    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-    "description": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-    "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T07:58:06.000Z"
   },
   {
     "id": "WSJ Markets-0-2025-01-27T19:26:00.000Z",
