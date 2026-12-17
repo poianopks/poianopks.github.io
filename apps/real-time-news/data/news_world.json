@@ -1,6 +1,186 @@
 [
   {
-    "id": "CNBC-1-2026-12-17T08:56:23.000Z",
+    "id": "CNBC-3-2026-12-17T14:09:02.000Z",
+    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+    "description": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T14:09:02.000Z"
+  },
+  {
+    "id": "MarketWatch-0-2026-12-17T14:09:00.000Z",
+    "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+    "description": "What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron’s earnings and the retirement mistake costing Americans more than a billion a year.",
+    "url": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T14:09:00.000Z"
+  },
+  {
+    "id": "CNBC-14-2026-12-17T14:04:01.000Z",
+    "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+    "description": "Nvidia is up big premarket, and Micron reports earnings tonight.",
+    "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T14:04:01.000Z"
+  },
+  {
+    "id": "MarketWatch-1-2026-12-17T14:03:00.000Z",
+    "title": "Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
+    "description": "The Senate Banking Committee’s hearing began at 9 a.m. Eastern.",
+    "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T14:03:00.000Z"
+  },
+  {
+    "id": "CNBC-1-2026-12-17T13:53:21.000Z",
+    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+    "description": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+    "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T13:53:21.000Z"
+  },
+  {
+    "id": "CNBC-12-2026-12-17T13:51:23.000Z",
+    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+    "description": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+    "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T13:51:23.000Z"
+  },
+  {
+    "id": "CNBC-19-2026-12-17T13:22:18.000Z",
+    "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+    "description": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+    "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T13:22:18.000Z"
+  },
+  {
+    "id": "CNBC-2-2026-12-17T13:11:58.000Z",
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "description": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+    "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T13:11:58.000Z"
+  },
+  {
+    "id": "MarketWatch-3-2026-12-17T13:06:00.000Z",
+    "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+    "description": "The social media platform has been ordered to pay the largest fine given under the European Union’s Digital Services Act.",
+    "url": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T13:06:00.000Z"
+  },
+  {
+    "id": "CNBC-5-2026-12-17T12:55:01.000Z",
+    "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+    "description": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
+    "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T12:55:01.000Z"
+  },
+  {
+    "id": "CNBC-4-2026-12-17T12:54:45.000Z",
+    "title": "New York City Council votes on delivery bill Amazon has fought for months",
+    "description": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+    "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T12:54:45.000Z"
+  },
+  {
+    "id": "CNBC-9-2026-12-17T12:17:23.000Z",
+    "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+    "description": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
+    "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T12:17:23.000Z"
+  },
+  {
+    "id": "MarketWatch-4-2026-12-17T12:17:00.000Z",
+    "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+    "description": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+    "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T12:17:00.000Z"
+  },
+  {
+    "id": "MarketWatch-6-2026-12-17T12:11:00.000Z",
+    "title": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+    "description": "The companies shared an update about the Phase 2 trial on Thursday morning",
+    "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T12:11:00.000Z"
+  },
+  {
+    "id": "CNBC-15-2026-12-17T11:40:02.000Z",
+    "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+    "description": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+    "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T11:40:02.000Z"
+  },
+  {
+    "id": "MarketWatch-7-2026-12-17T11:26:00.000Z",
+    "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
+    "description": "Andy Jassy, chief executive of Amazon said AWS and the company’s retail business could both deliver annual revenue of $1 trillion in the next 10 to 20 years.",
+    "url": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T11:26:00.000Z"
+  },
+  {
+    "id": "MarketWatch-8-2026-12-17T11:26:00.000Z",
+    "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
+    "description": "Investors in bonds are getting far too little compensation for the risks they’re taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
+    "url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T11:26:00.000Z"
+  },
+  {
+    "id": "CNBC-10-2026-12-17T11:08:12.000Z",
+    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+    "description": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+    "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-17T11:08:12.000Z"
+  },
+  {
+    "id": "CNBC-13-2026-12-17T08:56:23.000Z",
     "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
     "description": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
     "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
@@ -10,204 +190,14 @@
     "publishedAt": "2026-12-17T08:56:23.000Z"
   },
   {
-    "id": "CNBC-2-2026-12-17T08:01:06.000Z",
-    "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-    "description": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
-    "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+    "id": "CNBC-17-2026-12-16T22:11:21.000Z",
+    "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+    "description": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+    "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-17T08:01:06.000Z"
-  },
-  {
-    "id": "CNBC-3-2026-12-17T06:00:01.000Z",
-    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-    "description": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-    "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T06:00:01.000Z"
-  },
-  {
-    "id": "CNBC-7-2026-12-17T05:07:40.000Z",
-    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-    "description": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-    "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T05:07:40.000Z"
-  },
-  {
-    "id": "CNBC-12-2026-12-17T03:52:12.000Z",
-    "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-    "description": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-    "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T03:52:12.000Z"
-  },
-  {
-    "id": "CNBC-16-2026-12-17T01:39:29.000Z",
-    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-    "description": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-    "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T01:39:29.000Z"
-  },
-  {
-    "id": "CNBC-4-2026-12-17T01:34:16.000Z",
-    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-    "description": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
-    "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T01:34:16.000Z"
-  },
-  {
-    "id": "CNBC-13-2026-12-17T01:22:57.000Z",
-    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-    "description": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-    "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T01:22:57.000Z"
-  },
-  {
-    "id": "CNBC-9-2026-12-17T01:14:18.000Z",
-    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-    "description": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
-    "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T01:14:18.000Z"
-  },
-  {
-    "id": "CNBC-5-2026-12-17T00:52:38.000Z",
-    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-    "description": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-    "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T00:52:38.000Z"
-  },
-  {
-    "id": "CNBC-6-2026-12-17T00:01:01.000Z",
-    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-    "description": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-    "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T00:01:01.000Z"
-  },
-  {
-    "id": "MarketWatch-3-2026-12-16T23:27:00.000Z",
-    "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-    "description": "Options traders who favor the platform said the outage made it difficult to manage their positions",
-    "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T23:27:00.000Z"
-  },
-  {
-    "id": "CNBC-15-2026-12-16T23:14:02.000Z",
-    "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-    "description": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
-    "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T23:14:02.000Z"
-  },
-  {
-    "id": "MarketWatch-4-2026-12-16T22:48:00.000Z",
-    "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-    "description": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
-    "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T22:48:00.000Z"
-  },
-  {
-    "id": "MarketWatch-5-2026-12-16T22:46:00.000Z",
-    "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-    "description": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
-    "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T22:46:00.000Z"
-  },
-  {
-    "id": "CNBC-17-2026-12-16T22:45:46.000Z",
-    "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-    "description": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
-    "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T22:45:46.000Z"
-  },
-  {
-    "id": "MarketWatch-6-2026-12-16T21:54:00.000Z",
-    "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-    "description": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
-    "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T21:54:00.000Z"
-  },
-  {
-    "id": "MarketWatch-7-2026-12-16T21:41:00.000Z",
-    "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-    "description": "The S&P 500 is down around 5% so far this month",
-    "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T21:41:00.000Z"
-  },
-  {
-    "id": "MarketWatch-8-2026-12-16T21:13:00.000Z",
-    "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-    "description": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
-    "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T21:13:00.000Z"
-  },
-  {
-    "id": "CNBC-18-2026-12-16T15:27:07.000Z",
-    "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-    "description": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
-    "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T15:27:07.000Z"
-  },
-  {
-    "id": "CNBC-8-2026-12-16T12:55:28.000Z",
-    "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-    "description": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-    "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-16T12:55:28.000Z"
+    "publishedAt": "2026-12-16T22:11:21.000Z"
   },
   {
     "id": "WSJ Markets-0-2025-01-27T19:26:00.000Z",

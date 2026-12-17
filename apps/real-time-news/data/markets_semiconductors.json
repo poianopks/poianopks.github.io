@@ -9,9 +9,9 @@
       "price": 179000,
       "change": 5000,
       "changePercent": 2.8735633,
-      "volume": "18.95M",
+      "volume": "19.48M",
       "week52High": 374500,
-      "week52Low": 103400,
+      "week52Low": 105700,
       "distFromHigh": -52.20293724966623,
       "priceToBook": 1.95,
       "bps": 92903,
@@ -29,14 +29,14 @@
       "price": 1224000,
       "change": 48000,
       "changePercent": 4.0816326,
-      "volume": "2.61M",
+      "volume": "2.48M",
       "week52High": 2987000,
-      "week52Low": 525000,
+      "week52Low": 537000,
       "distFromHigh": -59.02243053230666,
-      "priceToBook": 2.85,
+      "priceToBook": 2.87,
       "bps": 433826,
-      "trailingPE": 4.73,
-      "forwardPE": 3.5,
+      "trailingPE": 4.76,
+      "forwardPE": 3.52,
       "eps": 261625,
       "cnsEps": 354185
     },
@@ -67,7 +67,7 @@
       "changePercent": 4.51812,
       "volume": "1.54M",
       "week52High": 1999.96,
-      "week52Low": 1010.01,
+      "week52Low": 1035.15,
       "distFromHigh": -33.52567051341027,
       "trailingPE": 32.80997,
       "forwardPE": 20.768183
@@ -83,7 +83,7 @@
       "changePercent": 5.03765,
       "volume": "13.42M",
       "week52High": 487.47,
-      "week52Low": 275.08,
+      "week52Low": 281.75,
       "distFromHigh": -31.606047551644213,
       "trailingPE": 21.607258,
       "forwardPE": 14.232943
@@ -99,7 +99,7 @@
       "changePercent": 7.87476,
       "volume": "42.40M",
       "week52High": 1255,
-      "week52Low": 221.69,
+      "week52Low": 245,
       "distFromHigh": -36.11235059760956,
       "trailingPE": 10.786896,
       "forwardPE": 3.934814
@@ -115,10 +115,10 @@
       "changePercent": 5.09082,
       "volume": "8.10M",
       "week52High": 739.67,
-      "week52Low": 246.92,
+      "week52Low": 252.23,
       "distFromHigh": -58.77891492151905,
       "trailingPE": 24.160063,
-      "forwardPE": 12.247267
+      "forwardPE": 12.29666
     },
     {
       "symbol": "LRCX",
@@ -131,7 +131,7 @@
       "changePercent": 7.94067,
       "volume": "13.97M",
       "week52High": 438.5,
-      "week52Low": 153.6,
+      "week52Low": 162,
       "distFromHigh": -57.840364880273654,
       "trailingPE": 27.551414,
       "forwardPE": 15.063883
@@ -147,7 +147,7 @@
       "changePercent": 6.17888,
       "volume": "10.60M",
       "week52High": 307.37,
-      "week52Low": 116.939,
+      "week52Low": 121.1,
       "distFromHigh": -54.15622864951036,
       "trailingPE": 35.315792,
       "forwardPE": 19.868475
@@ -273,7 +273,7 @@
       "description": "마이크론 +7.87% 강세 — 메모리 가격 상승·재고 정상화 기대"
     }
   ],
-  "updatedAt": "2026-12-17T09:42:45.459Z",
+  "updatedAt": "2026-12-17T14:17:48.581Z",
   "marketStatus": "장마감",
   "isRealtime": false
 }
