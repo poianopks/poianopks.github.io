@@ -1,20 +1,20 @@
 {
   "kospi": {
-    "value": 5126.44,
-    "change": 86.75,
-    "changePercent": 1.721336,
+    "value": 5153.66,
+    "change": 113.970215,
+    "changePercent": 2.261453,
     "previousClose": 5039.69,
-    "marketState": "REGULAR"
+    "marketState": "POSTPOST"
   },
   "kosdaq": {
-    "value": 738.13,
-    "change": 5.6099854,
-    "changePercent": 0.7658474,
-    "previousClose": 732.52
+    "value": 743.46,
+    "change": 10.940002,
+    "changePercent": 1.4934748,
+    "previousClose": 734.17
   },
   "bondYield10y": 4.895,
   "bondYield30y": 5.298,
-  "vixLevel": 23.77,
+  "vixLevel": 22.16,
   "riskItems": [
     {
       "title": "미국 30년물 금리 5.30%",
@@ -27,12 +27,12 @@
       "level": "high"
     },
     {
-      "title": "VIX 공포지수 23.8",
+      "title": "VIX 공포지수 22.2",
       "detail": "불안 구간. 변동성 확대 중. 분할 매수 접근 권장, 풀베팅 자제.",
       "level": "medium"
     },
     {
-      "title": "코스피 +1.72% 등락",
+      "title": "코스피 +2.26% 등락",
       "detail": "등락폭 안정. ETF 44조 대기자금이 조정 시 자동 지지선 역할.",
       "level": "low"
     },
@@ -68,19 +68,19 @@
   "kospiScenarios": [
     {
       "label": "-10% 조정",
-      "level": 4614,
+      "level": 4638,
       "pct": -10,
       "severity": "caution"
     },
     {
       "label": "-15% 조정",
-      "level": 4357,
+      "level": 4381,
       "pct": -15,
       "severity": "warning"
     },
     {
       "label": "-20% 조정",
-      "level": 4101,
+      "level": 4123,
       "pct": -20,
       "severity": "danger"
     }
@@ -92,45 +92,45 @@
       "nameKo": "효성중공업",
       "sector": "전력인프라",
       "currency": "KRW",
-      "price": 148500,
-      "change": 300,
-      "changePercent": 0.20242915
+      "price": 149600,
+      "change": 1400,
+      "changePercent": 0.94466937
     },
     {
       "symbol": "267260.KS",
       "nameKo": "HD현대일렉트릭",
       "sector": "전력인프라",
       "currency": "KRW",
-      "price": 548000,
-      "change": 19000,
-      "changePercent": 3.5984848
+      "price": 551000,
+      "change": 22000,
+      "changePercent": 4.15879
     },
     {
       "symbol": "454910.KS",
       "nameKo": "두산로보틱스",
       "sector": "로보틱스",
       "currency": "KRW",
-      "price": 55900,
-      "change": 1100,
-      "changePercent": 2.0072992
+      "price": 56400,
+      "change": 1600,
+      "changePercent": 2.919708
     },
     {
       "symbol": "012450.KS",
       "nameKo": "한화에어로스페이스",
       "sector": "로보틱스",
       "currency": "KRW",
-      "price": 636000,
-      "change": -19000,
-      "changePercent": -2.9051988
+      "price": 634000,
+      "change": -21000,
+      "changePercent": -3.2061071
     },
     {
       "symbol": "034020.KS",
       "nameKo": "두산에너빌리티",
       "sector": "원자력",
       "currency": "KRW",
-      "price": 48300,
-      "change": 0,
-      "changePercent": 0
+      "price": 48800,
+      "change": 500,
+      "changePercent": 1.0351967
     }
   ],
   "kospiReturns": [
@@ -138,53 +138,53 @@
       "label": "1주일",
       "fromDate": "2026-12-10",
       "fromClose": 5351,
-      "toClose": 5126,
-      "returnPct": -4.2,
+      "toClose": 5154,
+      "returnPct": -3.69,
       "isATH": false
     },
     {
       "label": "1개월",
       "fromDate": "2026-11-17",
       "fromClose": 4968,
-      "toClose": 5126,
-      "returnPct": 3.18,
+      "toClose": 5154,
+      "returnPct": 3.73,
       "isATH": false
     },
     {
       "label": "3개월",
       "fromDate": "2026-09-17",
       "fromClose": 6715,
-      "toClose": 5126,
-      "returnPct": -23.66,
+      "toClose": 5154,
+      "returnPct": -23.26,
       "isATH": false
     },
     {
       "label": "6개월",
       "fromDate": "2026-06-18",
       "fromClose": 9064,
-      "toClose": 5126,
-      "returnPct": -43.44,
+      "toClose": 5154,
+      "returnPct": -43.14,
       "isATH": false
     },
     {
       "label": "1년",
       "fromDate": "2025-12-17",
       "fromClose": 4056,
-      "toClose": 5126,
-      "returnPct": 26.38,
+      "toClose": 5154,
+      "returnPct": 27.05,
       "isATH": false
     },
     {
       "label": "2년",
       "fromDate": "2024-12-17",
       "fromClose": 2457,
-      "toClose": 5126,
-      "returnPct": 108.66,
+      "toClose": 5154,
+      "returnPct": 109.77,
       "isATH": false
     }
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2026-12-17T03:32:15.091Z",
-  "isRealtime": true
+  "updatedAt": "2026-12-17T09:42:40.639Z",
+  "isRealtime": false
 }
