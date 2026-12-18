@@ -6,17 +6,17 @@
       "nameKo": "삼성전자",
       "role": "DRAM/NAND/파운드리",
       "currency": "KRW",
-      "price": 177900,
-      "change": -1100,
-      "changePercent": -0.614182,
-      "volume": "6.23M",
+      "price": 178100,
+      "change": -900,
+      "changePercent": -0.5027933,
+      "volume": "23.45M",
       "week52High": 374500,
       "week52Low": 105700,
-      "distFromHigh": -52.49666221628838,
+      "distFromHigh": -52.44325767690253,
       "priceToBook": 1.92,
       "bps": 92903,
-      "trailingPE": 5.62,
-      "forwardPE": 3.95,
+      "trailingPE": 5.61,
+      "forwardPE": 3.94,
       "eps": 31809,
       "cnsEps": 45308
     },
@@ -26,17 +26,17 @@
       "nameKo": "SK하이닉스",
       "role": "DRAM/HBM",
       "currency": "KRW",
-      "price": 1216000,
-      "change": -8000,
-      "changePercent": -0.6530612,
-      "volume": "1.53M",
+      "price": 1225000,
+      "change": 1000,
+      "changePercent": 0.08169935,
+      "volume": "3.80M",
       "week52High": 2987000,
       "week52Low": 537000,
-      "distFromHigh": -59.290257783729494,
-      "priceToBook": 2.81,
+      "distFromHigh": -58.98895212587881,
+      "priceToBook": 2.84,
       "bps": 433826,
-      "trailingPE": 4.67,
-      "forwardPE": 3.45,
+      "trailingPE": 4.7,
+      "forwardPE": 3.47,
       "eps": 261625,
       "cnsEps": 354185
     },
@@ -101,8 +101,8 @@
       "week52High": 1255,
       "week52Low": 245,
       "distFromHigh": -31.489243027888453,
-      "trailingPE": 11.567469,
-      "forwardPE": 4.219549
+      "trailingPE": 7.755818,
+      "forwardPE": 4.2303658
     },
     {
       "symbol": "AMAT",
@@ -118,7 +118,7 @@
       "week52Low": 252.23,
       "distFromHigh": -55.8492300620547,
       "trailingPE": 25.87718,
-      "forwardPE": 13.117711
+      "forwardPE": 13.170615
     },
     {
       "symbol": "LRCX",
@@ -238,21 +238,21 @@
   "signals": [
     {
       "label": "섹터 평균 등락",
-      "value": "+6.74%",
+      "value": "+6.80%",
       "signal": "green",
-      "description": "12종목 평균 +6.74% — 섹터 전반 강세, 싸이클 모멘텀 확인"
+      "description": "12종목 평균 +6.80% — 섹터 전반 강세, 싸이클 모멘텀 확인"
     },
     {
       "label": "52주 고점 거리",
-      "value": "평균 -39.73%",
+      "value": "평균 -39.70%",
       "signal": "green",
       "description": "고점 39.7% 하회 — 저가 구간 진입 가능성"
     },
     {
       "label": "상승 종목 수",
-      "value": "12 / 14",
+      "value": "13 / 14",
       "signal": "green",
-      "description": "12개 상승 — 광범위한 강세, 섹터 전반 모멘텀 강"
+      "description": "13개 상승 — 광범위한 강세, 섹터 전반 모멘텀 강"
     },
     {
       "label": "장비주 CAPEX 선행지표",
@@ -273,7 +273,7 @@
       "description": "마이크론 +7.24% 강세 — 메모리 가격 상승·재고 정상화 기대"
     }
   ],
-  "updatedAt": "2026-12-18T02:44:24.318Z",
-  "marketStatus": "장개장중",
-  "isRealtime": true
+  "updatedAt": "2026-12-18T09:29:55.280Z",
+  "marketStatus": "장마감",
+  "isRealtime": false
 }

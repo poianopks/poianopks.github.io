@@ -1,20 +1,20 @@
 {
   "kospi": {
-    "value": 5145.59,
-    "change": -8.0703125,
-    "changePercent": -0.1565938,
+    "value": 5150.48,
+    "change": -3.1801758,
+    "changePercent": -0.06170713,
     "previousClose": 5153.66,
-    "marketState": "REGULAR"
+    "marketState": "POSTPOST"
   },
   "kosdaq": {
-    "value": 749.01,
-    "change": 5.549988,
-    "changePercent": 0.7465079,
+    "value": 746.92,
+    "change": 3.459961,
+    "changePercent": 0.46538627,
     "previousClose": 743.46
   },
   "bondYield10y": 4.9709997,
   "bondYield30y": 5.364,
-  "vixLevel": 20.38,
+  "vixLevel": 20.92,
   "riskItems": [
     {
       "title": "미국 30년물 금리 5.36%",
@@ -27,12 +27,12 @@
       "level": "high"
     },
     {
-      "title": "VIX 공포지수 20.4",
+      "title": "VIX 공포지수 20.9",
       "detail": "불안 구간. 변동성 확대 중. 분할 매수 접근 권장, 풀베팅 자제.",
       "level": "medium"
     },
     {
-      "title": "코스피 -0.16% 등락",
+      "title": "코스피 -0.06% 등락",
       "detail": "등락폭 안정. ETF 44조 대기자금이 조정 시 자동 지지선 역할.",
       "level": "low"
     },
@@ -68,19 +68,19 @@
   "kospiScenarios": [
     {
       "label": "-10% 조정",
-      "level": 4631,
+      "level": 4635,
       "pct": -10,
       "severity": "caution"
     },
     {
       "label": "-15% 조정",
-      "level": 4374,
+      "level": 4378,
       "pct": -15,
       "severity": "warning"
     },
     {
       "label": "-20% 조정",
-      "level": 4116,
+      "level": 4120,
       "pct": -20,
       "severity": "danger"
     }
@@ -92,18 +92,18 @@
       "nameKo": "효성중공업",
       "sector": "전력인프라",
       "currency": "KRW",
-      "price": 147000,
-      "change": -2600,
-      "changePercent": -1.737968
+      "price": 145900,
+      "change": -3700,
+      "changePercent": -2.4732618
     },
     {
       "symbol": "267260.KS",
       "nameKo": "HD현대일렉트릭",
       "sector": "전력인프라",
       "currency": "KRW",
-      "price": 556000,
-      "change": 5000,
-      "changePercent": 0.907441
+      "price": 549000,
+      "change": -2000,
+      "changePercent": -0.3629764
     },
     {
       "symbol": "454910.KS",
@@ -119,18 +119,18 @@
       "nameKo": "한화에어로스페이스",
       "sector": "로보틱스",
       "currency": "KRW",
-      "price": 635000,
-      "change": 1000,
-      "changePercent": 0.15748031
+      "price": 627000,
+      "change": -7000,
+      "changePercent": -1.104101
     },
     {
       "symbol": "034020.KS",
       "nameKo": "두산에너빌리티",
       "sector": "원자력",
       "currency": "KRW",
-      "price": 51100,
-      "change": 2300,
-      "changePercent": 4.7131147
+      "price": 50400,
+      "change": 1600,
+      "changePercent": 3.2786884
     }
   ],
   "kospiReturns": [
@@ -138,53 +138,53 @@
       "label": "1주일",
       "fromDate": "2026-12-11",
       "fromClose": 5064,
-      "toClose": 5146,
-      "returnPct": 1.6,
+      "toClose": 5150,
+      "returnPct": 1.7,
       "isATH": false
     },
     {
       "label": "1개월",
       "fromDate": "2026-11-18",
       "fromClose": 5067,
-      "toClose": 5146,
-      "returnPct": 1.54,
+      "toClose": 5150,
+      "returnPct": 1.64,
       "isATH": false
     },
     {
       "label": "3개월",
       "fromDate": "2026-09-18",
       "fromClose": 6894,
-      "toClose": 5146,
-      "returnPct": -25.36,
+      "toClose": 5150,
+      "returnPct": -25.29,
       "isATH": false
     },
     {
       "label": "6개월",
       "fromDate": "2026-06-19",
       "fromClose": 9052,
-      "toClose": 5146,
-      "returnPct": -43.16,
+      "toClose": 5150,
+      "returnPct": -43.1,
       "isATH": false
     },
     {
       "label": "1년",
       "fromDate": "2025-12-18",
       "fromClose": 3995,
-      "toClose": 5146,
-      "returnPct": 28.82,
+      "toClose": 5150,
+      "returnPct": 28.94,
       "isATH": false
     },
     {
       "label": "2년",
       "fromDate": "2024-12-18",
       "fromClose": 2484,
-      "toClose": 5146,
-      "returnPct": 107.11,
+      "toClose": 5150,
+      "returnPct": 107.31,
       "isATH": false
     }
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2026-12-18T02:44:18.640Z",
-  "isRealtime": true
+  "updatedAt": "2026-12-18T09:29:50.231Z",
+  "isRealtime": false
 }

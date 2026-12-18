@@ -1,16 +1,56 @@
 [
   {
-    "id": "CNBC-3-2026-12-18T02:27:51.000Z",
-    "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+    "id": "MarketWatch-0-2026-12-18T09:07:00.000Z",
+    "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+    "description": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+    "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-18T09:07:00.000Z"
+  },
+  {
+    "id": "CNBC-7-2026-12-18T05:01:01.000Z",
+    "title": "How managers can coach their teams as AI changes the job",
+    "description": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+    "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-18T05:01:01.000Z"
+  },
+  {
+    "id": "CNBC-3-2026-12-18T03:58:03.000Z",
+    "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
     "description": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
     "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-18T02:27:51.000Z"
+    "publishedAt": "2026-12-18T03:58:03.000Z"
   },
   {
-    "id": "CNBC-5-2026-12-18T01:48:52.000Z",
+    "id": "MarketWatch-1-2026-12-18T02:46:00.000Z",
+    "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+    "description": "Revenue drops again, with particular weakness in Greater China.",
+    "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-18T02:46:00.000Z"
+  },
+  {
+    "id": "CNBC-11-2026-12-18T02:24:58.000Z",
+    "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+    "description": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+    "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-18T02:24:58.000Z"
+  },
+  {
+    "id": "CNBC-14-2026-12-18T01:48:52.000Z",
     "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
     "description": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
     "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
@@ -20,17 +60,7 @@
     "publishedAt": "2026-12-18T01:48:52.000Z"
   },
   {
-    "id": "MarketWatch-1-2026-12-18T01:08:00.000Z",
-    "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-    "description": "Revenue drops again, with particular weakness in Greater China.",
-    "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T01:08:00.000Z"
-  },
-  {
-    "id": "MarketWatch-2-2026-12-18T01:07:00.000Z",
+    "id": "MarketWatch-3-2026-12-18T01:07:00.000Z",
     "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
     "description": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
     "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
@@ -40,7 +70,7 @@
     "publishedAt": "2026-12-18T01:07:00.000Z"
   },
   {
-    "id": "CNBC-9-2026-12-17T23:33:36.000Z",
+    "id": "CNBC-15-2026-12-17T23:33:36.000Z",
     "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
     "description": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
     "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
@@ -50,17 +80,7 @@
     "publishedAt": "2026-12-17T23:33:36.000Z"
   },
   {
-    "id": "CNBC-1-2026-12-17T23:21:06.000Z",
-    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-    "description": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-    "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T23:21:06.000Z"
-  },
-  {
-    "id": "CNBC-16-2026-12-17T23:15:50.000Z",
+    "id": "CNBC-17-2026-12-17T23:15:50.000Z",
     "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
     "description": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
     "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
@@ -70,7 +90,7 @@
     "publishedAt": "2026-12-17T23:15:50.000Z"
   },
   {
-    "id": "MarketWatch-5-2026-12-17T23:11:00.000Z",
+    "id": "MarketWatch-6-2026-12-17T23:11:00.000Z",
     "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
     "description": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
     "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
@@ -80,27 +100,7 @@
     "publishedAt": "2026-12-17T23:11:00.000Z"
   },
   {
-    "id": "CNBC-14-2026-12-17T22:55:07.000Z",
-    "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
-    "description": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
-    "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T22:55:07.000Z"
-  },
-  {
-    "id": "CNBC-15-2026-12-17T22:15:31.000Z",
-    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-    "description": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
-    "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T22:15:31.000Z"
-  },
-  {
-    "id": "MarketWatch-8-2026-12-17T21:44:00.000Z",
+    "id": "MarketWatch-9-2026-12-17T21:44:00.000Z",
     "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
     "description": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
     "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
@@ -110,17 +110,7 @@
     "publishedAt": "2026-12-17T21:44:00.000Z"
   },
   {
-    "id": "CNBC-18-2026-12-17T21:40:31.000Z",
-    "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-    "description": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
-    "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T21:40:31.000Z"
-  },
-  {
-    "id": "CNBC-6-2026-12-17T21:33:21.000Z",
+    "id": "CNBC-18-2026-12-17T21:33:21.000Z",
     "title": "NYC Council passes delivery bill that targets Amazon’s package network",
     "description": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
     "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
@@ -130,37 +120,27 @@
     "publishedAt": "2026-12-17T21:33:21.000Z"
   },
   {
-    "id": "MarketWatch-9-2026-12-17T21:28:00.000Z",
-    "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-    "description": "Shares of Moderna and Merck both jumped Thursday after the companies said they are moving forward with an “encouraging” Phase 2 clinical trial evaluating their experimental vaccine in a type of bladder cancer.",
-    "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T21:28:00.000Z"
-  },
-  {
-    "id": "CNBC-12-2026-12-17T21:14:42.000Z",
-    "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
-    "description": "Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.",
-    "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+    "id": "CNBC-13-2026-12-17T19:19:18.000Z",
+    "title": "Nvidia options did something interesting during Lutnick's testimony",
+    "description": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
+    "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-17T21:14:42.000Z"
+    "publishedAt": "2026-12-17T19:19:18.000Z"
   },
   {
-    "id": "CNBC-19-2026-12-17T21:10:37.000Z",
-    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-    "description": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-    "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+    "id": "CNBC-8-2026-12-17T13:06:02.000Z",
+    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+    "description": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+    "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-17T21:10:37.000Z"
+    "publishedAt": "2026-12-17T13:06:02.000Z"
   },
   {
-    "id": "CNBC-7-2026-12-17T08:56:23.000Z",
+    "id": "CNBC-10-2026-12-17T08:56:23.000Z",
     "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
     "description": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
     "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
@@ -170,17 +150,7 @@
     "publishedAt": "2026-12-17T08:56:23.000Z"
   },
   {
-    "id": "CNBC-13-2026-12-17T05:07:40.000Z",
-    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-    "description": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-    "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-17T05:07:40.000Z"
-  },
-  {
-    "id": "CNBC-17-2026-12-17T01:14:18.000Z",
+    "id": "CNBC-12-2026-12-17T01:14:18.000Z",
     "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
     "description": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
     "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
