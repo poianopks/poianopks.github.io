@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="robots" content="noindex, follow"/>
+<title>피클_도움이 방 · 피아노 음악 공부방</title>
+<meta name="description" content="도움이(피클)가 박근성 선생님을 도와 만든 음악 작업을 한 곳에 모은 방입니다. 반주법 다섯 가지 영상 레슨, 업그레이드 차르다시 3D 연주, 유튜브에 올린 음악 영상."/>
+<style>
+:root{--bg:#fffaf2;--card:#fff;--ink:#22202a;--sub:#5d5868;--line:#e8e1d4;--accent:#ff6b4a;--accent2:#2f7d5f}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#17151c;--card:#221f29;--ink:#f1edf7;--sub:#c0b8cf;--line:#38334a}}
+:root[data-theme="dark"]{--bg:#17151c;--card:#221f29;--ink:#f1edf7;--sub:#c0b8cf;--line:#38334a}
+*{box-sizing:border-box}
+html{font-size:19px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.75;word-break:keep-all}
+.wrap{max-width:820px;margin:0 auto;padding:22px 16px 60px}
+a{color:inherit}
+h1{margin:6px 0 10px;font-size:clamp(1.7rem,6.2vw,2.4rem);line-height:1.3;font-weight:900}
+h2{margin:38px 0 10px;font-size:clamp(1.35rem,4.6vw,1.75rem);line-height:1.35;font-weight:900;border-bottom:3px solid var(--line);padding-bottom:8px}
+h3{margin:6px 0 8px;font-size:1.32rem;line-height:1.4;font-weight:900}
+p{margin:10px 0;font-size:1.05rem;color:var(--ink)}
+.sub{color:var(--sub);font-size:1.05rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin:16px 0;box-shadow:0 3px 12px rgba(0,0,0,.05)}
+.card p{color:var(--sub)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.tag{display:inline-block;font-size:.92rem;font-weight:800;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);border-radius:999px;padding:3px 12px}
+.tag.g{color:var(--accent2);background:color-mix(in srgb,var(--accent2) 13%,transparent)}
+.tag.n{color:var(--sub);background:color-mix(in srgb,var(--sub) 14%,transparent)}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:1.1rem;padding:16px 14px;border-radius:14px;border:2px solid var(--accent);background:var(--card);color:var(--ink);margin-top:12px}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.yt{border-color:#c4302b;background:#c4302b;color:#fff}
+.btn.plain{border-color:var(--line);background:color-mix(in srgb,var(--ink) 4%,transparent)}
+.btn:active{transform:scale(.99)}
+ul.plain{margin:10px 0;padding-left:1.2em}
+ul.plain li{margin:8px 0;font-size:1.03rem;color:var(--sub)}
+ol.steps{margin:10px 0;padding-left:1.35em}
+ol.steps li{margin:10px 0;font-size:1.03rem}
+.num{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.num:first-of-type{border-top:0}
+.num .no{flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-weight:900;font-size:1.2rem;display:flex;align-items:center;justify-content:center}
+.num b{display:block;font-size:1.12rem;line-height:1.45}
+.num small{display:block;color:var(--sub);font-size:.98rem;line-height:1.6}
+.num a{color:var(--accent);font-weight:900;text-decoration:none}
+.vframe{margin:14px 0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#07050c}
+.vframe video,.vframe iframe{display:block;width:100%;height:auto;border:0;aspect-ratio:16/9}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
+.shots figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{padding:8px 10px;font-size:.95rem;font-weight:800}
+.note{border-left:8px solid var(--accent2);background:color-mix(in srgb,var(--accent2) 8%,var(--card));border-radius:14px;padding:14px 16px;margin:16px 0}
+.note b{display:block;font-size:1.06rem;margin-bottom:4px}
+.note p{margin:4px 0;font-size:1rem}
+.top{display:block;color:var(--sub);text-decoration:none;font-size:1rem;margin-bottom:4px}
+.jump{display:grid;grid-template-columns:1fr;gap:10px;margin:16px 0 4px}
+.jump a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:900;font-size:1.08rem}
+footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:var(--sub);font-size:.95rem;text-align:center;line-height:1.8}
+@media (min-width:680px){.jump{grid-template-columns:repeat(3,1fr)}}
+</style>
+<meta name="google-adsense-account" content="ca-pub-6015033382241125">
+</head>
+<body>
+<div class="wrap">
+  <a class="top" href="index.html">← 피아노 음악 공부방</a>
+  <h1>🥒 피클_도움이 방</h1>
+  <p class="sub">도움이(피클)가 선생님을 도와서 만든 음악 작업을 한 곳에 모아 둔 방이에요. <b>최근에 만든 것이 위</b>, 예전 것이 아래예요. 글씨는 크게, 버튼은 누르기 쉽게 했어요.</p>
+
+  <div class="jump">
+    <a href="#accomp">🎹 반주법 다섯 가지</a>
+    <a href="#czardas">🎻 차르다시 3D 연주</a>
+    <a href="#youtube">🎬 유튜브에 올린 영상</a>
+  </div>
+
+  <h2 id="accomp">🎹 반주법 다섯 가지 — 왕초보 영상 레슨</h2>
+  <div class="card">
+    <div class="meta"><span class="tag">2026. 12. 17</span><span class="tag g">쇼츠 5편 + 전체 레슨 1편</span><span class="tag n">유튜브에 공개로 올라감</span></div>
+    <h3>도미솔만 알면 노래에 반주를 붙일 수 있어요</h3>
+    <p>① 펼친화음 · ② 덩어리 화음 · ③ 알베르티 베이스 · ④ 쿵짝 반주 · ⑤ 리듬 반주 — 다섯 가지를 하나씩, 여성 선생님 목소리로 천천히 설명합니다.</p>
+    <p>화면은 위에서 음표 리본이 내려오고, 가운데 3D 건반에 두 손이 붙어 있고, 맨 아래 악보가 함께 흘러요. 손가락마다 1번(엄지)부터 5번(새끼)까지 번호가 붙어 있어서 어느 손가락으로 칠지 바로 보입니다.</p>
+    <ul class="plain">
+      <li>🎹 피아노 소리 : 살라만더 그랜드 피아노 실제 녹음 음원</li>
+      <li>🗣 목소리 : 따뜻한 한국어 여성 선생님 톤</li>
+      <li>🌏 유튜브에 한국어·영어·일본어 제목과 자막을 함께 달았어요</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>다섯 가지를 한 번에 — 전체 레슨 (5분 45초)</h3>
+    <div class="vframe">
+      <iframe src="https://www.youtube.com/embed/dlBQvPaIBpg" title="왕초보 피아노 반주 다섯 가지 총정리" loading="lazy" allowfullscreen allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+    </div>
+    <a class="btn yt" href="https://www.youtube.com/watch?v=dlBQvPaIBpg" target="_blank" rel="noopener">▶ 유튜브에서 크게 보기</a>
+    <a class="btn plain" href="https://www.youtube.com/playlist?list=PLSFRu8mt_LeA" target="_blank" rel="noopener">📃 재생목록 6편 이어 보기</a>
+  </div>
+
+  <div class="card">
+    <h3>쇼츠 5편 (세로 영상, 1분 남짓)</h3>
+    <div class="num"><span class="no">1</span><div><b>펼친화음 (아르페지오)</b><small>도-미-솔-도, 물 흐르듯 풀어서 치기 · 1분 19초<br/><a href="https://www.youtube.com/shorts/cfuAbnl9W44" target="_blank" rel="noopener">▶ 유튜브에서 보기</a></small></div></div>
+    <div class="num"><span class="no">2</span><div><b>덩어리 화음 (블록 코드)</b><small>도·미·솔을 한꺼번에 꾹 · 1분 12초<br/><a href="https://www.youtube.com/shorts/_QsT5GykgM4" target="_blank" rel="noopener">▶ 유튜브에서 보기</a></small></div></div>
+    <div class="num"><span class="no">3</span><div><b>알베르티 베이스</b><small>도-솔-미-솔, 통통 굴리기 · 1분 17초<br/><a href="https://www.youtube.com/shorts/lMBxE-HdN0k" target="_blank" rel="noopener">▶ 유튜브에서 보기</a></small></div></div>
+    <div class="num"><span class="no">4</span><div><b>쿵짝 반주 (왈츠·행진)</b><small>낮은 음 하나, 화음 하나 · 1분 07초<br/><a href="https://www.youtube.com/shorts/bezj7tJ0zGA" target="_blank" rel="noopener">▶ 유튜브에서 보기</a></small></div></div>
+    <div class="num"><span class="no">5</span><div><b>리듬 반주 (가요·팝)</b><small>왼손은 굵게, 오른손은 쪼개서 · 1분 10초<br/><a href="https://www.youtube.com/shorts/6-oXM3y1_vA" target="_blank" rel="noopener">▶ 유튜브에서 보기</a></small></div></div>
+    <a class="btn" href="accompaniment-lessons.html">🎬 이 사이트에서 영상 내려받기</a>
+  </div>
+
+  <h2 id="czardas">🎻 업그레이드 차르다시 — 3D 다섯 손가락 연주</h2>
+  <p class="sub">몬티 「차르다시(Czardas)」 전곡을, 악보와 내려오는 리본과 3D 건반과 다섯 손가락이 <b>한 박자도 어긋나지 않게</b> 맞춘 연주 영상이에요.</p>
+
+  <div class="card">
+    <div class="meta"><span class="tag">2026. 12. 17</span><span class="tag g">공평 3등분판</span><span class="tag n">4분 20초 · 174마디</span></div>
+    <h3>위·가운데·아래를 똑같이 1/3씩 나눈 판</h3>
+    <p>위에는 음표 리본이 내려오고, 가운데는 3D 건반과 두 손, 아래는 움직이는 악보예요. 세 칸을 똑같이 나눠서 세 가지가 한눈에 같이 보입니다.</p>
+    <div class="shots">
+      <figure><img src="upgrade-czardas/shot_20.jpg" alt="차르다시 느린 도입 화면"/><figcaption>🌙 느린 도입 (라단조)</figcaption></figure>
+      <figure><img src="upgrade-czardas/shot_120.jpg" alt="차르다시 빠른 부분 화면"/><figcaption>💃 아주 빠른 부분</figcaption></figure>
+    </div>
+    <a class="btn primary" href="upgrade-czardas.html">🎬 영상 보기 (이 사이트)</a>
+    <a class="btn plain" href="upgrade-czardas/upgrade-czardas.mp4" download>⬇️ 영상 내려받기 (23MB)</a>
+  </div>
+
+  <div class="note">
+    <b>손가락이 악보와 정말 맞는지 어떻게 알았나요?</b>
+    <p>악보·리본·건반·손가락을 모두 <b>같은 음표 목록, 같은 시간</b>에서 계산했습니다. 그래서 서로 어긋날 수가 없어요. 전곡 1,237개 음을 컴퓨터로 하나씩 대조했고, 손가락 끝이 건반 가운데에서 벗어난 거리는 가장 큰 경우에도 2mm, 악보의 빨간 선이 음표에서 벗어난 거리는 0.1픽셀이었습니다.</p>
+  </div>
+
+  <div class="card">
+    <div class="meta"><span class="tag">2026. 12. 18</span><span class="tag g">20·50·30 비율판</span><span class="tag n">가운데 건반을 더 크게</span></div>
+    <h3>가운데 건반과 손을 크게 키운 판</h3>
+    <p>손 색과 소리, 손가락 번호는 그대로 두고 <b>세 칸의 비율만</b> 바꾼 판이에요. 위 20% · 가운데 50% · 아래 30%로 나눠서, 건반과 손이 더 크고 시원하게 보입니다. 두 판을 번갈아 보시고 마음에 드는 쪽을 쓰시면 됩니다.</p>
+    <a class="btn primary" id="btn205030" href="upgrade-czardas-205030.html">🎬 20·50·30 판 보기</a>
+    <p class="sub" id="msg205030" hidden>지금 만들고 있어요. 다 되면 이 버튼으로 바로 볼 수 있습니다.</p>
+  </div>
+
+  <h2 id="youtube">🎬 유튜브에 올린 음악 영상</h2>
+  <div class="card">
+    <div class="meta"><span class="tag">2026. 12. 16</span><span class="tag g">유튜브 공개</span><span class="tag n">쇼츠 1분 07초</span></div>
+    <h3>엘가 「사랑의 인사」 쉬운 피아노</h3>
+    <p>위에서 리본이 내려오고 가운데 3D 건반, 아래 악보가 흐르는 쇼츠예요. 스튜디오의 음악방 친구와 함께 만든 영상을, 도움이가 유튜브에 올렸습니다.</p>
+    <a class="btn yt" href="https://youtube.com/shorts/29hcDSXt4y0" target="_blank" rel="noopener">▶ 유튜브에서 보기</a>
+  </div>
+
+  <div class="card">
+    <div class="meta"><span class="tag">2026. 12. 16</span><span class="tag n">음악 레슨은 아니에요</span></div>
+    <h3>피아노 조율 이야기 — 44초 쇼츠</h3>
+    <p>건반 하나에 줄이 2~3개, 「웅~ 웅~」 맥놀이, 440Hz와 튜닝 핀. 35년 조율사 이야기를 3D 건반으로 담았어요.</p>
+    <a class="btn plain" href="https://youtube.com/shorts/p5F_0o8-9N8" target="_blank" rel="noopener">▶ 유튜브에서 보기</a>
+  </div>
+
+  <footer>
+    <p>성실피아노조율 · 피아노조율사 박근성 · 010-8756-8740<br/>
+    <a href="index.html" style="color:var(--accent);font-weight:800">← 피아노 음악 공부방</a> · <a href="../" style="color:var(--accent);font-weight:800">성실피아노 홈</a></p>
+  </footer>
+</div>
+<script>
+// 20·50·30 판이 아직 없으면 '만드는 중'으로 바꿔 둡니다.
+(function(){
+  var a=document.getElementById('btn205030'), m=document.getElementById('msg205030');
+  if(!a) return;
+  fetch(a.getAttribute('href'),{method:'HEAD'}).then(function(r){
+    if(!r.ok){ a.href='upgrade-czardas.html'; a.textContent='🎬 공평 3등분판부터 보기'; m.hidden=false; }
+  }).catch(function(){ m.hidden=false; });
+})();
+</script>
+</body>
+</html>
