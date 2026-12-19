@@ -4,7 +4,7 @@
     "change": -3.1801758,
     "changePercent": -0.06170713,
     "previousClose": 5153.66,
-    "marketState": "POSTPOST"
+    "marketState": "CLOSED"
   },
   "kosdaq": {
     "value": 746.92,
@@ -12,12 +12,12 @@
     "changePercent": 0.46538627,
     "previousClose": 732.52
   },
-  "bondYield10y": 4.981,
-  "bondYield30y": 5.377,
-  "vixLevel": 20.75,
+  "bondYield10y": 4.979,
+  "bondYield30y": 5.372,
+  "vixLevel": 17.39,
   "riskItems": [
     {
-      "title": "미국 30년물 금리 5.38%",
+      "title": "미국 30년물 금리 5.37%",
       "detail": "2007년 서브프라임 이후 최고치. 빅테크 AI 데이터센터 CAPEX에 자금 조달 부담 → 반도체 수요 감소 위험 상존.",
       "level": "high"
     },
@@ -27,9 +27,9 @@
       "level": "high"
     },
     {
-      "title": "VIX 공포지수 20.8",
-      "detail": "불안 구간. 변동성 확대 중. 분할 매수 접근 권장, 풀베팅 자제.",
-      "level": "medium"
+      "title": "VIX 공포지수 17.4",
+      "detail": "안정 구간. 과도한 낙관 시 역설적 경계 신호 — 공포가 없을 때가 위험한 때.",
+      "level": "low"
     },
     {
       "title": "코스피 -0.06% 등락",
@@ -64,7 +64,7 @@
       "signal": "positive"
     }
   ],
-  "balanceScore": 19,
+  "balanceScore": 27,
   "kospiScenarios": [
     {
       "label": "-10% 조정",
@@ -85,7 +85,7 @@
       "severity": "danger"
     }
   ],
-  "marginCallAlert": true,
+  "marginCallAlert": false,
   "physicalAiStocks": [
     {
       "symbol": "004800.KS",
@@ -185,6 +185,6 @@
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2026-12-18T13:49:14.381Z",
+  "updatedAt": "2026-12-19T05:30:31.408Z",
   "isRealtime": false
 }

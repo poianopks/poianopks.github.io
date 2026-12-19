@@ -1,53 +1,53 @@
 {
-  "shortTerm": "뉴욕증시 +3.18% 강세 지속 중. 엔비디아 +11.75%이 AI 수요를 견인하며 기술주 모멘텀 유지. VIX 20.75으로 변동성 상승 주의.",
-  "midTerm": "AI 인프라 투자 확대(엔비디아 +11.75%)와 메모리 가격 회복(마이크론 +7.24%) 신호 동시 출현. 반도체 싸이클 상승 국면 지속 가능성에 무게. 장비주(AMAT·ASML 평균 +6.06%) CAPEX 방향 월간 확인 권고.",
+  "shortTerm": "뉴욕증시 +1.53% 강세 지속 중. 엔비디아 +2.50%이 AI 수요를 견인하며 기술주 모멘텀 유지. VIX 17.39으로 변동성 안정, 단기 상승 흐름 지속 가능성 높음.",
+  "midTerm": "마이크론 -6.22% 약세는 메모리 재고 부담 시사. DRAM/NAND 계약가·고객사 재고 모니터링 필요. VIX 17.39 수준에서 싸이클 하락 전환 리스크 배제 어렵.",
   "keyRisks": [
     {
       "title": "Fed 금리 불확실성",
-      "detail": "VIX 20.75 (+1.81%) — 변동성 확대 중, 금리 인하 기대 후퇴 시 기술주 밸류에이션 압박 가속",
+      "detail": "VIX 17.39 (-14.67%) — 현재 안정적이나, 인플레 재발 시 금리 인하 지연으로 성장주 타격 가능",
       "signal": "neutral"
     },
     {
       "title": "메모리 재고 리스크",
-      "detail": "마이크론 +7.24% — 현재 강세이나 급격한 수요 둔화 시 재고 과잉 전환 주의",
-      "signal": "neutral"
+      "detail": "마이크론 -6.22% — 현재 약세, 고객사 재고 재축적 시 DRAM/NAND 가격 하락 압력",
+      "signal": "negative"
     },
     {
       "title": "미·중 반도체 규제",
-      "detail": "ASML·AMAT 장비주 평균 +6.06% — 수출 통제 강화 시 중국 매출 타격 및 CAPEX 축소 파급",
+      "detail": "ASML·AMAT 장비주 평균 +1.63% — 수출 통제 강화 시 중국 매출 타격 및 CAPEX 축소 파급",
       "signal": "neutral"
     },
     {
       "title": "AI 수요 둔화 리스크",
-      "detail": "엔비디아 +11.75% — 현재 강세이나 AI 거품 논란 지속, 실적 미스 시 급락 리스크",
+      "detail": "엔비디아 +2.50% — 현재 강세이나 AI 거품 논란 지속, 실적 미스 시 급락 리스크",
       "signal": "neutral"
     }
   ],
   "keyOpportunities": [
     {
       "title": "AI 인프라 투자 지속",
-      "detail": "엔비디아 +11.75% — 데이터센터 GPU·AI 가속기 수요 장기 구조적 성장, Blackwell 세대 전환 모멘텀",
+      "detail": "엔비디아 +2.50% — 데이터센터 GPU·AI 가속기 수요 장기 구조적 성장, Blackwell 세대 전환 모멘텀",
       "signal": "positive"
     },
     {
       "title": "HBM·고대역폭 메모리 수요",
-      "detail": "마이크론 +7.24% — AI 서버 HBM3E 공급 부족 구간 지속, 가격 프리미엄 유지 가능성",
-      "signal": "positive"
+      "detail": "마이크론 -6.22% — AI 서버 HBM3E 공급 부족 구간 지속, 가격 프리미엄 유지 가능성",
+      "signal": "neutral"
     },
     {
       "title": "장비주 CAPEX 사이클 회복",
-      "detail": "AMAT·ASML 평균 +6.06% — 파운드리 선단 공정 투자 재개 및 2nm/1.4nm 경쟁으로 장비 수주 증가 전망",
+      "detail": "AMAT·ASML 평균 +1.63% — 파운드리 선단 공정 투자 재개 및 2nm/1.4nm 경쟁으로 장비 수주 증가 전망",
       "signal": "positive"
     },
     {
       "title": "저변동성 리스크온 환경",
-      "detail": "VIX 20.75 (+1.81%) — 변동성 상승 중, 저점 매수 기회 탐색 필요",
-      "signal": "neutral"
+      "detail": "VIX 17.39 (-14.67%) — 안정적 변동성 구간, 위험자산 비중 확대 기회",
+      "signal": "positive"
     }
   ],
   "overallSignal": "yellow",
-  "updatedAt": "2026-12-18T13:49:20.200Z",
-  "marketStatus": "프리마켓",
-  "vixLevel": 20.75,
-  "isRealtime": true
+  "updatedAt": "2026-12-19T05:30:36.323Z",
+  "marketStatus": "장마감",
+  "vixLevel": 17.39,
+  "isRealtime": false
 }
