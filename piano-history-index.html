@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>피아노란 무엇인가 — 300년의 역사</title>
+<meta name="description" content="크리스토포리부터 디지털 피아노까지, 피아노의 역사를 건반을 눌러 보며 살펴보는 인터랙티브 페이지">
+<style>
+  :root{
+    --bg:#10142c; --panel:#1b2142; --ink:#f4f2ea; --muted:#b9bed6;
+    --accent:#ffd678; --blue:#3fa2ff; --deep:#1d4ed8; --body:#926036;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;
+    background:radial-gradient(1200px 600px at 50% -10%, #2a3266, var(--bg));
+    color:var(--ink); min-height:100vh; padding:20px 14px 44px;
+  }
+  .wrap{max-width:920px; margin:0 auto;}
+  header{text-align:center; padding:18px 0 8px;}
+  h1{font-size:clamp(26px,5.4vw,42px); letter-spacing:-.5px;}
+  header p{color:var(--muted); margin-top:10px; font-size:clamp(14px,2.6vw,17px); line-height:1.6;}
+  .eras{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:22px 0 14px;}
+  .eras button{
+    border:1px solid #3a4276; background:var(--panel); color:var(--ink);
+    padding:10px 16px; border-radius:999px; font-size:15px; cursor:pointer;
+    transition:all .25s;
+  }
+  .eras button:hover{border-color:var(--accent);}
+  .eras button.on{background:var(--deep); border-color:var(--blue); font-weight:700;}
+  .stage{
+    background:linear-gradient(180deg,#171d3d,#12172f);
+    border:1px solid #2c3468; border-radius:18px; padding:14px 10px 6px;
+    perspective:900px; overflow:hidden; position:relative;
+  }
+  .tilt{transition:transform .35s ease; transform-style:preserve-3d;}
+  svg.piano{width:100%; height:auto; display:block;}
+  #lid{transform-origin:640px 218px; transition:transform 1s cubic-bezier(.4,0,.2,1);}
+  #bodyShape,#leg1,#leg2,#leg3,#pedalBox{transition:fill 1s;}
+  .note{position:absolute; color:var(--accent); font-size:22px; opacity:0; pointer-events:none;
+        animation:floatUp 2.6s ease-out forwards;}
+  @keyframes floatUp{
+    0%{opacity:0; transform:translateY(0) rotate(0deg);}
+    15%{opacity:.95;}
+    100%{opacity:0; transform:translateY(-150px) rotate(24deg);}
+  }
+  .info{
+    background:var(--panel); border:1px solid #2c3468; border-radius:18px;
+    padding:20px 22px; margin-top:14px; line-height:1.75;
+  }
+  .info h2{font-size:clamp(20px,4vw,27px); margin-bottom:6px;}
+  .info h2 .yr{color:var(--accent);}
+  .info p{color:#e6e3d8; font-size:16px;}
+  .facts{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px;}
+  .facts span{background:#12172f; border:1px solid #3a4276; border-radius:999px;
+              padding:6px 13px; font-size:14px; color:var(--muted);}
+  .facts b{color:var(--ink);}
+  .kb-title{text-align:center; color:var(--muted); margin:26px 0 10px; font-size:15px;}
+  .keyboard{
+    position:relative; display:flex; height:170px; user-select:none;
+    -webkit-user-select:none; touch-action:none;
+    filter:drop-shadow(0 14px 18px rgba(0,0,0,.45));
+  }
+  .wkey{
+    flex:1; background:linear-gradient(180deg,#ffffff,#e9e6da);
+    border:1px solid #9a978c; border-top:none; border-radius:0 0 7px 7px;
+    position:relative; cursor:pointer; transform-origin:top center;
+    transition:transform .06s, background .12s;
+  }
+  .wkey.down{background:linear-gradient(180deg,#bcd9ff,#7db8ff); transform:rotateX(7deg) translateY(3px);}
+  .bkey{
+    position:absolute; top:0; width:4.4%; height:104px; z-index:2;
+    background:linear-gradient(180deg,#3a3a42,#0c0c10);
+    border:1px solid #000; border-radius:0 0 5px 5px; cursor:pointer;
+    transform-origin:top center; transition:transform .06s, background .12s;
+  }
+  .bkey.down{background:linear-gradient(180deg,#2f63e8,#1d4ed8); transform:rotateX(8deg) translateY(3px);}
+  .timeline{display:flex; align-items:center; gap:0; margin:30px 6px 0;}
+  .timeline .dot{flex:none; width:14px; height:14px; border-radius:50%;
+                 background:#565f8f; border:2px solid #8b93bd; transition:all .3s;}
+  .timeline .dot.on{background:var(--accent); border-color:#fff; transform:scale(1.35);}
+  .timeline .bar{flex:1; height:3px; background:#3a4276;}
+  .timeline-labels{display:flex; justify-content:space-between; color:var(--muted);
+                   font-size:13px; margin-top:8px; padding:0 2px;}
+  footer{text-align:center; color:var(--muted); font-size:13.5px; margin-top:34px; line-height:1.7;}
+  @media (max-width:560px){
+    .keyboard{height:132px;} .bkey{height:80px;}
+    .info{padding:16px;} .eras button{padding:8px 12px; font-size:14px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🎹 피아노란 무엇인가</h1>
+    <p>1700년경 이탈리아 공방에서 태어나 우리 집 거실까지.<br>
+       시대 버튼을 눌러 보고, 아래 건반도 직접 쳐 보세요.</p>
+  </header>
+
+  <nav class="eras" id="eraButtons" aria-label="시대 선택"></nav>
+
+  <section class="stage" id="stage">
+    <div class="tilt" id="tilt">
+      <svg class="piano" viewBox="0 0 800 400" role="img" aria-label="피아노 그림">
+        <!-- 뚜껑 -->
+        <g id="lid">
+          <polygon points="300,218 648,218 560,86" fill="#000" opacity="0.28"/>
+          <polygon id="lidShape" points="300,218 648,218 566,92" fill="#7a5230"/>
+        </g>
+        <!-- 받침대 -->
+        <line id="stick" x1="560" y1="218" x2="540" y2="132" stroke="#d8b878" stroke-width="6" stroke-linecap="round"/>
+        <!-- 현 -->
+        <g stroke="#e8c46e" stroke-width="2" opacity="0.75">
+          <line x1="250" y1="226" x2="620" y2="232"/><line x1="250" y1="234" x2="612" y2="242"/>
+          <line x1="250" y1="242" x2="596" y2="252"/><line x1="250" y1="250" x2="572" y2="262"/>
+        </g>
+        <!-- 본체 -->
+        <polygon id="bodyShape" points="180,218 648,218 648,248 540,292 300,302 180,282"
+                 fill="#926036" stroke="#000" stroke-width="2"/>
+        <!-- 건반 블록 -->
+        <rect x="112" y="232" width="104" height="34" rx="4" fill="#f5f3ee" stroke="#000"/>
+        <g fill="#141418">
+          <rect x="126" y="232" width="8" height="21"/><rect x="142" y="232" width="8" height="21"/>
+          <rect x="166" y="232" width="8" height="21"/><rect x="182" y="232" width="8" height="21"/>
+          <rect x="198" y="232" width="8" height="21"/>
+        </g>
+        <!-- 다리 -->
+        <rect id="leg1" x="206" y="290" width="24" height="86" fill="#926036" stroke="#000"/>
+        <rect id="leg2" x="330" y="296" width="24" height="80" fill="#926036" stroke="#000"/>
+        <rect id="leg3" x="586" y="262" width="24" height="114" fill="#926036" stroke="#000"/>
+        <!-- 페달 -->
+        <rect id="pedalBox" x="392" y="322" width="46" height="42" fill="#926036" stroke="#000"/>
+        <g fill="#e8c46e">
+          <ellipse cx="402" cy="370" rx="8" ry="5"/><ellipse cx="416" cy="370" rx="8" ry="5"/>
+          <ellipse cx="430" cy="370" rx="8" ry="5"/>
+        </g>
+        <text id="keyCount" x="748" y="52" text-anchor="middle" font-size="21" font-weight="700"
+              fill="#fff"></text>
+        <rect x="676" y="24" width="144" height="42" rx="21" fill="#1d4ed8" opacity="0.92"/>
+        <text id="keyCount2" x="748" y="52" text-anchor="middle" font-size="20" font-weight="700"
+              fill="#fff">건반 54개</text>
+      </svg>
+    </div>
+  </section>
+
+  <section class="info">
+    <h2><span class="yr" id="infoYear"></span> <span id="infoTitle"></span></h2>
+    <p id="infoText"></p>
+    <div class="facts" id="infoFacts"></div>
+  </section>
+
+  <p class="kb-title">👇 건반을 눌러 보세요 (소리가 납니다)</p>
+  <div class="keyboard" id="keyboard" aria-label="피아노 건반"></div>
+
+  <div class="timeline" id="timeline"></div>
+  <div class="timeline-labels"><span>1700년경</span><span>1800년대</span><span>1900년대</span><span>오늘</span></div>
+
+  <footer>
+    가나성실피아노조율 · 피아노 이야기<br>
+    해머가 현을 치는 원리는 300년 전이나 지금이나 같습니다.
+  </footer>
+</div>
+
+<script>
+"use strict";
+const ERAS = [
+  { btn:"1700년경 크리스토포리", year:"1700년경", title:"피아노포르테의 탄생",
+    body:"#926036", lid:-4, keys:54,
+    text:"이탈리아 피렌체의 제작자 바르톨로메오 크리스토포리가 작은 해머로 현을 때리는 건반악기를 만들었습니다. 세게 누르면 큰 소리, 살살 누르면 작은 소리가 나서 이름이 \u201C피아노포르테(약하게-세게)\u201D가 되었습니다. 현존하는 가장 오래된 피아노는 1720년 제작품으로 건반이 54개입니다.",
+    facts:["발명 <b>크리스토포리</b>","원리 <b>해머 액션</b>","건반 <b>54개</b>"] },
+  { btn:"1800년대 대발전", year:"1800년대", title:"주철 프레임과 교차 현",
+    body:"#5f4030", lid:-14, keys:72,
+    text:"더 큰 소리를 위해 현의 장력을 높이자 나무 골격이 버티지 못했습니다. 1825년 주철 프레임 특허, 1859년 스타인웨이의 교차 현 특허가 나오면서 지금 그랜드 피아노의 뼈대가 완성됩니다. 빠른 반복 연주를 돕는 이중 이스케이프먼트와 페달도 이 시기에 자리 잡았습니다.",
+    facts:["1825 <b>주철 프레임</b>","1859 <b>교차 현</b>","현 장력 <b>약 20톤</b>"] },
+  { btn:"1900년대 보급", year:"1900년대", title:"88건반, 가정으로",
+    body:"#1c1c22", lid:-24, keys:88,
+    text:"1800년대 후반 88건반이 표준이 되었고, 업라이트 피아노 보급과 대량 생산으로 피아노가 가정에 들어갔습니다. 한국에서는 1956년 영창, 1958년 삼익이 설립되어 1970~80년대 세계적인 피아노 생산국이 되었습니다.",
+    facts:["표준 <b>88건반</b>","한국 <b>영창·삼익</b>","<b>업라이트</b> 보급"] },
+  { btn:"오늘 디지털·하이브리드", year:"오늘", title:"디지털과 하이브리드, 자동연주",
+    body:"#1d3460", lid:-30, keys:88,
+    text:"디지털 피아노는 조율이 필요 없고 헤드폰 연습이 가능합니다. 하이브리드는 실제 건반 액션에 센서를 더했고, 자동연주 시스템은 건반이 스스로 움직이며 연주를 재생합니다. 그래도 어쿠스틱 피아노의 해머와 현이 만드는 울림은 여전히 기준입니다.",
+    facts:["<b>디지털</b> 조율 불필요","<b>하이브리드</b> 실제 액션","<b>자동연주</b> 재생"] },
+];
+
+const $ = id => document.getElementById(id);
+let current = 0;
+
+function setEra(i){
+  current = i;
+  const e = ERAS[i];
+  document.querySelectorAll("#eraButtons button").forEach((b,j)=>b.classList.toggle("on", j===i));
+  document.querySelectorAll("#timeline .dot").forEach((d,j)=>d.classList.toggle("on", j===i));
+  ["bodyShape","leg1","leg2","leg3","pedalBox"].forEach(id=>$(id).setAttribute("fill", e.body));
+  $("lidShape").setAttribute("fill", e.body);
+  $("lid").style.transform = "rotate(" + e.lid + "deg)";
+  $("keyCount2").textContent = "건반 " + e.keys + "개";
+  $("infoYear").textContent = e.year;
+  $("infoTitle").textContent = "· " + e.title;
+  $("infoText").textContent = e.text;
+  $("infoFacts").innerHTML = e.facts.map(f=>"<span>"+f+"</span>").join("");
+  spawnNotes(5);
+}
+
+ERAS.forEach((e,i)=>{
+  const b=document.createElement("button");
+  b.textContent=e.btn; b.type="button";
+  b.addEventListener("click",()=>setEra(i));
+  $("eraButtons").appendChild(b);
+});
+ERAS.forEach((e,i)=>{
+  if(i>0){ const bar=document.createElement("div"); bar.className="bar"; $("timeline").appendChild(bar); }
+  const dot=document.createElement("div"); dot.className="dot";
+  dot.title=e.btn; dot.style.cursor="pointer";
+  dot.addEventListener("click",()=>setEra(i));
+  $("timeline").appendChild(dot);
+});
+
+/* 떠오르는 음표 */
+function spawnNotes(n){
+  const stage=$("stage");
+  for(let k=0;k<n;k++){
+    const s=document.createElement("span");
+    s.className="note"; s.textContent = k%2 ? "♫" : "♪";
+    s.style.left = (12 + Math.random()*76) + "%";
+    s.style.bottom = "18%";
+    s.style.animationDelay = (k*0.16) + "s";
+    stage.appendChild(s);
+    setTimeout(()=>s.remove(), 3200);
+  }
+}
+
+/* 3D 틸트 */
+const stage=$("stage"), tilt=$("tilt");
+stage.addEventListener("pointermove", ev=>{
+  const r=stage.getBoundingClientRect();
+  const x=(ev.clientX-r.left)/r.width-0.5, y=(ev.clientY-r.top)/r.height-0.5;
+  tilt.style.transform="rotateY("+(x*7)+"deg) rotateX("+(-y*5)+"deg)";
+});
+stage.addEventListener("pointerleave", ()=>{ tilt.style.transform=""; });
+
+/* 건반 + WebAudio */
+let audio=null;
+function tone(midi){
+  if(!audio) audio=new (window.AudioContext||window.webkitAudioContext)();
+  if(audio.state==="suspended") audio.resume();
+  const f=440*Math.pow(2,(midi-69)/12), t=audio.currentTime;
+  const gain=audio.createGain();
+  gain.gain.setValueAtTime(0.0001,t);
+  gain.gain.exponentialRampToValueAtTime(0.32,t+0.012);
+  gain.gain.exponentialRampToValueAtTime(0.0001,t+1.9);
+  gain.connect(audio.destination);
+  [[1,1],[2,0.42],[3,0.16],[4,0.06]].forEach(([mult,amp])=>{
+    const o=audio.createOscillator(), g=audio.createGain();
+    o.type="sine"; o.frequency.value=f*mult; g.gain.value=amp;
+    o.connect(g); g.connect(gain); o.start(t); o.stop(t+2);
+  });
+}
+const kb=$("keyboard"), LO=48, HI=83; /* C3..B5 */
+const whites=[];
+for(let m=LO;m<=HI;m++) if([0,2,4,5,7,9,11].includes(m%12)) whites.push(m);
+whites.forEach(m=>{
+  const k=document.createElement("div");
+  k.className="wkey"; k.dataset.midi=m;
+  kb.appendChild(k);
+});
+for(let m=LO;m<=HI;m++){
+  if(![1,3,6,8,10].includes(m%12)) continue;
+  const prev=whites.filter(w=>w<m).length;
+  const k=document.createElement("div");
+  k.className="bkey"; k.dataset.midi=m;
+  k.style.left="calc("+(prev/whites.length*100)+"% - 2.2%)";
+  kb.appendChild(k);
+}
+kb.querySelectorAll(".wkey,.bkey").forEach(k=>{
+  const press=ev=>{
+    ev.preventDefault();
+    k.classList.add("down"); tone(+k.dataset.midi); spawnNotes(1);
+  };
+  const release=()=>k.classList.remove("down");
+  k.addEventListener("pointerdown",press);
+  k.addEventListener("pointerup",release);
+  k.addEventListener("pointerleave",release);
+  k.addEventListener("pointerenter",ev=>{ if(ev.buttons) press(ev); });
+});
+
+setEra(0);
+setInterval(()=>{ if(!document.hidden) spawnNotes(2); }, 4200);
+</script>
+</body>
+</html>
