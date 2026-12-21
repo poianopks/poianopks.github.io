@@ -1,15 +1,15 @@
 {
-  "fearGreed": 67,
+  "fearGreed": 63,
   "fearGreedLabel": "탐욕",
-  "usdKrw": 1333.87,
-  "usdKrwChange": -0.75524944,
-  "gold": 3662.6,
-  "goldChangePercent": -0.41599298,
-  "oil": 80.51,
-  "oilChangePercent": -0.22307634,
-  "erp": -0.45,
+  "usdKrw": 1334.61,
+  "usdKrwChange": -0.70042753,
+  "gold": 3644.7,
+  "goldChangePercent": -0.9026877,
+  "oil": 81.33,
+  "oilChangePercent": 0.79315823,
+  "erp": -0.49,
   "erpLabel": "고평가",
-  "spyPE": 22.065958,
-  "yield10y": 4.979,
-  "updatedAt": "2026-12-21T10:26:06.183Z"
+  "spyPE": 22.131557,
+  "yield10y": 5.0099998,
+  "updatedAt": "2026-12-21T16:49:52.685Z"
 }
