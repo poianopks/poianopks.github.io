@@ -35,10 +35,10 @@
     {
       "name": "VIX 공포지수",
       "symbol": "^VIX",
-      "value": 17.39,
-      "change": -2.9899998,
-      "changePercent": -14.671246,
-      "previousClose": 20.38
+      "value": 17.78,
+      "change": 0.3900013,
+      "changePercent": 2.241387,
+      "previousClose": 17.39
     }
   ],
   "topGainers": [
@@ -125,7 +125,7 @@
       "volume": "14.45M"
     }
   ],
-  "updatedAt": "2026-12-21T02:40:36.183Z",
-  "marketStatus": "장마감",
-  "isRealtime": false
+  "updatedAt": "2026-12-21T10:26:04.701Z",
+  "marketStatus": "프리마켓",
+  "isRealtime": true
 }
