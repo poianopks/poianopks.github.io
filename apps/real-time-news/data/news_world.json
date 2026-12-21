@@ -1,26 +1,206 @@
 [
   {
-    "id": "CNBC-2-2026-12-19T04:28:46.000Z",
-    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-    "description": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-    "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+    "id": "CNBC-2-2026-12-21T02:02:34.000Z",
+    "title": "Nvidia customer Megaspeed could face further action in Singapore",
+    "description": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+    "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-19T04:28:46.000Z"
+    "publishedAt": "2026-12-21T02:02:34.000Z"
   },
   {
-    "id": "MarketWatch-2-2026-12-18T23:32:00.000Z",
+    "id": "CNBC-1-2026-12-21T01:35:58.000Z",
+    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+    "description": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+    "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-21T01:35:58.000Z"
+  },
+  {
+    "id": "CNBC-6-2026-12-20T23:45:53.000Z",
+    "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+    "description": "There are meaningless technical indicators, and there are meaningful ones.",
+    "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T23:45:53.000Z"
+  },
+  {
+    "id": "CNBC-4-2026-12-20T22:39:30.000Z",
+    "title": "SpaceX aborts Starship test flight due to fuel leak",
+    "description": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+    "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T22:39:30.000Z"
+  },
+  {
+    "id": "CNBC-0-2026-12-20T20:06:14.000Z",
+    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T20:06:14.000Z"
+  },
+  {
+    "id": "CNBC-3-2026-12-20T19:30:58.000Z",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "description": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T19:30:58.000Z"
+  },
+  {
+    "id": "CNBC-16-2026-12-20T18:18:35.000Z",
+    "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+    "description": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+    "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T18:18:35.000Z"
+  },
+  {
+    "id": "MarketWatch-0-2026-12-20T17:05:00.000Z",
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "description": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+    "description": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
     "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "imageUrl": null,
     "source": "MarketWatch",
     "category": "글로벌",
-    "publishedAt": "2026-12-18T23:32:00.000Z"
+    "publishedAt": "2026-12-20T17:05:00.000Z"
   },
   {
-    "id": "CNBC-15-2026-12-18T23:14:06.000Z",
+    "id": "MarketWatch-2-2026-12-20T15:01:00.000Z",
+    "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+    "description": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+    "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T15:01:00.000Z"
+  },
+  {
+    "id": "MarketWatch-3-2026-12-20T14:59:00.000Z",
+    "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+    "description": "All investors want for Christmas is to break even in December.",
+    "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T14:59:00.000Z"
+  },
+  {
+    "id": "CNBC-13-2026-12-20T14:30:01.000Z",
+    "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+    "description": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
+    "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T14:30:01.000Z"
+  },
+  {
+    "id": "CNBC-7-2026-12-20T13:26:34.000Z",
+    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+    "description": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+    "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T13:26:34.000Z"
+  },
+  {
+    "id": "CNBC-12-2026-12-20T13:00:01.000Z",
+    "title": "Running shoes are booming. Wall Street isn't sold",
+    "description": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+    "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T13:00:01.000Z"
+  },
+  {
+    "id": "CNBC-14-2026-12-20T13:00:01.000Z",
+    "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+    "description": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
+    "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T13:00:01.000Z"
+  },
+  {
+    "id": "MarketWatch-5-2026-12-20T13:00:00.000Z",
+    "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+    "description": "Contrarian analysts continue to believe the market’s trend is down",
+    "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T13:00:00.000Z"
+  },
+  {
+    "id": "CNBC-10-2026-12-20T12:45:45.000Z",
+    "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+    "description": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+    "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T12:45:45.000Z"
+  },
+  {
+    "id": "CNBC-11-2026-12-20T12:30:21.000Z",
+    "title": "New Berkshire buys push its Delta stake above 10%",
+    "description": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+    "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-20T12:30:21.000Z"
+  },
+  {
+    "id": "MarketWatch-8-2026-12-19T20:00:00.000Z",
+    "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+    "description": "‘I left the jewelry box at my father’s house for personal reasons’",
+    "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-19T20:00:00.000Z"
+  },
+  {
+    "id": "MarketWatch-9-2026-12-19T19:31:00.000Z",
+    "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+    "description": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-19T19:31:00.000Z"
+  },
+  {
+    "id": "CNBC-15-2026-12-19T14:59:19.000Z",
+    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+    "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+    "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-19T14:59:19.000Z"
+  },
+  {
+    "id": "CNBC-17-2026-12-18T23:14:06.000Z",
     "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
     "description": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
     "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
@@ -30,97 +210,7 @@
     "publishedAt": "2026-12-18T23:14:06.000Z"
   },
   {
-    "id": "MarketWatch-3-2026-12-18T23:12:00.000Z",
-    "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-    "description": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-    "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T23:12:00.000Z"
-  },
-  {
-    "id": "CNBC-3-2026-12-18T22:43:03.000Z",
-    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-    "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-    "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T22:43:03.000Z"
-  },
-  {
-    "id": "CNBC-0-2026-12-18T22:13:40.000Z",
-    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-    "description": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-    "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T22:13:40.000Z"
-  },
-  {
-    "id": "MarketWatch-4-2026-12-18T22:01:00.000Z",
-    "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-    "description": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T22:01:00.000Z"
-  },
-  {
-    "id": "CNBC-12-2026-12-18T21:47:27.000Z",
-    "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-    "description": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-    "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T21:47:27.000Z"
-  },
-  {
-    "id": "MarketWatch-5-2026-12-18T21:47:00.000Z",
-    "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-    "description": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
-    "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T21:47:00.000Z"
-  },
-  {
-    "id": "CNBC-4-2026-12-18T21:38:05.000Z",
-    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-    "description": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-    "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T21:38:05.000Z"
-  },
-  {
-    "id": "MarketWatch-6-2026-12-18T21:37:00.000Z",
-    "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-    "description": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
-    "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T21:37:00.000Z"
-  },
-  {
-    "id": "CNBC-10-2026-12-18T21:27:34.000Z",
-    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "description": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-    "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T21:27:34.000Z"
-  },
-  {
-    "id": "CNBC-8-2026-12-18T21:26:06.000Z",
+    "id": "CNBC-18-2026-12-18T21:26:06.000Z",
     "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
     "description": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
     "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
@@ -128,106 +218,6 @@
     "source": "CNBC",
     "category": "글로벌",
     "publishedAt": "2026-12-18T21:26:06.000Z"
-  },
-  {
-    "id": "MarketWatch-7-2026-12-18T20:47:00.000Z",
-    "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
-    "description": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
-    "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T20:47:00.000Z"
-  },
-  {
-    "id": "CNBC-6-2026-12-18T19:58:58.000Z",
-    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-    "description": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-    "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T19:58:58.000Z"
-  },
-  {
-    "id": "CNBC-13-2026-12-18T19:54:20.000Z",
-    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-    "description": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T19:54:20.000Z"
-  },
-  {
-    "id": "CNBC-14-2026-12-18T19:31:31.000Z",
-    "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-    "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T19:31:31.000Z"
-  },
-  {
-    "id": "CNBC-16-2026-12-18T19:20:57.000Z",
-    "title": "Google launches Gemini Helium AI model that can cut coding costs",
-    "description": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T19:20:57.000Z"
-  },
-  {
-    "id": "MarketWatch-9-2026-12-18T18:25:00.000Z",
-    "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-    "description": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
-    "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T18:25:00.000Z"
-  },
-  {
-    "id": "CNBC-5-2026-12-18T17:11:02.000Z",
-    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "description": "The central bank's famous \"dot plot\" faces an uncertain future.",
-    "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T17:11:02.000Z"
-  },
-  {
-    "id": "CNBC-1-2026-12-18T15:15:23.000Z",
-    "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-    "description": null,
-    "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T15:15:23.000Z"
-  },
-  {
-    "id": "CNBC-18-2026-12-18T13:49:13.000Z",
-    "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-    "description": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
-    "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T13:49:13.000Z"
-  },
-  {
-    "id": "CNBC-17-2026-12-18T10:34:01.000Z",
-    "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-    "description": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
-    "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-18T10:34:01.000Z"
   },
   {
     "id": "WSJ Markets-0-2025-01-27T19:26:00.000Z",
