@@ -6,17 +6,17 @@
       "nameKo": "삼성전자",
       "role": "DRAM/NAND/파운드리",
       "currency": "KRW",
-      "price": 180200,
-      "change": -5400,
-      "changePercent": -2.9094827,
-      "volume": "7.96M",
+      "price": 178900,
+      "change": -6700,
+      "changePercent": -3.609914,
+      "volume": "14.95M",
       "week52High": 374500,
       "week52Low": 109300,
-      "distFromHigh": -51.88251001335114,
-      "priceToBook": 1.93,
+      "distFromHigh": -52.229639519359154,
+      "priceToBook": 1.92,
       "bps": 92903,
-      "trailingPE": 5.65,
-      "forwardPE": 3.97,
+      "trailingPE": 5.6,
+      "forwardPE": 3.93,
       "eps": 31809,
       "cnsEps": 45308
     },
@@ -26,17 +26,17 @@
       "nameKo": "SK하이닉스",
       "role": "DRAM/HBM",
       "currency": "KRW",
-      "price": 1189000,
-      "change": -58000,
-      "changePercent": -4.654896,
-      "volume": "961.68K",
+      "price": 1182000,
+      "change": -65000,
+      "changePercent": -5.21251,
+      "volume": "1.87M",
       "week52High": 2987000,
       "week52Low": 567000,
-      "distFromHigh": -60.19417475728155,
-      "priceToBook": 2.73,
+      "distFromHigh": -60.42852360227653,
+      "priceToBook": 2.7,
       "bps": 433826,
-      "trailingPE": 4.52,
-      "forwardPE": 3.34,
+      "trailingPE": 4.48,
+      "forwardPE": 3.31,
       "eps": 261625,
       "cnsEps": 354185
     },
@@ -53,7 +53,7 @@
       "week52High": 243.37,
       "week52Low": 118.25,
       "distFromHigh": -41.88272999958911,
-      "trailingPE": 14.794979,
+      "trailingPE": 15.1922655,
       "forwardPE": 8.508985
     },
     {
@@ -85,7 +85,7 @@
       "week52High": 487.47,
       "week52Low": 291.21,
       "distFromHigh": -26.55137752066794,
-      "trailingPE": 23.340286,
+      "trailingPE": 23.204147,
       "forwardPE": 15.284832
     },
     {
@@ -101,7 +101,7 @@
       "week52High": 1255,
       "week52Low": 268.29,
       "distFromHigh": -36.254980079681275,
-      "trailingPE": 7.7556953,
+      "trailingPE": 7.2163086,
       "forwardPE": 3.877599
     },
     {
@@ -117,7 +117,7 @@
       "week52High": 739.67,
       "week52Low": 255.96,
       "distFromHigh": -57.04165371043843,
-      "trailingPE": 25.039402,
+      "trailingPE": 25.17829,
       "forwardPE": 12.814903
     },
     {
@@ -134,7 +134,7 @@
       "week52Low": 170.76,
       "distFromHigh": -56.412770809578106,
       "trailingPE": 28.484352,
-      "forwardPE": 15.601049
+      "forwardPE": 15.573972
     },
     {
       "symbol": "KLAC",
@@ -149,8 +149,8 @@
       "week52High": 307.37,
       "week52Low": 121.409,
       "distFromHigh": -52.16188957933435,
-      "trailingPE": 36.94472,
-      "forwardPE": 20.680294
+      "trailingPE": 36.486347,
+      "forwardPE": 20.860703
     },
     {
       "symbol": "AMD",
@@ -166,7 +166,7 @@
       "week52Low": 188.22,
       "distFromHigh": -23.321994776164733,
       "trailingPE": 107.893166,
-      "forwardPE": 28.679752
+      "forwardPE": 28.623678
     },
     {
       "symbol": "INTC",
@@ -212,8 +212,8 @@
       "week52High": 495,
       "week52Low": 278,
       "distFromHigh": -19.23434343434343,
-      "trailingPE": 42.71261,
-      "forwardPE": 13.027967
+      "trailingPE": 42.941998,
+      "forwardPE": 12.976593
     },
     {
       "symbol": "TXN",
@@ -228,7 +228,7 @@
       "week52High": 334.03,
       "week52Low": 173.44,
       "distFromHigh": -10.478100769391972,
-      "trailingPE": 37.708702,
+      "trailingPE": 38.784695,
       "forwardPE": 25.400116
     }
   ],
@@ -238,13 +238,13 @@
   "signals": [
     {
       "label": "섹터 평균 등락",
-      "value": "-1.44%",
+      "value": "-1.53%",
       "signal": "red",
-      "description": "12종목 평균 -1.44% — 섹터 전반 하락, 추가 약세 주의"
+      "description": "12종목 평균 -1.53% — 섹터 전반 하락, 추가 약세 주의"
     },
     {
       "label": "52주 고점 거리",
-      "value": "평균 -39.99%",
+      "value": "평균 -40.03%",
       "signal": "green",
       "description": "고점 40.0% 하회 — 저가 구간 진입 가능성"
     },
@@ -273,7 +273,7 @@
       "description": "마이크론 -0.79% 보합 — DRAM/NAND 가격 방향 확인 필요"
     }
   ],
-  "updatedAt": "2026-12-22T04:12:33.684Z",
-  "marketStatus": "장개장중",
-  "isRealtime": true
+  "updatedAt": "2026-12-22T10:04:53.351Z",
+  "marketStatus": "장마감",
+  "isRealtime": false
 }
