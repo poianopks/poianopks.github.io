@@ -6,17 +6,17 @@
       "nameKo": "삼성전자",
       "role": "DRAM/NAND/파운드리",
       "currency": "KRW",
-      "price": 180000,
-      "change": 1100,
-      "changePercent": 0.61486864,
-      "volume": "8.97M",
+      "price": 180800,
+      "change": 1900,
+      "changePercent": 1.0620458,
+      "volume": "17.34M",
       "week52High": 374500,
       "week52Low": 110400,
-      "distFromHigh": -51.93591455273698,
-      "priceToBook": 1.94,
+      "distFromHigh": -51.72229639519359,
+      "priceToBook": 1.96,
       "bps": 92903,
-      "trailingPE": 5.66,
-      "forwardPE": 3.97,
+      "trailingPE": 5.71,
+      "forwardPE": 4.01,
       "eps": 31809,
       "cnsEps": 45267
     },
@@ -26,17 +26,17 @@
       "nameKo": "SK하이닉스",
       "role": "DRAM/HBM",
       "currency": "KRW",
-      "price": 1184000,
-      "change": 2000,
-      "changePercent": 0.16920474,
-      "volume": "855.96K",
+      "price": 1177000,
+      "change": -5000,
+      "changePercent": -0.42301184,
+      "volume": "1.88M",
       "week52High": 2987000,
       "week52Low": 581000,
-      "distFromHigh": -60.36156678942083,
-      "priceToBook": 2.71,
+      "distFromHigh": -60.595915634415796,
+      "priceToBook": 2.73,
       "bps": 433826,
-      "trailingPE": 4.49,
-      "forwardPE": 3.32,
+      "trailingPE": 4.53,
+      "forwardPE": 3.34,
       "eps": 261625,
       "cnsEps": 354185
     },
@@ -53,7 +53,7 @@
       "week52High": 243.37,
       "week52Low": 118.25,
       "distFromHigh": -44.55766939228336,
-      "trailingPE": 14.493017,
+      "trailingPE": 15.1948185,
       "forwardPE": 8.117344
     },
     {
@@ -85,7 +85,7 @@
       "week52High": 487.47,
       "week52Low": 292.2,
       "distFromHigh": -28.79766960018053,
-      "trailingPE": 22.49449,
+      "trailingPE": 23.201202,
       "forwardPE": 14.817373
     },
     {
@@ -101,8 +101,8 @@
       "week52High": 1255,
       "week52Low": 272.32,
       "distFromHigh": -38.333466135458174,
-      "trailingPE": 6.981012,
-      "forwardPE": 3.751165
+      "trailingPE": 7.2159905,
+      "forwardPE": 3.7615962
     },
     {
       "symbol": "AMAT",
@@ -117,7 +117,7 @@
       "week52High": 739.67,
       "week52Low": 255.96,
       "distFromHigh": -59.448808252328746,
-      "trailingPE": 23.767433,
+      "trailingPE": 25.1843,
       "forwardPE": 12.096826
     },
     {
@@ -134,7 +134,7 @@
       "week52Low": 170.76,
       "distFromHigh": -58.93272519954389,
       "trailingPE": 26.837557,
-      "forwardPE": 14.673576
+      "forwardPE": 14.699089
     },
     {
       "symbol": "KLAC",
@@ -149,8 +149,8 @@
       "week52High": 307.37,
       "week52Low": 121.409,
       "distFromHigh": -54.974460747633145,
-      "trailingPE": 34.34119,
-      "forwardPE": 19.63423
+      "trailingPE": 34.772614,
+      "forwardPE": 19.464428
     },
     {
       "symbol": "AMD",
@@ -166,7 +166,7 @@
       "week52Low": 188.22,
       "distFromHigh": -27.77136609366458,
       "trailingPE": 101.632484,
-      "forwardPE": 26.962742
+      "forwardPE": 27.015562
     },
     {
       "symbol": "INTC",
@@ -228,7 +228,7 @@
       "week52High": 334.03,
       "week52Low": 173.44,
       "distFromHigh": -12.624614555578829,
-      "trailingPE": 37.854733,
+      "trailingPE": 38.759624,
       "forwardPE": 24.791084
     }
   ],
@@ -238,21 +238,21 @@
   "signals": [
     {
       "label": "섹터 평균 등락",
-      "value": "-3.46%",
+      "value": "-3.47%",
       "signal": "red",
-      "description": "12종목 평균 -3.46% — 섹터 전반 하락, 추가 약세 주의"
+      "description": "12종목 평균 -3.47% — 섹터 전반 하락, 추가 약세 주의"
     },
     {
       "label": "52주 고점 거리",
-      "value": "평균 -42.10%",
+      "value": "평균 -42.11%",
       "signal": "green",
       "description": "고점 42.1% 하회 — 저가 구간 진입 가능성"
     },
     {
       "label": "상승 종목 수",
-      "value": "2 / 14",
+      "value": "1 / 14",
       "signal": "red",
-      "description": "2개만 상승 — 대부분 하락, 섹터 전반 약세"
+      "description": "1개만 상승 — 대부분 하락, 섹터 전반 약세"
     },
     {
       "label": "장비주 CAPEX 선행지표",
@@ -273,7 +273,7 @@
       "description": "마이크론 -3.26% 약세 — 메모리 재고 부담·가격 하락 우려"
     }
   ],
-  "updatedAt": "2026-12-23T03:40:01.636Z",
-  "marketStatus": "장개장중",
-  "isRealtime": true
+  "updatedAt": "2026-12-23T09:53:12.792Z",
+  "marketStatus": "장마감",
+  "isRealtime": false
 }
