@@ -1,14 +1,14 @@
 {
-  "buffettPct": 258,
-  "buffettMarketCapT": 79.27,
+  "buffettPct": 259,
+  "buffettMarketCapT": 79.55,
   "buffettGdpT": 30.77,
   "buffettGdpYear": "2025",
-  "buffettW5000": 73395.2,
-  "buffettUpdatedAt": "2026-12-24T03:43:11.531Z",
+  "buffettW5000": 73653.5,
+  "buffettUpdatedAt": "2026-12-24T10:12:42.774Z",
   "buffettIsLive": true,
   "creditBalanceTril": 37,
   "creditBalanceDate": "2026-05-29",
   "foreignNetSellTril": -44.7,
   "foreignNetSellDate": "2026-05-31",
-  "updatedAt": "2026-12-24T03:43:11.531Z"
+  "updatedAt": "2026-12-24T10:12:42.774Z"
 }

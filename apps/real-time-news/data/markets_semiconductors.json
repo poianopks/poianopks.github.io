@@ -6,17 +6,17 @@
       "nameKo": "삼성전자",
       "role": "DRAM/NAND/파운드리",
       "currency": "KRW",
-      "price": 183500,
-      "change": 2700,
-      "changePercent": 1.4933628,
-      "volume": "5.81M",
+      "price": 183700,
+      "change": 2900,
+      "changePercent": 1.6039822,
+      "volume": "12.85M",
       "week52High": 374500,
       "week52Low": 110900,
-      "distFromHigh": -51.00133511348465,
+      "distFromHigh": -50.9479305740988,
       "priceToBook": 1.98,
       "bps": 92903,
-      "trailingPE": 5.77,
-      "forwardPE": 4.06,
+      "trailingPE": 5.78,
+      "forwardPE": 4.07,
       "eps": 31809,
       "cnsEps": 45205
     },
@@ -26,17 +26,17 @@
       "nameKo": "SK하이닉스",
       "role": "DRAM/HBM",
       "currency": "KRW",
-      "price": 1179000,
-      "change": 2000,
-      "changePercent": 0.16999575,
-      "volume": "899.31K",
+      "price": 1178000,
+      "change": 1000,
+      "changePercent": 0.084961765,
+      "volume": "1.91M",
       "week52High": 2987000,
       "week52Low": 584000,
-      "distFromHigh": -60.528958821560096,
-      "priceToBook": 2.72,
+      "distFromHigh": -60.56243722798796,
+      "priceToBook": 2.71,
       "bps": 433826,
       "trailingPE": 4.5,
-      "forwardPE": 3.33,
+      "forwardPE": 3.32,
       "eps": 261625,
       "cnsEps": 354185
     },
@@ -53,7 +53,7 @@
       "week52High": 243.37,
       "week52Low": 118.25,
       "distFromHigh": -42.14159510210791,
-      "trailingPE": 15.856981,
+      "trailingPE": 15.124597,
       "forwardPE": 8.471084
     },
     {
@@ -85,7 +85,7 @@
       "week52High": 487.47,
       "week52Low": 296.23,
       "distFromHigh": -28.231480911645846,
-      "trailingPE": 23.385696,
+      "trailingPE": 22.673363,
       "forwardPE": 14.935199
     },
     {
@@ -101,7 +101,7 @@
       "week52High": 1255,
       "week52Low": 277.25,
       "distFromHigh": -38.56334661354582,
-      "trailingPE": 7.189091,
+      "trailingPE": 6.9549885,
       "forwardPE": 3.747574
     },
     {
@@ -117,7 +117,7 @@
       "week52High": 739.67,
       "week52Low": 255.96,
       "distFromHigh": -59.15475820298241,
-      "trailingPE": 25.366919,
+      "trailingPE": 24.111732,
       "forwardPE": 12.184543
     },
     {
@@ -134,7 +134,7 @@
       "week52Low": 170.76,
       "distFromHigh": -58.659064994298745,
       "trailingPE": 27.016394,
-      "forwardPE": 14.797039
+      "forwardPE": 14.771357
     },
     {
       "symbol": "KLAC",
@@ -149,8 +149,8 @@
       "week52High": 307.37,
       "week52Low": 121.409,
       "distFromHigh": -54.26684451963432,
-      "trailingPE": 35.319096,
-      "forwardPE": 19.77033
+      "trailingPE": 34.880894,
+      "forwardPE": 19.942799
     },
     {
       "symbol": "AMD",
@@ -166,7 +166,7 @@
       "week52Low": 188.22,
       "distFromHigh": -25.95213509080969,
       "trailingPE": 104.192314,
-      "forwardPE": 27.696005
+      "forwardPE": 27.641853
     },
     {
       "symbol": "INTC",
@@ -228,7 +228,7 @@
       "week52High": 334.03,
       "week52Low": 173.44,
       "distFromHigh": -12.073765829416516,
-      "trailingPE": 39.003986,
+      "trailingPE": 38.093388,
       "forwardPE": 24.947378
     }
   ],
@@ -273,7 +273,7 @@
       "description": "마이크론 -0.37% 보합 — DRAM/NAND 가격 방향 확인 필요"
     }
   ],
-  "updatedAt": "2026-12-24T03:43:16.997Z",
-  "marketStatus": "장개장중",
-  "isRealtime": true
+  "updatedAt": "2026-12-24T10:12:47.048Z",
+  "marketStatus": "장마감",
+  "isRealtime": false
 }
