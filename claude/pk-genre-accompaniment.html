@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<!-- 악보 글리프: Bravura (SIL Open Font License 1.1, Steinberg) 글리프 외곽선을 SVG 경로로 담았습니다 · 낮은음자리표(fClef) 포함 -->
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>pk_장르반주 공부</title>
+<meta name="description" content="12장르 왼손 반주 공부 — 낮은음자리표 4마디 악보와 피아노 건반이 함께 움직이고, 장르마다 여선생님 목소리로 왼손 리듬을 설명해 줍니다. 클래식부터 힙합까지 12장르."/>
+
+<meta name="theme-color" content="#fffaf2"/>
+<style>
+:root{
+  --bg:#fffaf2; --bg2:#fff1df; --card:#ffffff; --ink:#221f2a; --sub:#5c5768; --line:#e8e1d4;
+  --accent:#ff6b4a; --accent-d:#d1401c; --accent2:#237a5c; --good:#178a55; --hl:#ff8a00;
+  --staff:#3a3644; --keyW:#ffffff; --keyW2:#f4eee2; --keyB:#26232c; --keyEdge:#c9c0ae;
+  --keyInk:#3a3644; --keyInkD:#f4eee2; --chip:#fff1e4; --chip2:#e9f6ef; --shadow:0 4px 16px rgba(60,40,10,.10);
+}
+:root[data-theme="dark"]{
+  --bg:#15131a; --bg2:#1d1a24; --card:#221f2a; --ink:#f5f1fb; --sub:#c6bfd6; --line:#3b354b;
+  --accent:#ff8666; --accent-d:#ffb199; --accent2:#6fd3a5; --good:#5fd699; --hl:#ffb020;
+  --staff:#efeafb; --keyW:#eae5dc; --keyW2:#d6cfc0; --keyB:#0c0b10; --keyEdge:#5a5468;
+  --keyInk:#26232c; --keyInkD:#f4eee2; --chip:#352d40; --chip2:#1e3a2f; --shadow:0 4px 16px rgba(0,0,0,.45);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:19px;line-height:1.6;word-break:keep-all}
+button{font-family:inherit;cursor:pointer}
+a{color:var(--accent-d)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 14px 70px}
+header.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topin{max-width:1000px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.topin a.back{color:var(--sub);text-decoration:none;font-weight:800;font-size:.95rem;white-space:nowrap}
+.topin h1{flex:1;margin:0;font-size:clamp(1.2rem,4.6vw,1.6rem);font-weight:900;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.themebtn{flex:0 0 auto;width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:1.3rem}
+.themebtn:active{transform:scale(.96)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px;margin-top:14px;box-shadow:var(--shadow)}
+
+/* ── hero ── */
+.hero .tierchip{display:inline-block;font-size:.9rem;font-weight:900;color:var(--accent-d);background:var(--chip);border-radius:999px;padding:3px 14px}
+.hero h2{margin:8px 0 4px;font-size:clamp(1.45rem,5.4vw,1.95rem);line-height:1.3;font-weight:900}
+.hero p.desc{margin:4px 0 10px;color:var(--ink);font-size:1.06rem;line-height:1.72}
+.rhythmBox{margin:10px 0 8px;background:color-mix(in srgb,var(--accent) 10%,var(--card));border:2px solid var(--accent);border-radius:16px;padding:10px 14px}
+.rhythmBox .rlab{display:block;font-size:.9rem;font-weight:900;color:var(--accent-d);margin-bottom:2px}
+.rhythmBox b{display:block;font-size:1.12rem;font-weight:900;line-height:1.5}
+.patBox{display:grid;gap:6px;margin:8px 0 4px}
+.patBox .prow{display:flex;gap:10px;align-items:baseline;background:var(--bg2);border-radius:12px;padding:6px 12px;flex-wrap:wrap}
+.patBox span{flex:0 0 84px;font-size:.9rem;font-weight:900;color:var(--sub)}
+.patBox b{font-size:1.05rem;font-weight:900}
+.metaRow{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pill{display:inline-block;font-size:.95rem;font-weight:800;background:var(--bg2);border:1.5px solid var(--line);border-radius:999px;padding:4px 14px;color:var(--ink)}
+.pill.done{background:var(--chip2);border-color:transparent;color:var(--accent2)}
+.lvNav{display:flex;align-items:center;gap:10px;margin-top:12px}
+.lvNav button{flex:1;height:60px;border-radius:16px;border:2px solid var(--line);background:var(--bg2);color:var(--ink);font-size:1.15rem;font-weight:900}
+.lvNav button:disabled{opacity:.35}
+.lvNav .counter{flex:0 0 auto;font-size:1.2rem;font-weight:900;min-width:96px;text-align:center}
+.lvNav .counter b{font-size:1.6rem;color:var(--accent-d)}
+
+/* ── genre selector ── */
+.selHead{display:flex;align-items:baseline;gap:10px;font-weight:900;font-size:1.1rem;padding:2px 4px 8px}
+.selHead .hint{font-weight:800;font-size:.92rem;color:var(--sub)}
+.genreGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media (min-width:620px){.genreGrid{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:900px){.genreGrid{grid-template-columns:repeat(6,1fr)}}
+.gbtn{position:relative;display:flex;align-items:center;gap:7px;min-height:58px;border-radius:14px;border:2px solid var(--line);background:var(--bg2);color:var(--ink);font-size:1.08rem;font-weight:900;padding:4px 8px}
+.gbtn .gnum{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:var(--card);border:1.5px solid var(--line);font-size:.92rem;font-weight:900;display:flex;align-items:center;justify-content:center;color:var(--sub)}
+.gbtn.cur{background:var(--accent);border-color:var(--accent);color:#fff}
+.gbtn.cur .gnum{background:#fff;color:var(--accent-d);border-color:#fff}
+.gbtn.ok{border-color:var(--accent2);background:var(--chip2);color:var(--accent2)}
+.gbtn.ok.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.gbtn.ok::after{content:"✓";position:absolute;top:-7px;right:-5px;width:24px;height:24px;border-radius:50%;background:var(--good);color:#fff;font-size:.86rem;line-height:24px;text-align:center;font-weight:900}
+
+/* ── staff ── */
+.staffCard{padding:10px 8px 12px}
+.staffHead{display:flex;align-items:baseline;gap:10px;padding:4px 8px 6px;font-weight:900;font-size:1.08rem;flex-wrap:wrap}
+.staffHead .hint{font-weight:700;font-size:.88rem;color:var(--sub)}
+.staff{display:grid;grid-template-columns:1fr;gap:8px}
+@media (min-width:860px){.staff{grid-template-columns:1fr 1fr;gap:10px}}
+.measure{position:relative;border:2px solid transparent;border-radius:16px;padding:2px 2px 0;cursor:pointer;background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+.measure:hover{border-color:var(--line)}
+.measure.active{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--card))}
+.mhead{display:flex;align-items:center;gap:8px;padding:4px 6px 0 8px}
+.mnum{width:32px;height:32px;border-radius:50%;background:var(--bg2);border:2px solid var(--line);color:var(--sub);font-weight:900;font-size:1rem;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.measure.active .mnum{background:var(--accent);color:#fff;border-color:var(--accent)}
+.mchord{font-weight:900;font-size:1.08rem;color:var(--accent-d);background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:0 12px;line-height:1.6}
+.mtag{margin-left:auto;font-size:.82rem;font-weight:800;color:var(--sub);padding-right:6px}
+.msvg{display:block;width:100%;height:auto;overflow:visible}
+.msvg .sline{stroke:var(--staff);stroke-width:1.7}
+.msvg .bar{stroke:var(--staff);stroke-width:2.2}
+.msvg .bar.final{stroke-width:6}
+.msvg .clef,.msvg .ks,.msvg .ts{color:var(--staff);fill:currentColor}
+.msvg .note{color:var(--staff);transition:color .08s}
+.msvg .note use{fill:currentColor}
+.msvg .note.past{color:var(--good)}
+.msvg .note.on{color:var(--hl)}
+.msvg .note.on .hd{filter:drop-shadow(0 0 6px rgba(255,150,0,.85))}
+.msvg .note text.sol{fill:currentColor;font-weight:900;font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif}
+.msvg .note text.rt{font-weight:800}
+.msvg .note .led{stroke:currentColor;stroke-width:1.8}
+.msvg .stm{stroke:currentColor;stroke-width:2.3;stroke-linecap:round}
+.msvg .beamgrp{color:var(--staff)}
+.msvg .beamgrp.past{color:var(--good)}
+.msvg .beamgrp.on{color:var(--hl)}
+.msvg .beamgrp rect{fill:currentColor}
+.msvg .cursor{fill:var(--hl);opacity:0}
+.msvg .cursor.show{opacity:.24}
+.msvg .cursorline{stroke:var(--hl);stroke-width:3;opacity:0}
+.msvg .cursorline.show{opacity:.9}
+
+/* ── now box ── */
+.nowbox{display:flex;align-items:center;gap:14px;margin-top:14px;background:var(--card);border:2px solid var(--line);border-radius:22px;padding:12px 18px;box-shadow:var(--shadow);min-height:86px}
+.nowsol{flex:0 0 auto;min-width:84px;height:60px;border-radius:16px;background:color-mix(in srgb,var(--hl) 20%,var(--card));color:var(--accent-d);display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:900;padding:0 12px;white-space:nowrap}
+.nowsub{font-size:1.08rem;font-weight:800;color:var(--ink)}
+.nowsub small{display:block;font-size:.9rem;color:var(--sub);font-weight:700}
+
+/* ── keyboard ── */
+.kbCard{padding:10px 8px 14px;overflow:hidden}
+.kbWrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:4px 2px 10px;scrollbar-width:thin}
+.kb{position:relative;display:flex;height:220px;min-width:720px;margin:0 auto;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.wkey{position:relative;flex:1 1 0;margin:0 1.2px;border-radius:0 0 12px 12px;background:linear-gradient(#fffdf8,var(--keyW) 70%);border:2px solid var(--keyEdge);border-top-width:0;box-shadow:0 3px 0 var(--keyEdge);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:6px;color:var(--keyInk);transition:transform .05s,background .05s}
+.wkey .kl{font-size:1.08rem;font-weight:900;line-height:1.1}
+.wkey .ko{font-size:.82rem;font-weight:800;opacity:.65}
+.wkey.ckey{border-left:3px solid var(--accent)}
+.wkey.ckey .kl{color:var(--accent-d)}
+.wkey.hit,.wkey.on{background:linear-gradient(#ffd27a,var(--hl));border-color:#c96b00;color:#3a2000;transform:translateY(4px);box-shadow:0 0 0 var(--keyEdge)}
+.wkey.on .kl,.wkey.hit .kl{color:#3a2000}
+.bkey{position:absolute;top:0;height:62%;border-radius:0 0 9px 9px;background:linear-gradient(#3a3646,var(--keyB) 70%);border:2px solid #000;border-top-width:0;box-shadow:0 3px 0 #000;color:var(--keyInkD);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:5px;transform:translateX(-50%);z-index:3;transition:transform .05s}
+.bkey .kl{font-size:.72rem;font-weight:900;line-height:1.1;white-space:nowrap}
+.bkey .ko{font-size:.72rem;font-weight:800;opacity:.65}
+.bkey.hit,.bkey.on{background:linear-gradient(#ffb24a,var(--hl));border-color:#c96b00;color:#3a2000;transform:translateX(-50%) translateY(3px);box-shadow:none}
+.kbHint{text-align:center;color:var(--sub);font-size:.9rem;font-weight:700;padding:2px 8px 0}
+
+/* ── controls ── */
+.ctrls{display:flex;flex-wrap:wrap;gap:10px}
+.ctrls+.ctrls{margin-top:10px}
+.btn{flex:1 1 150px;min-height:60px;border-radius:16px;border:2px solid var(--line);background:var(--bg2);color:var(--ink);font-size:1.12rem;font-weight:900;padding:8px 10px}
+.btn:active{transform:scale(.985)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;flex:2 1 220px}
+.btn.lesson{background:#2f6fd6;border-color:#2f6fd6;color:#fff;flex:2 1 240px}
+.btn.done{background:var(--chip2);border-color:var(--accent2);color:var(--accent2)}
+.btn.done.isdone{background:var(--good);border-color:var(--good);color:#fff}
+.btn.small{flex:1 1 86px;min-height:54px;font-size:1rem}
+.btn.tog.on{background:var(--ink);border-color:var(--ink);color:var(--card)}
+.btn.spd.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:disabled{opacity:.4}
+
+/* ── lesson transcript ── */
+.lessonCard h3{margin:0 0 6px;font-size:1.15rem;font-weight:900}
+.scriptBox{font-size:1.12rem;font-weight:700;line-height:1.7;background:var(--bg2);border-radius:16px;padding:12px 16px;margin:6px 0 10px}
+.lessonProg{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0 4px}
+.lessonProg>i{display:block;height:100%;width:0%;background:#2f6fd6;border-radius:99px;transition:width .2s}
+.lessonTime{font-size:.92rem;color:var(--sub);font-weight:800;text-align:right}
+.audioNote{font-size:.92rem;color:var(--sub);margin-top:6px}
+
+/* ── channels / help ── */
+.chCard h3,.help h3{margin:0 0 6px;font-size:1.16rem;font-weight:900}
+.chCard p.lead,.help p.lead{margin:2px 0 10px;color:var(--sub);font-size:.98rem}
+.chList{display:grid;grid-template-columns:1fr;gap:8px}
+@media (min-width:720px){.chList{grid-template-columns:1fr 1fr}}
+.chItem{display:flex;align-items:center;gap:10px;background:var(--bg2);border-radius:14px;padding:8px 12px;text-decoration:none;color:var(--ink);border:1.5px solid var(--line)}
+.chItem b{display:block;font-size:1.04rem;font-weight:900}
+.chItem small{display:block;color:var(--sub);font-size:.88rem;font-weight:700;line-height:1.45}
+.chItem .go{margin-left:auto;flex:0 0 auto;font-size:.86rem;font-weight:900;color:var(--accent-d);white-space:nowrap}
+.help ol{margin:0;padding-left:1.3em}
+.help li{margin:6px 0;font-size:1.03rem}
+.gloss{display:grid;grid-template-columns:1fr;gap:6px;margin-top:10px}
+@media (min-width:720px){.gloss{grid-template-columns:1fr 1fr}}
+.gloss div{background:var(--bg2);border-radius:12px;padding:6px 12px;font-size:.98rem}
+.gloss b{color:var(--accent-d)}
+footer{max-width:1000px;margin:26px auto 0;padding:16px 14px 40px;color:var(--sub);font-size:.95rem;text-align:center}
+footer a{color:var(--accent-d);font-weight:900;text-decoration:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<svg id="glsvg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><defs id="gldefs"></defs></svg>
+
+<header class="top">
+  <div class="topin">
+    <a class="back" href="index.html">← 음악 공부방</a>
+    <h1>🎹 pk_장르반주 공부</h1>
+    <button id="themeBtn" class="themebtn" type="button" aria-label="밝게/어둡게 바꾸기" title="밝게/어둡게">🌓</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card hero" aria-live="polite">
+    <span class="tierchip" id="tagChip">1 / 12</span>
+    <h2 id="gTitle">1. 클래식</h2>
+    <p class="desc" id="gStory"></p>
+    <div class="rhythmBox">
+      <span class="rlab">👈 왼손 리듬 핵심 한 줄</span>
+      <b id="gRhythm"></b>
+    </div>
+    <div class="patBox">
+      <div class="prow"><span>추천 코드</span><b id="gProg"></b></div>
+      <div class="prow"><span>왼손 패턴</span><b id="gPattern"></b></div>
+    </div>
+    <div class="metaRow">
+      <span class="pill" id="keyPill"></span>
+      <span class="pill" id="timePill"></span>
+      <span class="pill" id="bpmPill"></span>
+      <span class="pill done" id="donePill">완료 0 / 12</span>
+    </div>
+    <div class="lvNav">
+      <button id="prevBtn" type="button">◀ 이전</button>
+      <div class="counter"><b id="gNum">1</b> / 12</div>
+      <button id="nextBtn" type="button">다음 ▶</button>
+    </div>
+  </section>
+
+  <section class="card selCard">
+    <div class="selHead">🎚️ 12장르 고르기 <span class="hint" id="doneCnt"></span></div>
+    <div class="genreGrid" id="genreGrid"></div>
+  </section>
+
+  <section class="card staffCard">
+    <div class="staffHead">🎼 낮은음자리표(왼손) 악보 <span class="hint">마디를 누르면 그 마디부터 들어요</span></div>
+    <div class="staff" id="staff"></div>
+  </section>
+
+  <div class="nowbox" aria-live="polite">
+    <div class="nowsol" id="nowSol">🎹</div>
+    <div class="nowsub" id="nowSub">▶ 왼손 반주 듣기를 누르면 악보와 건반이 함께 움직여요<small>건반을 직접 눌러도 소리가 나요</small></div>
+  </div>
+
+  <section class="card kbCard">
+    <div class="kbWrap" id="kbWrap"><div class="kb" id="kb" role="group" aria-label="피아노 건반 (낮은 도 2 ~ 높은 도 5)"></div></div>
+    <div class="kbHint">건반을 누르면 바로 소리가 나요 · 지금 나는 소리는 주황색으로 켜져요 · 화음은 여러 건반이 함께 켜져요</div>
+  </section>
+
+  <section class="card ctrlCard">
+    <div class="ctrls">
+      <button id="playBtn" class="btn primary" type="button">▶ 왼손 반주 듣기</button>
+      <button id="stopBtn" class="btn" type="button">⏹ 정지</button>
+    </div>
+    <div class="ctrls">
+      <button class="btn small spd on" data-speed="1" type="button">100%</button>
+      <button class="btn small spd" data-speed="0.75" type="button">75%</button>
+      <button class="btn small spd" data-speed="0.55" type="button">55%</button>
+      <button id="repeatBtn" class="btn small tog" type="button" aria-pressed="false">🔁 반복</button>
+      <button id="metroBtn" class="btn small tog" type="button" aria-pressed="false">⏱️ 메트로놈</button>
+    </div>
+    <div class="ctrls">
+      <button id="lessonBtn" class="btn lesson" type="button">🎙️ 여선생님 레슨 듣기</button>
+      <button id="doneBtn" class="btn done" type="button">✅ 이 장르 완료</button>
+    </div>
+  </section>
+
+  <section class="card lessonCard">
+    <h3>🎙️ 여선생님 레슨 말씀</h3>
+    <div class="scriptBox" id="scriptBox"></div>
+    <div class="lessonProg"><i id="lessonFill"></i></div>
+    <div class="lessonTime" id="lessonTime">0:00 / 0:00</div>
+    <div class="audioNote" id="audioNote">「🎙️ 여선생님 레슨 듣기」를 누르면 이 장르의 설명을 들려드려요.</div>
+    <audio id="lessonAudio" preload="none"></audio>
+  </section>
+
+  <section class="card chCard">
+    <h3>📺 더 공부하고 싶을 때 — 추천 유튜브 채널</h3>
+    <p class="lead">이런 채널들이 도움이 된다고 알려져 있어요. 이름을 누르면 유튜브에서 바로 찾아 볼 수 있어요.</p>
+    <div class="chList">
+      <a class="chItem" href="https://www.youtube.com/results?search_query=%EB%B0%95%ED%84%B0%ED%8B%80%EC%9D%98%20%EC%9D%8C%EC%95%85%EB%85%B8%ED%8A%B8" target="_blank" rel="noopener"><span>🎹</span><span><b>박터틀의 음악노트</b><small>재즈 피아노와 코드 반주를 쉽고 재미있게 설명해 주는 채널</small></span><span class="go">유튜브에서 찾기 →</span></a>
+      <a class="chItem" href="https://www.youtube.com/results?search_query=%EB%B3%B4%EA%B8%89%ED%98%95%ED%94%BC%EC%95%84%EB%85%B8%EC%8C%A4" target="_blank" rel="noopener"><span>🎹</span><span><b>보급형피아노쌤</b><small>피아노 코드와 반주를 쉽게 익히도록 알려 주는 강의 채널</small></span><span class="go">유튜브에서 찾기 →</span></a>
+      <a class="chItem" href="https://www.youtube.com/results?search_query=Open%20Studio%20Jazz" target="_blank" rel="noopener"><span>🎷</span><span><b>Open Studio Jazz</b><small>재즈 연주와 즉흥 연주를 본격적으로 배우는 재즈 교육 채널 (영어)</small></span><span class="go">유튜브에서 찾기 →</span></a>
+      <a class="chItem" href="https://www.youtube.com/results?search_query=%EC%9C%A4%EC%8C%A4%EC%9D%98%20%EB%B0%98%EC%A3%BC%EB%B2%95" target="_blank" rel="noopener"><span>🎹</span><span><b>윤쌤의 반주법</b><small>기본 코드부터 순서대로 피아노 반주를 배우는 채널</small></span><span class="go">유튜브에서 찾기 →</span></a>
+      <a class="chItem" href="https://www.youtube.com/results?search_query=%EC%96%B4%EB%A9%94%EC%9D%B4%EC%A7%95%ED%94%BC%EC%95%84%EB%85%B8" target="_blank" rel="noopener"><span>🎹</span><span><b>어메이징피아노</b><small>칼립소·보사노바 같은 리듬 반주를 실전 곡에 적용해 보여 주는 채널</small></span><span class="go">유튜브에서 찾기 →</span></a>
+      <a class="chItem" href="https://www.youtube.com/results?search_query=%ED%94%BC%EC%95%84%EB%85%B8%20%EB%A6%BC" target="_blank" rel="noopener"><span>🎹</span><span><b>피아노 림</b><small>피아노 레슨과 반주 영상을 올리는 채널 — 이름을 눌러 찾아보세요</small></span><span class="go">유튜브에서 찾기 →</span></a>
+      <a class="chItem" href="https://www.youtube.com/results?search_query=MangoldProject" target="_blank" rel="noopener"><span>🎹</span><span><b>MangoldProject</b><small>화성과 코드, 재즈·팝 피아노를 화면 건반과 함께 설명하는 채널 (영어)</small></span><span class="go">유튜브에서 찾기 →</span></a>
+      <a class="chItem" href="https://www.youtube.com/results?search_query=%EC%A1%B0%EC%98%81%ED%9B%88%EC%9D%98%20%ED%94%BC%EC%95%84%EB%85%B8%20%EC%8B%A4%ED%97%98%EC%8B%A4" target="_blank" rel="noopener"><span>🎹</span><span><b>조영훈의 피아노 실험실</b><small>피아노 반주와 화성을 실험하듯 풀어내는 채널 — 이름을 눌러 찾아보세요</small></span><span class="go">유튜브에서 찾기 →</span></a>
+    </div>
+  </section>
+
+  <section class="card help">
+    <h3>이렇게 연습해요</h3>
+    <ol>
+      <li><b>먼저 듣기</b> · 「▶ 왼손 반주 듣기」로 악보와 건반을 보며 소리를 들어요. 마디를 누르면 그 마디부터 들려요.</li>
+      <li><b>느리게 따라 치기</b> · 55%로 천천히, 왼손만 따라 쳐 봐요. 지금 나는 음은 악보와 건반이 주황색으로 알려 줘요.</li>
+      <li><b>여선생님 말씀 듣기</b> · 「🎙️ 여선생님 레슨 듣기」로 느낌을 떠올려요.</li>
+      <li><b>혼자 해 보기</b> · 다 해 보면 「✅ 이 장르 완료」를 눌러요. 완료는 이 기기에 저절로 저장돼요.</li>
+    </ol>
+    <h3 style="margin-top:14px">🧸 쉬운 말 풀이</h3>
+    <div class="gloss">
+      <div><b>근음</b> — 화음의 기준이 되는 첫 음 (도 화음이면 ‘도’)</div>
+      <div><b>5음</b> — 근음에서 다섯 번째 칸 위의 음 (도에서 ‘솔’)</div>
+      <div><b>3음</b> — 근음에서 세 번째 칸 위의 음 (도에서 ‘미’)</div>
+      <div><b>옥타브</b> — 같은 이름의 음이 한 층 위로 올라간 것 (도2 → 도3)</div>
+      <div><b>당김음</b> — 박자 자리에서 살짝 벗어나게 치는 리듬</div>
+      <div><b>셔플</b> — 여덟 음표를 똑같이 나누지 않고 ‘길게-짧게’ 기대어 치는 느낌</div>
+      <div><b>파워코드</b> — 근음과 5음만 함께 누른 두툼한 화음</div>
+      <div><b>워킹 베이스</b> — 4분음표로 한 걸음씩 걷듯이 이어 가는 베이스</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a href="index.html">← 음악 공부방</a> · pk_장르반주 공부 · 12장르 · 낮은음자리표 왼손 반주
+</footer>
+
+<script id="genredata" type="application/json">{"meta": {"title": "pk_장르반주 공부", "count": 12, "keyboard": [36, 72]}, "genres": [{"n": 1, "id": "classical", "name": "클래식", "en": "Classical", "subtitle": "알베르티 베이스 — 근음·5음·3음·5음", "tag": "서양 옛날 음악", "story": "오래전 유럽의 궁전과 연주회장에서 들려주던 음악이에요. 알베르티 베이스는 왼손이 근음, 5음, 3음, 5음 순서를 여덟 음표로 계속 굴려 주는 방법이에요. 오른손이 노래를 부르면 왼손은 시냇물처럼 흐르며 받쳐 줘요. 모차르트의 피아노 소나타에서 자주 만날 수 있어요.", "rhythm": "근음 → 5음 → 3음 → 5음, 여덟 음표 8개로 끊임없이 굴리기 (예: 도–솔–미–솔)", "prog": "C – G – Am – F", "pattern": "근음 → 5음 → 3음 → 5음 · ♪ 8개 (4/4)", "keyName": "C 장조 (올림표·내림표 없음)", "keySig": {}, "time": [4, 4], "barBeats": 4.0, "bpm": 84, "swing": 0.0, "metroUnit": 1.0, "measures": [{"chord": "C", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}], "accCount": 0}, {"chord": "G", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}], "accCount": 0}, {"chord": "Am", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}], "accCount": 0}, {"chord": "F", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}], "accCount": 0}], "script": "첫 번째, 클래식이에요. 왼손이 도, 솔, 미, 솔 하고 여덟 음표로 시냇물처럼 흐르게 쳐요. 하나, 둘, 셋, 넷 하며 고르게 쳐 보세요.", "audio": "assets/pk-genre-audio/g01.mp3"}, {"n": 2, "id": "jazz", "name": "재즈", "en": "Jazz", "subtitle": "워킹 베이스 — 한 발짝씩 걷는 4분음표", "tag": "미국에서 자란 음악", "story": "100년 넘게 미국에서 자라난 음악이에요. 재즈의 왼손은 “걷는 베이스”라는 뜻의 워킹 베이스로, 1박마다 4분음표를 하나씩 내딛듯 쳐요. 다음 코드로 넘어가기 전에 반음만 살짝 올라가거나 내려가서 사뿐히 미끄러지듯 이어 주는 게 비결이에요. 어깨를 가볍게 흔들며 4분음표를 네 발짝 걷는 느낌으로 쳐 보세요.", "rhythm": "4분음표로 한 발짝씩 걷기 — 다음 코드 앞에서 반음만 살짝 밀어 주기 (도 → 미 → 파 → 파♯ → 솔)", "prog": "C – G – Am – F", "pattern": "4분음표 걸음걸이 · ♩ 4개 (4/4)", "keyName": "C 장조 (올림표·내림표 없음)", "keySig": {}, "time": [4, 4], "barBeats": 4.0, "bpm": 108, "swing": 0.0, "metroUnit": 1.0, "measures": [{"chord": "C", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 3.0, "notes": [{"letter": "F", "octave": 2, "alter": 1, "midi": 42, "sol": "파♯", "step": -13, "acc": "sharp"}]}], "accCount": 1}, {"chord": "G", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 3.0, "notes": [{"letter": "G", "octave": 2, "alter": 1, "midi": 44, "sol": "솔♯", "step": -12, "acc": "sharp"}]}], "accCount": 1}, {"chord": "Am", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 3.0, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}]}], "accCount": 0}, {"chord": "F", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 3.0, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}], "accCount": 0}], "script": "두 번째, 재즈예요. 왼손이 한 박에 한 발짝씩 걷듯이 도, 미, 파, 파샵 하고 쳐요. 다음 코드 앞에서 반음으로 살짝 미끄러져 보세요.", "audio": "assets/pk-genre-audio/g02.mp3"}, {"n": 3, "id": "chanson", "name": "샹송", "en": "Chanson", "subtitle": "프랑스 왈츠 — 쿵-짝-짝 3박자", "tag": "프랑스 카페의 노래", "story": "프랑스의 작은 카페와 거리에서 사람들이 이야기를 나누며 듣던 노래예요. 왼손은 “쿵-짝-짝” 하는 3박자 왈츠로, 1박에는 낮은 근음을, 2박과 3박에는 그 위의 화음을 번갈아 눌러요. 빙글빙글 돌며 춤추는 한 쌍의 커플처럼, 1박은 조금 무겁게 딛고 2·3박은 가볍게 띄워 주세요.", "rhythm": "1박 “쿵” 낮은 근음 · 2박 “짝” 화음 · 3박 “짝” 화음", "prog": "C – F – C – G7", "pattern": "쿵(근음) – 짝(화음) – 짝(화음) · ♩♩♩ (3/4)", "keyName": "C 장조 (올림표·내림표 없음)", "keySig": {}, "time": [3, 4], "barBeats": 3.0, "bpm": 132, "swing": 0.0, "metroUnit": 1.0, "measures": [{"chord": "C", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}, {"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}, {"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}, {"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}, {"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}], "accCount": 0}, {"chord": "F", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}, {"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}, {"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}, {"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}, {"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}], "accCount": 0}, {"chord": "C", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}, {"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}, {"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}, {"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}, {"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}], "accCount": 0}, {"chord": "G7", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}, {"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}, {"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}], "accCount": 0}], "script": "세 번째, 샹송이에요. 쿵, 짝, 짝 하고 세 박자를 쳐요. 첫 박은 낮은 근음을 묵직하게, 둘째와 셋째 박은 화음을 가볍게 눌러 주세요.", "audio": "assets/pk-genre-audio/g03.mp3"}, {"n": 4, "id": "canzone", "name": "칸초네", "en": "Canzone", "subtitle": "나폴리 뱃노래 — 6/8 물결", "tag": "이탈리아 바닷가 노래", "story": "이탈리아 남쪽 바닷가 도시 나폴리에서 뱃사공들이 노를 저으며 부르던 노래예요. 6/8박자에 여덟 음표 여섯 개가 낮은 음에서 높은 음으로 올라갔다가 다시 내려오며, 배가 파도 위에서 출렁이는 모양을 만들어요. “하나-둘-셋, 둘-둘-셋” 하고 두 번씩 세면서, 큰 물결에 몸을 맡기듯 부드럽게 흔들어 주세요.", "rhythm": "6/8박자 여덟 음표 여섯 개가 낮은 음에서 올라갔다 내려오는 물결 (도–솔–도–미–도–솔)", "prog": "C – Am – F – G", "pattern": "여덟 음표 6개 물결 · ♪♪♪ ♪♪♪ (6/8)", "keyName": "C 장조 (올림표·내림표 없음)", "keySig": {}, "time": [6, 8], "barBeats": 3.0, "bpm": 96, "swing": 0.0, "metroUnit": 1.5, "measures": [{"chord": "C", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}], "accCount": 0}, {"chord": "Am", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "C", "octave": 4, "alter": 0, "midi": 60, "sol": "도", "step": -2, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}], "accCount": 0}, {"chord": "F", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}], "accCount": 0}, {"chord": "G", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "B", "octave": 3, "alter": 0, "midi": 59, "sol": "시", "step": -3, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}], "accCount": 0}], "script": "네 번째, 칸초네예요. 여섯 박자가 파도처럼 출렁여요. 낮은 음에서 높은 음으로 올라갔다 내려오며, 하나 둘 셋, 둘 둘 셋 하고 흔들어 보세요.", "audio": "assets/pk-genre-audio/g04.mp3"}, {"n": 5, "id": "trot", "name": "트로트", "en": "Trot", "subtitle": "정겨운 쿵-짝 — 2/4 두 박자", "tag": "우리나라 노래", "story": "우리나라에서 오래도록 사랑받아 온 노래예요. 2/4박자로 1박에는 낮은 근음을 “쿵”, 2박에는 그 위의 화음을 “짝” 하고 치는 정다운 두 박자예요. 제자리에서 한 발짝씩 “쿵, 짝” 밟듯이 또박또박 치고, “짝” 자리에서 왼손이 살짝 튀어 오르듯 힘을 빼 주면 더 흥겨워요.", "rhythm": "1박 “쿵” 낮은 근음 · 2박 “짝” 화음 — 2/4박자로 또박또박", "prog": "Am – Dm – Am – E7", "pattern": "쿵(근음) – 짝(화음) · ♩♩ (2/4)", "keyName": "A 단조 (올림표·내림표 없음)", "keySig": {}, "time": [2, 4], "barBeats": 2.0, "bpm": 112, "swing": 0.0, "metroUnit": 1.0, "measures": [{"chord": "Am", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}, {"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}, {"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}], "accCount": 0}, {"chord": "Dm", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "D", "octave": 2, "alter": 0, "midi": 38, "sol": "레", "step": -15, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}, {"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}], "accCount": 0}, {"chord": "Am", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}, {"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}, {"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}], "accCount": 0}, {"chord": "E7", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}, {"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}, {"letter": "G", "octave": 3, "alter": 1, "midi": 56, "sol": "솔♯", "step": -5, "acc": "sharp"}]}], "accCount": 1}], "script": "다섯 번째, 트로트예요. 첫 박엔 근음을 쿵, 둘째 박엔 화음을 짝 하고 치는 두 박자예요. 쿵은 묵직하게, 짝은 살짝 튀어 오르게 쳐 보세요.", "audio": "assets/pk-genre-audio/g05.mp3"}, {"n": 6, "id": "folk", "name": "포크", "en": "Folk", "subtitle": "통기타 8비트 — 분산화음 굴리기", "tag": "함께 부르던 노래", "story": "동네 사람들이 모여 기타를 둘러안고 함께 노래 부르던 음악이에요. 왼손은 통기타가 줄을 하나씩 튕기듯 화음의 음을 여덟 음표로 갈라서, 낮은 음에서 높은 음으로 굴렸다가 다시 내려와요. 코드는 C, G, Am, F가 한 바퀴를 돌아요. 편한 자세로 고개를 끄덕이며 노래하듯 쳐 보세요.", "rhythm": "여덟 음표 8개를 낮은 음에서 높은 음으로 굴렸다가 다시 내려오기 (도–솔–도–미–솔–미–도–솔)", "prog": "C – G – Am – F", "pattern": "분산화음 ♪ 8개 (4/4)", "keyName": "C 장조 (올림표·내림표 없음)", "keySig": {}, "time": [4, 4], "barBeats": 4.0, "bpm": 92, "swing": 0.0, "metroUnit": 1.0, "measures": [{"chord": "C", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}], "accCount": 0}, {"chord": "G", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "B", "octave": 3, "alter": 0, "midi": 59, "sol": "시", "step": -3, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}], "accCount": 0}, {"chord": "Am", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "C", "octave": 4, "alter": 0, "midi": 60, "sol": "도", "step": -2, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}], "accCount": 0}, {"chord": "F", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}], "accCount": 0}], "script": "여섯 번째, 포크예요. 통기타를 튕기듯이 화음의 음을 여덟 음표로 하나씩 갈라 쳐요. 낮은 음에서 높은 음으로 굴렸다가 다시 내려와요.", "audio": "assets/pk-genre-audio/g06.mp3"}, {"n": 7, "id": "blues", "name": "블루스", "en": "Blues", "subtitle": "셔플 부기 베이스 — 12마디의 핵심 4마디", "tag": "미국 흑인들의 노래", "story": "100여 년 전 미국의 흑인 노동자들이 고단한 하루를 풀어내며 만들기 시작한 음악이에요. 부기우기라는 왼손은 근음, 3음, 5음, 6음, ♭7음, 6음, 5음, 3음 순서로 여덟 음표를 굴려요. 이 음표들을 똑같이 나누지 않고 “길게-짧게, 길게-짧게” 셔플로 살짝 기대어 치면 블루스 특유의 흔들거리는 맛이 나요.", "rhythm": "부기우기: 근음 → 3음 → 5음 → 6음 → ♭7음 → 6음 → 5음 → 3음, 셔플로 길게-짧게", "prog": "C7 – F7 – C7 – G7  (12마디 블루스의 1·4·5번째 코드)", "pattern": "부기우기 ♪ 8개 · 셔플(길게-짧게) · 4/4", "keyName": "C 장조 (C7 블루스 · 내림표는 악보에 표시)", "keySig": {}, "time": [4, 4], "barBeats": 4.0, "bpm": 100, "swing": 0.667, "metroUnit": 1.0, "measures": [{"chord": "C7", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "B", "octave": 2, "alter": -1, "midi": 46, "sol": "시♭", "step": -10, "acc": "flat"}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}]}], "accCount": 1}, {"chord": "F7", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "E", "octave": 3, "alter": -1, "midi": 51, "sol": "미♭", "step": -7, "acc": "flat"}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}], "accCount": 1}, {"chord": "C7", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "B", "octave": 2, "alter": -1, "midi": 46, "sol": "시♭", "step": -10, "acc": "flat"}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}]}], "accCount": 1}, {"chord": "G7", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}], "accCount": 0}], "script": "일곱 번째, 블루스예요. 부기우기 왼손으로 여덟 음표를 굴려요. 길게, 짧게, 길게, 짧게 셔플로 살짝 기대어 치면 블루스 맛이 나요.", "audio": "assets/pk-genre-audio/g07.mp3"}, {"n": 8, "id": "rock", "name": "록", "en": "Rock", "subtitle": "8비트 드라이빙 — 근음+5도 파워코드", "tag": "전기기타와 드럼", "story": "1950년대에 전기가 연결된 기타와 두툼한 드럼이 만나 태어난 음악이에요. 왼손은 근음과 5음을 함께 누른 “파워코드”를 여덟 음표로 꽉꽉 이어서 내리쳐요. 코드는 Em, C, G, D 네 개가 한 바퀴를 돌아요. 어깨에 힘을 주고 여덟 음표를 묵직하고 힘 있게 밀어붙여 보세요.", "rhythm": "근음 + 5음 파워코드를 여덟 음표로 꽉꽉 이어 치기 (미+시 반복)", "prog": "Em – C – G – D", "pattern": "파워코드(근음+5음) ♪ 8개 — 마지막은 ♩ (4/4)", "keyName": "E 단조 (올림표·내림표 없음)", "keySig": {}, "time": [4, 4], "barBeats": 4.0, "bpm": 120, "swing": 0.0, "metroUnit": 1.0, "measures": [{"chord": "Em", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}, {"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}, {"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}, {"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}, {"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}, {"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}, {"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}, {"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "E", "octave": 2, "alter": 0, "midi": 40, "sol": "미", "step": -14, "acc": null}, {"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}]}], "accCount": 0}, {"chord": "C", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}, {"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}, {"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}, {"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}, {"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}, {"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}, {"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}, {"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}, {"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}], "accCount": 0}, {"chord": "G", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}], "accCount": 0}, {"chord": "D", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "D", "octave": 2, "alter": 0, "midi": 38, "sol": "레", "step": -15, "acc": null}, {"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "D", "octave": 2, "alter": 0, "midi": 38, "sol": "레", "step": -15, "acc": null}, {"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "D", "octave": 2, "alter": 0, "midi": 38, "sol": "레", "step": -15, "acc": null}, {"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "D", "octave": 2, "alter": 0, "midi": 38, "sol": "레", "step": -15, "acc": null}, {"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "D", "octave": 2, "alter": 0, "midi": 38, "sol": "레", "step": -15, "acc": null}, {"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "D", "octave": 2, "alter": 0, "midi": 38, "sol": "레", "step": -15, "acc": null}, {"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 3.0, "notes": [{"letter": "D", "octave": 2, "alter": 0, "midi": 38, "sol": "레", "step": -15, "acc": null}, {"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}], "accCount": 0}], "script": "여덟 번째, 록이에요. 근음과 다섯 번째 음을 함께 누른 파워코드를 여덟 음표로 꽉꽉 밀어붙여요. 힘 있고 두툼하게 쳐 보세요.", "audio": "assets/pk-genre-audio/g08.mp3"}, {"n": 9, "id": "disco", "name": "디스코", "en": "Disco", "subtitle": "옥타브 점프 — 딩-동 딩-동", "tag": "무도장 춤 음악", "story": "1970년대에 반짝이는 거울공이 돌아가는 무도장에서 사람들을 춤추게 한 음악이에요. 왼손은 낮은 음과 한 옥타브 위의 같은 음을 번갈아 “딩-동, 딩-동” 하고 여덟 음표로 뛰어 올라가요. 두 발로 통통 튀는 공처럼, 낮은 음에서 위로 가볍게 튀어 오르는 느낌으로 쳐 보세요.", "rhythm": "낮은 음 → 옥타브 위 → 낮은 음 → 옥타브 위, 여덟 음표로 “딩-동 딩-동”", "prog": "C – Am – F – G", "pattern": "옥타브 점프 ♪ 8개 (4/4)", "keyName": "C 장조 (올림표·내림표 없음)", "keySig": {}, "time": [4, 4], "barBeats": 4.0, "bpm": 120, "swing": 0.0, "metroUnit": 1.0, "measures": [{"chord": "C", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}], "accCount": 0}, {"chord": "Am", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}], "accCount": 0}, {"chord": "F", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}], "accCount": 0}, {"chord": "G", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}], "accCount": 0}], "script": "아홉 번째, 디스코예요. 낮은 음과 한 옥타브 위의 음을 번갈아 딩동, 딩동 하고 뛰어 올라가요. 통통 튀듯 가볍게 쳐 보세요.", "audio": "assets/pk-genre-audio/g09.mp3"}, {"n": 10, "id": "country", "name": "컨트리", "en": "Country", "subtitle": "붐-칙 — 근음과 화음을 번갈아", "tag": "미국 시골의 노래", "story": "미국 남부의 넓은 목장과 시골 마을에서 기타 한 대 들고 부르던 노래예요. 왼손은 1박에 낮은 근음을 “붐”, 2박에 위의 화음을 “칙”, 3박에 다시 “붐”, 4박에 “칙” 하고 4분음표로 번갈아 쳐요. 한 걸음-고개 끄덕, 한 걸음-고개 끄덕 하듯 넓고 느긋하게 쳐 보세요.", "rhythm": "1박 “붐” 근음 · 2박 “칙” 화음 · 3박 “붐” · 4박 “칙” (4분음표 네 개)", "prog": "C – F – C – G", "pattern": "붐-칙 ♩ 4개 (4/4)", "keyName": "C 장조 (올림표·내림표 없음)", "keySig": {}, "time": [4, 4], "barBeats": 4.0, "bpm": 110, "swing": 0.0, "metroUnit": 1.0, "measures": [{"chord": "C", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}, {"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 3.0, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}, {"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}], "accCount": 0}, {"chord": "F", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}, {"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 3.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}, {"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}], "accCount": 0}, {"chord": "C", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}, {"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 3.0, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}, {"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}], "accCount": 0}, {"chord": "G", "events": [{"d": "q", "dur": 1.0, "onset": 0.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 1.0, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 2.0, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "q", "dur": 1.0, "onset": 3.0, "notes": [{"letter": "B", "octave": 2, "alter": 0, "midi": 47, "sol": "시", "step": -10, "acc": null}, {"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}], "accCount": 0}], "script": "열 번째, 컨트리예요. 붐, 칙, 붐, 칙 하고 근음과 화음을 번갈아 쳐요. 말이 천천히 걷듯 넓고 느긋하게 쳐 보세요.", "audio": "assets/pk-genre-audio/g10.mp3"}, {"n": 11, "id": "pop", "name": "팝", "en": "Pop", "subtitle": "현대 8비트 — 발라드 팝 베이스", "tag": "오늘날의 노래", "story": "오늘날 라디오와 스트리밍에서 누구나 한 번쯤 들어 본, 지금 이 시대의 노래예요. 왼손은 근음, 5음, 옥타브, 5음, 3음, 5음, 옥타브, 5음 순서로 여덟 음표를 차분히 이어 가요. 코드는 C, G, Am, F. 노래를 받쳐 주는 듯 한결같이 고르게, 부드럽게 물결치듯 쳐 보세요.", "rhythm": "근음–5음–옥타브–5음–3음–5음–옥타브–5음, 여덟 음표로 고르게", "prog": "C – G – Am – F", "pattern": "발라드 분산 ♪ 8개 (4/4)", "keyName": "C 장조 (올림표·내림표 없음)", "keySig": {}, "time": [4, 4], "barBeats": 4.0, "bpm": 96, "swing": 0.0, "metroUnit": 1.0, "measures": [{"chord": "C", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}], "accCount": 0}, {"chord": "G", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "B", "octave": 3, "alter": 0, "midi": 59, "sol": "시", "step": -3, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "G", "octave": 3, "alter": 0, "midi": 55, "sol": "솔", "step": -5, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "D", "octave": 3, "alter": 0, "midi": 50, "sol": "레", "step": -8, "acc": null}]}], "accCount": 0}, {"chord": "Am", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "A", "octave": 2, "alter": 0, "midi": 45, "sol": "라", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "E", "octave": 3, "alter": 0, "midi": 52, "sol": "미", "step": -7, "acc": null}]}], "accCount": 0}, {"chord": "F", "events": [{"d": "e", "dur": 0.5, "onset": 0.0, "notes": [{"letter": "F", "octave": 2, "alter": 0, "midi": 41, "sol": "파", "step": -13, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 0.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.0, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.0, "notes": [{"letter": "A", "octave": 3, "alter": 0, "midi": 57, "sol": "라", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 2.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.0, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}], "accCount": 0}], "script": "열한 번째, 팝이에요. 근음과 옥타브, 세 번째 음을 오가며 여덟 음표를 고르게 이어 가요. 노래를 받쳐 주듯 부드럽게 쳐 보세요.", "audio": "assets/pk-genre-audio/g11.mp3"}, {"n": 12, "id": "hiphop", "name": "힙합", "en": "Hip-hop", "subtitle": "당김음 붐뱁 — 길게-짧게 그루브", "tag": "길거리에서 태어난 음악", "story": "1970년대 미국 뉴욕의 길거리에서 디제이가 드럼 소리를 잘라 반복하고, 사람들이 그 위에 말을 얹기 시작하면서 태어났어요. 왼손은 “길게-짧게, 길게-짧게” 박자를 살짝 어긋나게(당김음) 치는 묵직한 붐뱁 그루브를 만들어요. C단조의 낮은 음이 쿵쿵 울리듯, 1박을 두툼하게 붙잡고 뒤를 살짝 기다렸다가 쳐 보세요.", "rhythm": "길게–짧게, 길게–짧게: 1박(길게) → 2박 반(짧게) → 3박(길게) → 4박 반(짧게)", "prog": "Cm – A♭ – E♭ – B♭", "pattern": "당김음(길게-짧게 ×2) · ♩.♪ ♩.♪ (4/4)", "keyName": "C 단조 (시♭·미♭·라♭ — 내림표 3개)", "keySig": {"B": -1, "E": -1, "A": -1}, "time": [4, 4], "barBeats": 4.0, "bpm": 88, "swing": 0.0, "metroUnit": 1.0, "measures": [{"chord": "Cm", "events": [{"d": "q.", "dur": 1.5, "onset": 0.0, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "C", "octave": 2, "alter": 0, "midi": 36, "sol": "도", "step": -16, "acc": null}]}, {"d": "q.", "dur": 1.5, "onset": 2.0, "notes": [{"letter": "C", "octave": 3, "alter": 0, "midi": 48, "sol": "도", "step": -9, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "G", "octave": 2, "alter": 0, "midi": 43, "sol": "솔", "step": -12, "acc": null}]}], "accCount": 0}, {"chord": "A♭", "events": [{"d": "q.", "dur": 1.5, "onset": 0.0, "notes": [{"letter": "A", "octave": 2, "alter": -1, "midi": 44, "sol": "라♭", "step": -11, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "A", "octave": 2, "alter": -1, "midi": 44, "sol": "라♭", "step": -11, "acc": null}]}, {"d": "q.", "dur": 1.5, "onset": 2.0, "notes": [{"letter": "A", "octave": 3, "alter": -1, "midi": 56, "sol": "라♭", "step": -4, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "E", "octave": 3, "alter": -1, "midi": 51, "sol": "미♭", "step": -7, "acc": null}]}], "accCount": 0}, {"chord": "E♭", "events": [{"d": "q.", "dur": 1.5, "onset": 0.0, "notes": [{"letter": "E", "octave": 2, "alter": -1, "midi": 39, "sol": "미♭", "step": -14, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "E", "octave": 2, "alter": -1, "midi": 39, "sol": "미♭", "step": -14, "acc": null}]}, {"d": "q.", "dur": 1.5, "onset": 2.0, "notes": [{"letter": "E", "octave": 3, "alter": -1, "midi": 51, "sol": "미♭", "step": -7, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "B", "octave": 2, "alter": -1, "midi": 46, "sol": "시♭", "step": -10, "acc": null}]}], "accCount": 0}, {"chord": "B♭", "events": [{"d": "q.", "dur": 1.5, "onset": 0.0, "notes": [{"letter": "B", "octave": 2, "alter": -1, "midi": 46, "sol": "시♭", "step": -10, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 1.5, "notes": [{"letter": "B", "octave": 2, "alter": -1, "midi": 46, "sol": "시♭", "step": -10, "acc": null}]}, {"d": "q.", "dur": 1.5, "onset": 2.0, "notes": [{"letter": "B", "octave": 3, "alter": -1, "midi": 58, "sol": "시♭", "step": -3, "acc": null}]}, {"d": "e", "dur": 0.5, "onset": 3.5, "notes": [{"letter": "F", "octave": 3, "alter": 0, "midi": 53, "sol": "파", "step": -6, "acc": null}]}], "accCount": 0}], "script": "열두 번째, 힙합이에요. 길게, 짧게, 길게, 짧게 박자를 살짝 어긋나게 치는 묵직한 붐뱁이에요. 낮은 도 음을 두툼하게 붙잡고 쳐 보세요.", "audio": "assets/pk-genre-audio/g12.mp3"}]}</script>
+<script id="glyphdata" type="application/json">{"fClef": {"path": "M252 262C78 262 0 135 0 39C0 -41 42 -110 123 -110C186 -110 229 -66 229 -4C229 60 182 100 133 100C106 100 96 93 83 93C70 93 67 101 67 111C67 151 127 224 229 224C335 224 381 120 381 -37C381 -316 243 -472 10 -605C1 -610 -5 -615 -5 -623C-5 -629 -1 -635 8 -635C13 -635 19 -633 25 -630C271 -510 531 -332 531 -28C531 146 425 262 252 262ZM629 180C598 180 574 156 574 125C574 94 598 70 629 70C660 70 684 94 684 125C684 156 660 180 629 180ZM630 -71C599 -71 576 -94 576 -125C576 -156 599 -179 630 -179C661 -179 684 -156 684 -125C684 -94 661 -71 630 -71Z", "adv": 684, "bbox": [-5, -635, 684, 262]}, "noteheadBlack": {"path": "M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z", "adv": 295, "bbox": [0, -125, 295, 125]}, "noteheadHalf": {"path": "M97 -125C262 -125 295 9 295 42C295 93 254 125 196 125C47 125 0 10 0 -42C0 -95 42 -125 97 -125ZM75 -87C54 -87 42 -76 35 -64C32 -58 29 -51 29 -44C29 5 174 84 221 84C240 84 251 75 258 63C261 57 264 51 264 44C264 1 123 -87 75 -87Z", "adv": 295, "bbox": [0, -125, 295, 125]}, "noteheadWhole": {"path": "M216 125C83 125 0 70 0 2C0 -65 57 -125 206 -125C370 -125 422 -68 422 2C422 73 309 125 216 125ZM111 63C122 98 159 103 190 103C259 103 314 29 314 -31C314 -62 301 -90 268 -98C258 -101 247 -102 237 -102C201 -102 164 -78 143 -50C123 -27 108 7 108 39C108 47 109 55 111 63Z", "adv": 422, "bbox": [0, -125, 422, 125]}, "accidentalSharp": {"path": "M237 118C244 121 249 129 249 135V206C249 211 246 214 242 214C240 214 239 214 237 213C237 213 217 205 212 204C205 204 198 209 198 217V339C198 345 192 350 184 350C174 350 168 345 168 339V209C167 199 164 186 155 180C143 173 109 159 92 155C83 155 80 167 80 175V295C80 301 73 306 66 306C56 306 50 301 50 295V160C50 146 44 136 38 133C32 130 12 122 12 122C5 120 0 112 0 106V35C0 29 3 26 9 26L11 27C12 27 27 33 35 37L36 38C44 38 50 28 50 20V-79C50 -90 45 -99 39 -102C33 -104 12 -113 12 -113C5 -115 0 -123 0 -129V-200C0 -206 3 -209 9 -209L11 -208C12 -208 26 -202 35 -199C36 -198 37 -198 38 -198C45 -198 50 -209 50 -214V-337C50 -343 56 -348 63 -348C73 -348 80 -343 80 -337V-198C80 -185 85 -178 90 -176L151 -151C151 -151 152 -151 152 -151L154 -150C163 -150 168 -162 168 -168V-293C168 -299 174 -304 181 -304C192 -304 198 -299 198 -293V-151C198 -143 202 -131 209 -128C216 -125 237 -117 237 -117C244 -114 249 -106 249 -100V-29C249 -24 246 -21 242 -21C240 -21 239 -21 237 -22L211 -32C205 -32 198 -26 198 -14V79C198 86 203 105 211 108ZM168 -45C162 -65 115 -85 92 -85C86 -85 81 -83 80 -80C78 -76 77 -54 77 -30C77 1 78 36 80 44C82 61 128 82 153 82C160 82 166 80 168 76C170 71 172 46 172 19C172 -8 170 -36 168 -45Z", "adv": 249, "bbox": [0, -348, 249, 350]}, "accidentalFlat": {"path": "M12 -170C15 -174 18 -175 21 -175C24 -175 27 -173 27 -173C57 -156 81 -129 106 -112C195 -50 226 11 226 57C226 114 182 150 136 153C119 153 95 145 81 136C75 131 64 122 59 122C57 122 56 122 54 123C47 126 43 133 43 140C44 162 50 402 50 422C50 433 41 439 31 439C17 439 1 429 0 411C0 411 4 -160 12 -170ZM47 -81C47 -81 44 -21 44 19C44 35 45 47 46 51C53 71 93 100 116 100C145 100 157 67 157 42C157 -12 111 -66 68 -93C64 -95 61 -96 58 -96C49 -96 47 -86 47 -81Z", "adv": 226, "bbox": [0, -175, 226, 439]}, "accidentalNatural": {"path": "M141 181C139 181 138 180 137 180C137 180 73 157 47 157C41 157 37 158 37 162V329C37 336 31 341 25 341H12C5 341 0 336 0 329V-186C0 -192 3 -195 9 -195L11 -194C12 -194 14 -194 15 -193C29 -187 85 -163 114 -163C124 -163 131 -166 131 -174V-323C131 -330 136 -335 143 -335H156C162 -335 168 -330 168 -323V179C168 184 164 187 160 187C159 187 157 187 156 186ZM37 39C37 53 98 79 122 79C128 79 131 78 131 74V-29C131 -47 74 -70 49 -70C42 -70 37 -68 37 -64Z", "adv": 168, "bbox": [0, -335, 168, 341]}, "restWhole": {"path": "M282 -109V-17C282 -2 270 9 256 9H26C11 9 0 -2 0 -17V-109C0 -123 11 -135 26 -135H256C270 -135 282 -123 282 -109Z", "adv": 283, "bbox": [0, -135, 282, 9]}, "restHalf": {"path": "M282 24V116C282 131 270 142 256 142H26C11 142 0 131 0 116V24C0 10 11 -2 26 -2H256C270 -2 282 10 282 24Z", "adv": 283, "bbox": [0, -2, 282, 142]}, "restQuarter": {"path": "M78 -38C94 -58 108 -77 121 -98C123 -102 127 -110 127 -112C127 -113 127 -115 126 -116C124 -120 120 -121 115 -121C111 -121 103 -119 99 -118C98 -118 96 -118 95 -118L87 -115C35 -115 1 -162 1 -211C1 -261 44 -310 117 -366C125 -372 135 -375 143 -375C150 -375 157 -373 158 -369C159 -366 160 -364 160 -362C160 -353 152 -345 144 -338C131 -338 120 -311 118 -302C115 -294 114 -285 114 -276C114 -235 135 -203 177 -203C206 -203 239 -214 256 -220L257 -221C261 -222 263 -222 265 -222C268 -222 270 -221 270 -218C270 -206 244 -173 233 -161C195 -115 164 -78 164 -22C164 -21 164 -20 164 -19L165 -12C165 -11 165 -10 165 -9C169 49 205 97 231 138C234 143 235 148 235 153C235 163 231 172 231 172C231 172 83 348 66 365C61 370 54 373 48 373C38 373 28 366 28 352C28 347 29 342 32 336C36 325 93 274 93 202C93 165 78 122 33 75C23 65 19 54 19 46C19 32 29 22 29 22Z", "adv": 270, "bbox": [1, -375, 270, 373]}, "rest8th": {"path": "M134 107C134 144 104 174 67 174C30 174 0 144 0 107C0 86 12 68 27 56C43 45 62 39 81 39C95 39 109 42 120 46C134 50 143 54 156 61C158 62 160 62 161 62C165 62 166 58 166 53C166 50 166 46 165 42C162 27 90 -172 72 -238C72 -250 95 -251 101 -251C112 -251 126 -249 136 -241C139 -239 237 112 237 112C241 130 246 146 247 151C247 161 237 166 235 167C233 167 230 167 224 163C217 157 167 97 134 97Z", "adv": 250, "bbox": [0, -251, 247, 174]}, "rest16th": {"path": "M208 111C208 149 178 179 140 179C103 179 72 149 72 111C72 70 114 43 152 43C179 43 207 52 230 65C233 66 235 67 237 67C240 67 242 65 242 60C242 44 191 -105 184 -120C176 -139 149 -151 135 -151C136 -147 136 -144 136 -141C136 -103 105 -73 68 -73C30 -73 0 -103 0 -141C0 -182 42 -209 80 -209C106 -209 132 -200 155 -188C157 -188 159 -190 159 -194L158 -195C158 -196 158 -196 158 -196L63 -479C63 -479 63 -480 63 -480L62 -481C62 -490 71 -500 93 -500C122 -500 127 -488 131 -477L247 -96C273 -11 292 56 292 56C292 56 317 144 319 157C319 159 320 160 320 161C320 167 312 171 310 172C305 172 302 170 299 168C292 162 242 102 208 101Z", "adv": 320, "bbox": [0, -500, 320, 179]}, "rest32nd": {"path": "M353 419C348 419 345 417 342 415C335 410 285 349 251 349V358C251 396 221 426 183 426C146 426 115 396 115 358C115 338 127 320 143 308C151 301 161 297 171 294C179 292 187 290 197 290C223 290 250 300 273 312C274 313 276 313 277 313C284 313 288 303 288 296L287 294C287 294 287 293 287 293L248 133C243 117 210 97 194 97C195 100 195 103 195 106C195 144 164 174 127 174C89 174 59 144 59 106C59 86 71 68 87 56C95 49 104 45 114 42C122 40 131 38 141 38C167 38 193 48 216 60C217 61 218 61 219 61C224 61 226 53 226 48L186 -116C181 -137 150 -150 135 -151C136 -147 136 -144 136 -141C136 -103 106 -73 68 -73C31 -73 0 -103 0 -141C0 -182 42 -209 80 -209C107 -209 135 -200 158 -187C159 -186 160 -186 161 -186C164 -186 167 -189 167 -192C167 -196 98 -471 96 -478C95 -480 95 -482 95 -484C95 -492 101 -500 122 -500C154 -500 157 -490 161 -479C164 -467 336 303 336 303C336 303 360 392 362 404C362 406 363 407 363 408C363 417 355 419 353 419Z", "adv": 363, "bbox": [0, -500, 363, 426]}, "augmentationDot": {"path": "M100 0C100 28 78 50 50 50C22 50 0 28 0 0C0 -28 22 -50 50 -50C78 -50 100 -28 100 0Z", "adv": 100, "bbox": [0, -50, 100, 50]}, "flag8thUp": {"path": "M238 -790C238 -790 264 -695 264 -617C264 -492 212 -374 149 -274C98 -195 56 -109 40 -13C37 3 29 9 19 9C8 9 0 6 0 -6V-245C66 -257 161 -393 197 -478C212 -512 221 -569 221 -628C221 -673 214 -720 197 -765C195 -771 194 -776 194 -780C194 -796 204 -805 210 -809C216 -813 233 -807 238 -790Z", "adv": 264, "bbox": [0, -810.1921176545985, 264, 9]}, "flag8thDown": {"path": "M240 760C254 718 261 668 261 623C261 564 236 480 221 446C184 362 134 281 0 236V1C0 -9 8 -14 16 -14C25 -14 38 -8 40 8C57 103 131 190 182 269C245 368 306 487 306 612C306 690 286 761 278 793C275 804 269 808 262 808C247 808 230 789 240 760Z", "adv": 306, "bbox": [0, -14, 306, 808]}, "flag16thUp": {"path": "M272 -796C276 -791 279 -734 279 -686V-664C279 -622 268 -581 250 -544C250 -541 249 -539 249 -535C249 -533 249 -531 250 -528C253 -522 275 -462 275 -401C275 -388 274 -377 272 -365C262 -297 236 -269 164 -191C110 -133 54 -117 37 -11C35 0 23 2 17 2C11 2 0 -1 0 -8V-396H5C67 -398 138 -400 207 -540C230 -588 239 -637 239 -689C239 -718 236 -748 231 -778C230 -782 230 -784 230 -787C230 -800 238 -813 252 -813C259 -813 266 -809 272 -796ZM209 -459C193 -434 176 -414 155 -390C108 -336 62 -312 41 -230C40 -229 40 -228 40 -227C40 -223 46 -217 54 -217H62C123 -217 177 -273 210 -322C228 -348 237 -379 237 -411C237 -418 237 -424 236 -431C234 -439 234 -449 229 -457C228 -460 221 -463 216 -463C213 -463 211 -462 209 -459Z", "adv": 279, "bbox": [0, -813, 279, 2]}, "flag16thDown": {"path": "M240 786C255 702 255 611 217 533C148 393 67 390 5 388H0V1C0 -4 7 -9 17 -9C24 -9 35 -7 37 4C61 158 258 201 282 358C284 369 285 381 285 394C285 455 263 515 260 521C259 523 259 525 259 528C259 532 260 534 260 537C296 612 297 710 281 790C276 813 269 812 257 812C245 811 237 803 240 786ZM226 456C231 456 238 453 239 449C244 442 244 432 246 424C247 417 247 410 247 404C247 371 238 341 220 315C187 266 123 210 62 210H54C46 210 40 215 40 220C40 221 40 222 41 223C62 305 118 328 165 383C186 406 203 426 219 452C221 455 223 456 226 456Z", "adv": 292, "bbox": [0, -9, 290.89515815112236, 812.0064]}, "flag32ndUp": {"path": "M260 -673C258 -634 249 -596 234 -560C233 -558 233 -556 233 -553C233 -551 233 -549 234 -547C236 -540 257 -485 257 -428C257 -396 250 -364 236 -335C245 -309 256 -268 256 -229C256 -219 256 -210 254 -201C243 -140 220 -113 153 -40C103 14 49 30 32 130C31 139 24 149 14 149C8 149 0 144 0 137V-423H5C63 -425 129 -427 193 -557C215 -601 224 -646 224 -694C224 -722 221 -750 216 -779C216 -782 215 -784 215 -786C215 -798 221 -807 228 -810C230 -811 232 -812 234 -812C240 -812 247 -807 254 -796C257 -790 261 -744 261 -701C261 -691 260 -682 260 -673ZM208 -181C219 -201 223 -216 223 -229C223 -237 221 -243 220 -250C218 -260 213 -277 208 -294C194 -276 176 -257 153 -232C104 -178 55 -161 39 -64C94 -64 153 -88 208 -181ZM219 -456C217 -464 217 -472 214 -479C213 -482 208 -485 203 -485C200 -485 197 -484 196 -481C181 -459 167 -442 150 -422L145 -417C102 -366 61 -344 39 -271C37 -264 42 -255 51 -255C131 -255 221 -351 221 -432C221 -440 220 -448 219 -456Z", "adv": 262, "bbox": [0, -812, 261, 149]}, "flag32ndDown": {"path": "M273 676C273 696 266 812 231 812C229 812 227 812 225 811C218 808 211 798 211 785C211 783 212 781 212 778C220 733 232 702 232 668C232 640 224 611 201 570C125 434 61 432 0 430V-159C0 -168 6 -172 14 -172C24 -172 32 -161 33 -152C50 -48 107 -32 159 25C229 101 253 129 264 193C266 202 266 212 266 222C266 265 253 309 244 336C260 365 267 403 267 437C267 489 251 532 247 542C247 543 247 544 247 544L244 549C244 553 245 555 247 558L251 565C264 590 269 601 273 665ZM39 268C60 348 106 370 151 423C171 446 187 465 203 490C205 493 208 494 211 494C216 494 222 491 223 488C226 481 226 473 228 465C229 457 230 448 230 440C230 358 138 255 57 255H52C43 255 39 263 39 268ZM229 243C230 236 232 230 232 222C232 209 228 193 216 172C159 76 98 50 41 50C39 51 39 52 39 53C56 157 107 173 159 230C183 256 201 276 215 294C221 275 226 254 229 243Z", "adv": 274, "bbox": [0, -172, 273, 812]}, "metNoteQuarterUp": {"path": "M302 115C283 132 255 141 222 141C99 141 0 50 0 -47C0 -106 48 -141 109 -141C209 -141 332 -48 332 47V875H302Z", "adv": 332, "bbox": [0, -141, 332, 875]}, "metNote8thUp": {"path": "M451 594C400 673 358 755 342 851C339 867 331 873 312 873C307 873 303 871 302 864V118C283 135 255 144 222 144C99 144 0 53 0 -44C0 -103 48 -138 109 -138C209 -138 332 -45 332 50V611C394 573 468 463 499 390C514 356 523 299 523 240C523 195 516 148 499 103C497 97 496 92 496 88C496 72 506 63 512 59L514 58C523 57 535 61 540 78C540 78 566 173 566 251C566 376 514 494 451 594Z", "adv": 566, "bbox": [0, -138, 566, 873]}, "tuplet3": {"path": "M122 207C109 207 102 201 102 192C102 183 109 177 122 177H132C169 177 187 155 187 123C187 79 156 18 95 18C75 18 59 26 59 36C59 42 64 44 72 48C83 53 97 65 97 91C97 115 80 127 59 127C31 127 10 102 10 69C10 29 42 -8 113 -8C198 -8 268 43 268 122C268 147 255 171 229 184C222 187 218 188 218 193C218 196 222 198 230 202C272 219 306 251 306 291C306 343 256 375 195 375C132 375 80 342 78 288C77 262 93 245 116 245C141 245 161 265 161 292C161 303 157 311 152 317C145 323 140 327 140 330C140 337 152 344 173 344C212 344 225 320 225 298C225 245 191 207 133 207Z", "adv": 296, "bbox": [10, -8, 306, 375]}, "timeSig0": {"path": "M450 0C450 139 354 251 235 251C116 251 20 139 20 0C20 -138 116 -250 235 -250C354 -250 450 -138 450 0ZM235 220C276 220 310 125 310 7C310 -110 276 -205 235 -205C193 -205 160 -110 160 7C160 125 193 220 235 220Z", "adv": 470, "bbox": [20, -250, 450, 251]}, "timeSig1": {"path": "M24 13C24 13 20 7 20 0C20 -5 23 -11 31 -14C35 -15 39 -16 40 -16C50 -16 54 -7 54 -7C54 -7 97 62 108 81C112 88 116 91 118 91C122 91 124 83 124 77V-181C124 -204 101 -219 80 -219C73 -219 63 -222 63 -234C63 -245 72 -250 85 -250H298C314 -250 314 -234 314 -234C314 -234 314 -219 299 -219C285 -219 267 -201 267 -184V228C267 244 261 250 247 251C233 251 208 247 195 247C176 247 158 248 143 250C141 250 139 251 138 251C128 251 124 241 120 232Z", "adv": 334, "bbox": [20, -250, 314, 251]}, "timeSig2": {"path": "M421 -91C421 -79 416 -77 409 -77C401 -77 398 -81 396 -88L395 -89C385 -114 377 -133 356 -133C351 -133 346 -132 339 -130C326 -125 319 -124 309 -119C289 -111 242 -95 201 -95C188 -95 175 -97 164 -101C186 -65 271 -35 293 -29C363 -10 426 19 426 102C426 208 322 254 229 254C159 254 97 248 48 191C31 170 20 145 20 118C20 104 23 90 29 75C44 44 75 20 111 20C172 20 181 83 181 108C181 168 112 171 112 191C114 205 132 229 191 229C280 229 281 162 281 133C281 42 206 -27 134 -71C79 -106 40 -155 23 -220L22 -223C22 -236 33 -257 48 -257C70 -257 82 -196 141 -196C181 -196 196 -250 285 -250C328 -250 405 -246 421 -91Z", "adv": 446, "bbox": [20, -257, 426, 254]}, "timeSig3": {"path": "M213 248C212 248 211 248 209 248L202 249C201 249 199 249 198 249C112 249 26 192 26 139C26 106 45 62 107 58H112C156 58 178 90 178 123V131C175 168 150 170 145 172C140 174 125 172 125 186V190C127 207 158 215 167 215C252 215 260 162 260 138V131C260 57 201 28 138 25C128 24 114 19 114 8C114 -4 131 -4 139 -4C254 -4 263 -82 263 -95C263 -201 209 -213 187 -213C183 -213 179 -212 178 -212C170 -211 151 -211 150 -196V-191C150 -169 172 -154 173 -125C173 -83 144 -53 101 -53C97 -53 94 -53 90 -54C73 -57 54 -67 42 -80C25 -95 20 -119 20 -141C22 -219 93 -249 191 -251H200C299 -251 401 -200 401 -112V-105C399 -76 392 -57 373 -35C367 -27 359 -20 349 -14L328 -2L295 7C290 8 287 8 285 12C284 14 284 15 284 17C284 21 285 25 288 26C299 29 310 30 319 35C359 54 380 80 380 126C380 218 255 245 213 248Z", "adv": 421, "bbox": [20, -251, 401, 249]}, "timeSig4": {"path": "M362 -74V140C362 148 361 157 350 157C341 157 336 155 330 148L235 33C231 28 226 22 226 10V-74H91C171 -6 331 221 334 233L335 236C335 245 328 251 320 251C311 251 270 249 252 249C234 249 189 251 181 251C172 251 158 248 158 232C158 108 60 -31 30 -73L24 -81C24 -81 24 -82 24 -82L23 -83C21 -88 20 -92 20 -95C20 -105 28 -112 40 -112H226V-175C226 -202 204 -210 186 -210C170 -210 163 -219 163 -229C163 -239 167 -250 182 -250H395C405 -250 415 -243 415 -229C415 -215 403 -209 393 -209C383 -209 362 -203 362 -171V-112H435C445 -112 450 -105 450 -93C450 -81 446 -74 435 -74Z", "adv": 470, "bbox": [20, -250, 450, 251]}, "timeSig5": {"path": "M76 59C76 59 80 115 81 124C82 132 87 137 96 137H100C110 135 157 128 198 128C337 128 342 208 342 224C342 237 339 245 328 245C315 245 237 236 205 236C173 236 87 244 70 246C52 246 47 237 46 229L35 7V5C35 -8 45 -10 55 -10C65 -10 66 -1 77 10C87 20 111 43 145 43C179 43 248 24 248 -87C248 -197 189 -211 163 -211C155 -211 147 -211 140 -208C135 -205 129 -201 128 -194C128 -187 135 -183 140 -180C163 -166 178 -141 178 -113C178 -69 143 -35 100 -35C46 -35 24 -74 21 -109C20 -115 20 -121 20 -127C20 -210 74 -251 197 -251C317 -251 383 -177 383 -87C383 4 309 78 218 78C160 78 117 68 85 49C83 48 81 48 80 48C76 48 76 52 76 55Z", "adv": 403, "bbox": [20, -251, 383, 246]}, "timeSig6": {"path": "M305 83C347 83 385 116 385 159C385 163 385 166 384 170C374 234 296 251 242 251C166 250 95 213 59 145C37 103 20 50 20 3V-1C21 -47 29 -99 51 -139C92 -213 141 -249 225 -249C270 -249 320 -242 356 -213C391 -185 414 -140 414 -95C414 -17 340 50 263 50C231 50 198 38 172 15C170 13 168 13 166 13C160 13 157 21 157 37C160 222 219 227 240 227C260 227 273 222 273 212C273 198 254 186 248 174C243 165 241 155 241 145C241 130 246 115 256 104C263 91 292 83 305 83ZM222 2C254 2 281 -48 281 -110C281 -172 254 -222 222 -222C190 -222 164 -172 164 -110C164 -48 190 2 222 2Z", "adv": 434, "bbox": [20, -249, 414, 251]}, "timeSig7": {"path": "M421 204C421 231 421 244 404 244C403 244 387 240 383 233C376 221 362 164 337 164C312 164 265 249 182 249C124 249 109 226 95 213C81 200 75 196 68 195C60 195 47 209 42 219C40 223 35 226 30 226C25 226 20 223 20 214V49C20 49 21 33 31 33C39 33 42 42 46 53C56 78 69 136 114 136C154 136 202 61 260 61C288 61 302 76 310 82C313 84 317 86 319 86C323 86 325 83 326 77C326 49 249 -7 189 -78C151 -122 120 -180 120 -219C120 -240 120 -250 139 -250C157 -250 179 -241 204 -241C229 -241 276 -250 286 -250C296 -250 302 -242 302 -213C302 -46 421 97 421 200Z", "adv": 441, "bbox": [20, -250, 421, 249]}, "timeSig8": {"path": "M334 36C370 59 394 92 394 142C394 244 247 259 220 259C104 259 25 206 25 122C25 53 64 16 112 -11C60 -36 20 -69 20 -132C20 -219 110 -259 209 -259C309 -259 416 -216 416 -81C416 -21 381 12 334 36ZM282 59C202 87 117 104 117 167C117 209 174 230 218 230C250 230 335 214 335 144C335 104 315 78 282 59ZM205 -226C138 -226 77 -192 77 -127C77 -87 112 -50 156 -33C229 -65 303 -86 303 -152C303 -192 272 -226 205 -226Z", "adv": 436, "bbox": [20, -259, 416, 259]}, "timeSig9": {"path": "M129 -81C87 -81 49 -114 49 -157C49 -161 49 -164 50 -168C60 -232 138 -249 192 -249C268 -248 339 -211 375 -143C397 -101 414 -48 414 -1V3C413 49 405 101 383 141C342 215 293 251 209 251C164 251 114 244 78 215C43 187 20 142 20 97C20 19 94 -48 171 -48C203 -48 236 -36 262 -13C264 -11 266 -11 268 -11C274 -11 277 -19 277 -35C274 -220 215 -225 194 -225C174 -225 161 -220 161 -210C161 -196 180 -184 186 -172C191 -163 193 -153 193 -143C193 -128 188 -113 178 -102C171 -89 142 -81 129 -81ZM212 0C180 0 153 50 153 112C153 174 180 224 212 224C244 224 270 174 270 112C270 50 244 0 212 0Z", "adv": 434, "bbox": [20, -249, 414, 251]}}</script>
+<script>
+(function(){
+'use strict';
+const NS='http://www.w3.org/2000/svg';
+const DATA = JSON.parse(document.getElementById('genredata').textContent);
+const GLY = JSON.parse(document.getElementById('glyphdata').textContent);
+const GENRES = DATA.genres;
+// ───────────────────────────────── constants ─────────────────────────────
+const SP=16, TOPLINE=48, BOTLINE=112, MIDY=80, K=SP/250, VH=268;
+const SOL={C:'도',D:'레',E:'미',F:'파',G:'솔',A:'라',B:'시'};
+const WHITE_PC=[0,2,4,5,7,9,11];
+const LET=['C','C','D','D','E','F','F','G','G','A','A','B'];
+const ALT=[0,1,0,1,0,0,1,0,1,0,1,0];
+const KB_LO=36, KB_HI=72;                 // C2 .. C5
+const SHARP_ORDER=['F','C','G','D','A','E','B'];
+const SHARP_STEP={F:-6,C:-9,G:-5,D:-8,A:-11,E:-7,B:-10};   // bass clef positions
+const FLAT_ORDER=['B','E','A','D','G','C','F'];
+const FLAT_STEP={B:-10,E:-7,A:-11,D:-8,G:-12,C:-9,F:-6};
+const DUR_KO={w:'온음표',h:'2분음표','q':'4분음표','q.':'점4분음표',e:'여덟 음표','e.':'점8분음표',s:'16분음표'};
+const STORE_DONE='pkGenreAccompDone_v1', STORE_LAST='pkGenreAccompLast_v1', STORE_THEME='pkGenreAccompTheme';
+
+function $(id){return document.getElementById(id);}
+function esc(s){ return String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function fmt(n){ return (Math.round(n*100)/100).toString(); }
+function svgEl(name, attrs){ const e=document.createElementNS(NS,name); if(attrs) for(const k in attrs) e.setAttribute(k, attrs[k]); return e; }
+function useGlyph(name, x, y, k){
+  const u = svgEl('use',{transform:'translate('+fmt(x)+','+fmt(y)+') scale('+fmt(k)+','+fmt(-k)+')'});
+  u.setAttribute('href', '#gl-'+name);
+  u.setAttributeNS('http://www.w3.org/1999/xlink', 'xlink:href', '#gl-'+name);
+  return u;
+}
+function yOfStep(st){ return BOTLINE - 8*(st+12); }   // G2(bottom line) = BOTLINE, A3(top line) = TOPLINE
+function noteName(n){ return n.letter + (n.alter===1?'♯':n.alter===-1?'♭':'') + n.octave; }
+
+(function buildDefs(){
+  const defs=$('gldefs');
+  for(const name in GLY){
+    const g=svgEl('g',{id:'gl-'+name});
+    g.appendChild(svgEl('path',{d:GLY[name].path}));
+    defs.appendChild(g);
+  }
+})();
+
+// ───────────────────────────────── state ─────────────────────────────
+let cur=null, curN=1;
+let done = new Set(loadDone());
+let speed=1, repeatOn=false, metroOn=false;
+let mdata=[];                 // per-measure render data
+let barBeatsCur=4;
+let play=null;
+let lessonPlaying=false;
+const tmCache = {};
+
+function loadDone(){ try{ const a=JSON.parse(localStorage.getItem(STORE_DONE)||'[]'); return a.filter(n=>Number.isInteger(n)&&n>=1&&n<=12); }catch(e){ return []; } }
+function saveDone(){ try{ localStorage.setItem(STORE_DONE, JSON.stringify([...done].sort((a,b)=>a-b))); }catch(e){} }
+
+// ───────────────────────────────── swing time map ─────────────────────────────
+const IDENT_MAP={ warp:t=>t, unwarp:x=>x };
+function timeMapOf(G){
+  const s = G.swing||0;
+  if(s<=0) return IDENT_MAP;
+  if(tmCache[G.id]) return tmCache[G.id];
+  const warp = function(t){
+    const b = Math.floor(t + 1e-9), f = t - b;
+    let f2;
+    if(f < 0.5) f2 = f * (2*s);
+    else f2 = s + (f-0.5) * (2*(1-s));
+    return b + f2;
+  };
+  const unwarp = function(x){
+    const b = Math.floor(x + 1e-9), f = x - b;
+    let f2;
+    if(f < s) f2 = f / (2*s);
+    else f2 = 0.5 + (f - s) / (2*(1-s));
+    return b + f2;
+  };
+  tmCache[G.id] = {warp:warp, unwarp:unwarp};
+  return tmCache[G.id];
+}
+
+// ───────────────────────────────── audio engine ─────────────────────────────
+const Piano = {
+  ctx:null, master:null, revIn:null, wave:null, wave2:null, noise:null, voices:[],
+  ensure(){
+    if(!this.ctx){
+      const AC = window.AudioContext||window.webkitAudioContext;
+      const ctx = new AC();
+      this.ctx = ctx;
+      const comp = ctx.createDynamicsCompressor();
+      comp.threshold.value=-16; comp.knee.value=20; comp.ratio.value=3; comp.attack.value=0.004; comp.release.value=0.25;
+      const master = ctx.createGain(); master.gain.value=0.85;
+      comp.connect(ctx.destination); master.connect(comp);
+      this.master = master;
+      // reverb
+      const len = Math.floor(ctx.sampleRate*1.9);
+      const ir = ctx.createBuffer(2, len, ctx.sampleRate);
+      for(let ch=0; ch<2; ch++){
+        const d = ir.getChannelData(ch);
+        for(let i=0;i<len;i++){ const t=i/len; d[i] = (Math.random()*2-1) * Math.pow(1-t, 2.6) * (i<600? i/600 : 1); }
+      }
+      const conv = ctx.createConvolver(); conv.buffer = ir;
+      const rg = ctx.createGain(); rg.gain.value=0.20;
+      conv.connect(rg); rg.connect(master);
+      this.revIn = conv;
+      // noise (hammer) buffer
+      const nb = ctx.createBuffer(1, Math.floor(ctx.sampleRate*0.06), ctx.sampleRate);
+      const nd = nb.getChannelData(0);
+      for(let i=0;i<nd.length;i++) nd[i]=(Math.random()*2-1)*Math.pow(1-i/nd.length, 2);
+      this.noise = nb;
+      // periodic waves — warm low end for the bass clef (strong 1-6 partials, gentle roll-off)
+      const h1=[1,.70,.52,.36,.26,.18,.12,.085,.06,.043,.03,.021,.014,.01,.007];
+      const h2=[1,.52,.36,.24,.16,.11,.07,.048,.032,.022,.014,.009,.006];
+      const mk=(h)=>{ const n=h.length+1; const re=new Float32Array(n), im=new Float32Array(n);
+        for(let i=1;i<=h.length;i++){ im[i]=h[i-1]; if(i%3===0) re[i]=h[i-1]*0.12; }
+        return ctx.createPeriodicWave(re, im, {disableNormalization:false}); };
+      this.wave = mk(h1); this.wave2 = mk(h2);
+    }
+    if(this.ctx.state==='suspended'){ this.ctx.resume().catch(()=>{}); }
+    return this.ctx;
+  },
+  note(midi, when, dur, vel){
+    const ctx=this.ctx; if(!ctx) return;
+    vel = vel==null?0.9:vel;
+    const f = 440*Math.pow(2,(midi-69)/12);
+    const ring = Math.max(dur, 0.30);
+    const low = midi < 56;
+    const peak = (low ? 0.21 : 0.17) + 0.08*vel;
+    const o1=ctx.createOscillator(); o1.setPeriodicWave(low?this.wave:this.wave2); o1.frequency.value=f;
+    const o2=ctx.createOscillator(); o2.setPeriodicWave(this.wave2); o2.frequency.value=f*1.0012;
+    const g2=ctx.createGain(); g2.gain.value=0.32;
+    const g=ctx.createGain();
+    const flt=ctx.createBiquadFilter(); flt.type='lowpass'; flt.frequency.value=Math.min(12000, 1600+f*2.8); flt.Q.value=0.5;
+    g.gain.setValueAtTime(0, when);
+    g.gain.linearRampToValueAtTime(peak, when+0.007);
+    g.gain.exponentialRampToValueAtTime(peak*0.50, when+0.28);
+    g.gain.exponentialRampToValueAtTime(Math.max(peak*0.13, 0.0008), when+Math.max(0.45, Math.min(ring, 1.8)));
+    g.gain.setTargetAtTime(0.0001, when+ring, 0.11);
+    o1.connect(flt); o2.connect(g2); g2.connect(flt); flt.connect(g); g.connect(this.master);
+    if(this.revIn) g.connect(this.revIn);
+    const nz=ctx.createBufferSource(); nz.buffer=this.noise;
+    const bp=ctx.createBiquadFilter(); bp.type='bandpass'; bp.frequency.value=Math.min(5200, 1400+f*1.6); bp.Q.value=1.2;
+    const ng=ctx.createGain(); ng.gain.setValueAtTime(0.055*vel, when); ng.gain.exponentialRampToValueAtTime(0.0005, when+0.05);
+    nz.connect(bp); bp.connect(ng); ng.connect(this.master);
+    o1.start(when); o2.start(when); nz.start(when);
+    const stopAt = when+ring+0.65;
+    o1.stop(stopAt); o2.stop(stopAt);
+    this.voices.push({osc:[o1,o2], src:[nz], g:g});
+    if(this.voices.length>400) this.voices.splice(0, 200);
+  },
+  click(when, accent){
+    const ctx=this.ctx; if(!ctx) return;
+    const o=ctx.createOscillator(); o.type='square'; o.frequency.value=accent?1760:1180;
+    const g=ctx.createGain(); g.gain.setValueAtTime(0.0001, when); g.gain.linearRampToValueAtTime(accent?0.11:0.075, when+0.002);
+    g.gain.exponentialRampToValueAtTime(0.0001, when+0.055);
+    o.connect(g); g.connect(this.master); o.start(when); o.stop(when+0.08);
+  },
+  stopAll(){
+    if(!this.ctx) return;
+    const now=this.ctx.currentTime;
+    for(const v of this.voices){
+      try{ v.g.gain.cancelScheduledValues(now); v.g.gain.setTargetAtTime(0.0001, now, 0.02); }catch(e){}
+      try{ v.osc.forEach(o=>{ try{o.stop(now+0.12);}catch(e){} }); v.src.forEach(s=>{ try{s.stop(now+0.05);}catch(e){} }); }catch(e){}
+    }
+    this.voices=[];
+  }
+};
+
+// ───────────────────────────────── staff rendering ─────────────────────────────
+function keySigList(ks){
+  const out=[];
+  for(const l of SHARP_ORDER) if(ks[l]===1) out.push({t:'sharp', step:SHARP_STEP[l]});
+  for(const l of FLAT_ORDER) if(ks[l]===-1) out.push({t:'flat', step:FLAT_STEP[l]});
+  return out;
+}
+function beamCount(d){ const b=d.replace('.',''); return b==='e'?1 : b==='s'?2 : 0; }
+function evExt(e){ let mn=99, mx=-99; e.notes.forEach(n=>{ if(n.step<mn) mn=n.step; if(n.step>mx) mx=n.step; }); return {mn:mn, mx:mx, yTop:yOfStep(mx), yBot:yOfStep(mn)}; }
+
+function renderStaff(G){
+  const staff=$('staff'); staff.innerHTML=''; mdata=[];
+  for(let mi=0; mi<4; mi++) renderMeasure(G, mi, G.measures[mi]);
+}
+
+function renderMeasure(G, mi, meas){
+  const evs = meas.events;
+  const barBeats = G.barBeats;
+  const ks = keySigList(G.keySig);
+  // ── horizontal layout ──
+  let x = 16 + 46;                       // after bass clef
+  const ksItems = [];
+  ks.forEach(k=>{ ksItems.push({t:k.t, step:k.step, x:x+2}); x += 14; });
+  if(ks.length) x += 2;
+  let tsX = null;
+  if(mi === 0){ tsX = x + 14; x += 30; }
+  const notesStart = x + 2;
+  const gaps = evs.map(e => 26 + 30*Math.sqrt(Math.max(e.dur, 0.05)));
+  const natural = gaps.reduce((a,b)=>a+b,0);
+  const W0 = 480, padL = 14, padR = 24;
+  const avail0 = W0 - padR - notesStart - padL;
+  let scaleG, W;
+  if(natural > avail0){ scaleG = 1; W = Math.ceil(notesStart + padL + natural + padR); }
+  else { scaleG = avail0/natural; W = W0; }
+  const xs=[], ends=[]; let acc=0;
+  evs.forEach((e,i)=>{ xs.push(notesStart + padL + acc*scaleG); acc += gaps[i]; ends.push(notesStart + padL + acc*scaleG); });
+  const onsets = evs.map(e=>e.onset);
+
+  const svg = svgEl('svg',{class:'msvg', viewBox:'0 0 '+W+' '+VH, role:'img', 'aria-label':(mi+1)+'번 마디'});
+  // staff lines (5)
+  for(let i=0;i<5;i++) svg.appendChild(svgEl('line',{class:'sline', x1:10, y1:TOPLINE+i*16, x2:W-12, y2:TOPLINE+i*16}));
+  // bass clef: origin is the F line (4th line from bottom) = step -6
+  const clef = useGlyph('fClef', 14, yOfStep(-6), K); clef.setAttribute('class','clef'); svg.appendChild(clef);
+  // key signature
+  ksItems.forEach(k=>{ const g=useGlyph(k.t==='sharp'?'accidentalSharp':'accidentalFlat', k.x, yOfStep(k.step), K); g.setAttribute('class','ks'); svg.appendChild(g); });
+  // time signature (first measure only)
+  if(tsX!==null){
+    const num=G.time[0], den=G.time[1];
+    const gn=useGlyph('timeSig'+num, tsX - GLY['timeSig'+num].adv*K/2, MIDY-16, K); gn.setAttribute('class','ts'); svg.appendChild(gn);
+    const gd=useGlyph('timeSig'+den, tsX - GLY['timeSig'+den].adv*K/2, MIDY+16, K); gd.setAttribute('class','ts'); svg.appendChild(gd);
+  }
+  // cursor (behind notes)
+  const curRect = svgEl('rect',{class:'cursor', x:0, y:20, width:14, height:132, rx:7});
+  const curLine = svgEl('line',{class:'cursorline', x1:0, y1:14, x2:0, y2:228});
+  svg.appendChild(curRect); svg.appendChild(curLine);
+
+  // ── beam runs ──
+  const grpLen = (G.time[0]===6 && G.time[1]===8) ? 1.5 : 1;
+  const grpOf = (t)=>Math.floor(t/grpLen + 1e-7);
+  const runOf = new Array(evs.length).fill(-1), runs=[];
+  {
+    let i=0;
+    while(i<evs.length){
+      const e=evs[i];
+      if(!e.rest && e.dur < 1-1e-9 && grpOf(e.onset) === grpOf(e.onset + e.dur - 1e-6)){
+        const g=grpOf(e.onset); const run=[i]; let j=i+1;
+        while(j<evs.length){ const f=evs[j];
+          if(!f.rest && f.dur < 1-1e-9 && grpOf(f.onset)===g && grpOf(f.onset+f.dur-1e-6)===g){ run.push(j); j++; } else break; }
+        if(run.length>=2){ runs.push(run); runs[runs.length-1].forEach(k=>runOf[k]=runs.length-1); }
+        i=j;
+      } else i++;
+    }
+  }
+  const runDir = runs.map(run=>{
+    let mn=99, mx=-99;
+    run.forEach(i=>evs[i].notes.forEach(n=>{ if(n.step<mn) mn=n.step; if(n.step>mx) mx=n.step; }));
+    return ((mn+mx)/2 < -8) ? 'up' : 'down';
+  });
+
+  const noteEls = [];
+  for(let i=0;i<evs.length;i++){
+    const e=evs[i], x0=xs[i], cx=x0+9.4;
+    const g = svgEl('g',{class:'note', 'data-i':i});
+    if(e.rest){
+      const base=e.d.replace('.','');
+      const gname = {w:'restWhole',h:'restHalf',q:'restQuarter',e:'rest8th',s:'rest16th'}[base] || 'restQuarter';
+      const adv = GLY[gname].adv*K;
+      g.appendChild(useGlyph(gname, cx - adv/2, MIDY, K));
+      if(e.d.indexOf('.')>=0) g.appendChild(useGlyph('augmentationDot', cx + adv/2 + 4, MIDY-16, K));
+      const t=svgEl('text',{class:'sol rt', x:fmt(cx), y:222, 'text-anchor':'middle','font-size':20}); t.textContent='쉬어'; g.appendChild(t);
+      svg.appendChild(g); noteEls.push(g); continue;
+    }
+    const ex = evExt(e);
+    // ledger lines
+    if(ex.mx >= -2){ for(let s=-2; s<=ex.mx; s+=2) g.appendChild(svgEl('line',{class:'led', x1:fmt(cx-15), y1:fmt(yOfStep(s)), x2:fmt(cx+15), y2:fmt(yOfStep(s))})); }
+    if(ex.mn <= -14){ for(let s=-14; s>=ex.mn; s-=2) g.appendChild(svgEl('line',{class:'led', x1:fmt(cx-15), y1:fmt(yOfStep(s)), x2:fmt(cx+15), y2:fmt(yOfStep(s))})); }
+    // accidentals (stacked to the left if several)
+    let accSlot=0;
+    for(const n of e.notes){
+      if(!n.acc) continue;
+      const an = n.acc==='sharp'?'accidentalSharp' : n.acc==='flat'?'accidentalFlat' : 'accidentalNatural';
+      const adv = GLY[an].adv*K;
+      g.appendChild(useGlyph(an, x0 - 6 - adv - accSlot*(adv+1), yOfStep(n.step), K));
+      accSlot++;
+    }
+    // noteheads
+    const base=e.d.replace('.','');
+    const whole = base==='w', hollow = whole || base==='h';
+    for(const n of e.notes){
+      const hd = useGlyph(whole?'noteheadWhole':(hollow?'noteheadHalf':'noteheadBlack'), x0, yOfStep(n.step), K);
+      hd.setAttribute('class','hd'); g.appendChild(hd);
+    }
+    // dot
+    if(e.d.indexOf('.')>=0){
+      const topStep = e.notes[e.notes.length-1].step;
+      const dy = (topStep%2===0) ? -8 : 0;
+      g.appendChild(useGlyph('augmentationDot', x0 + 21, yOfStep(topStep)+dy, K));
+    }
+    // stem / flag (beamed notes draw their stems in the beam pass)
+    const dir = (runOf[i]>=0) ? runDir[runOf[i]] : (((ex.mn+ex.mx)/2 < -8) ? 'up' : 'down');
+    const sx = (dir==='up') ? x0 + 17.8 : x0 + 1.0;
+    if(!whole){
+      if(runOf[i]>=0){
+        // stem drawn with the beam group
+      } else {
+        let yFrom, yTo;
+        if(dir==='up'){ yFrom = ex.yBot; yTo = ex.yTop - 44; }
+        else { yFrom = ex.yTop; yTo = ex.yBot + 44; }
+        g.appendChild(svgEl('line',{class:'stm', x1:fmt(sx), y1:fmt(yFrom), x2:fmt(sx), y2:fmt(yTo)}));
+        const nb = beamCount(e.d);
+        if(nb>0){
+          const fname = ['','flag8th','flag16th','flag32nd'][nb] + (dir==='up'?'Up':'Down');
+          g.appendChild(useGlyph(fname, sx, yTo, K));
+        }
+      }
+    }
+    // solfege label(s)
+    const spacing = (i+1<xs.length ? xs[i+1] : ends[i]) - x0;
+    const sols = e.notes.map(n=>n.sol);
+    const fs = spacing < 44 ? 18 : (spacing < 52 ? 20 : 23);
+    if(sols.length===1){
+      const t=svgEl('text',{class:'sol', x:fmt(cx), y:222, 'text-anchor':'middle','font-size':fs}); t.textContent=sols[0]; g.appendChild(t);
+    } else {
+      const label = sols.join('·');
+      const wHoriz = label.length * fs * 0.98;
+      if(spacing >= wHoriz){
+        const t=svgEl('text',{class:'sol', x:fmt(cx), y:220, 'text-anchor':'middle','font-size':Math.min(fs,22)}); t.textContent=label; g.appendChild(t);
+      } else {
+        sols.forEach((s,k)=>{
+          const t=svgEl('text',{class:'sol', x:fmt(cx), y:204+k*24, 'text-anchor':'middle','font-size':19}); t.textContent=s; g.appendChild(t);
+        });
+      }
+    }
+    svg.appendChild(g); noteEls.push(g);
+  }
+
+  // ── beams for runs ──
+  const beamGrps = [];
+  runs.forEach((run, ri)=>{
+    const dir = runDir[ri];
+    let baseY;
+    if(dir==='up') baseY = Math.min.apply(null, run.map(i=>evExt(evs[i]).yTop)) - 40;
+    else baseY = Math.max.apply(null, run.map(i=>evExt(evs[i]).yBot)) + 40;
+    const bg = svgEl('g',{class:'beamgrp'});
+    run.forEach(i=>{
+      const ex=evExt(evs[i]), x0=xs[i];
+      const sx = (dir==='up') ? x0+17.8 : x0+1.0;
+      const yFrom = (dir==='up') ? ex.yBot : ex.yTop;
+      bg.appendChild(svgEl('line',{class:'stm', x1:fmt(sx), y1:fmt(yFrom), x2:fmt(sx), y2:fmt(baseY)}));
+    });
+    const counts = run.map(i=>beamCount(evs[i].d));
+    for(let lev=1; lev<=3; lev++){
+      let s=0;
+      while(s<run.length){
+        if(counts[s] < lev){ s++; continue; }
+        let e2=s; while(e2+1<run.length && counts[e2+1]>=lev) e2++;
+        const sxa = (dir==='up') ? xs[run[s]]+17.8 : xs[run[s]]+1.0;
+        const sxb = (dir==='up') ? xs[run[e2]]+17.8 : xs[run[e2]]+1.0;
+        const xA = sxa - 2.8, xB = sxb + 2.8;
+        const by = (dir==='up') ? baseY - 0.5 + (lev-1)*8 : baseY - 5.5 - (lev-1)*8;
+        bg.appendChild(svgEl('rect',{x:fmt(Math.min(xA,xB)), y:fmt(by), width:fmt(Math.abs(xB-xA)), height:5.6, rx:1.4}));
+        s = e2+1;
+      }
+    }
+    svg.appendChild(bg); beamGrps[ri]=bg;
+  });
+
+  // bar lines
+  svg.appendChild(svgEl('line',{class:'bar', x1:W-14, y1:TOPLINE, x2:W-14, y2:BOTLINE}));
+  if(mi===3) svg.appendChild(svgEl('line',{class:'bar final', x1:W-7, y1:TOPLINE, x2:W-7, y2:BOTLINE}));
+
+  // wrap
+  const box = document.createElement('div');
+  box.className='measure'; box.dataset.mi=mi;
+  const mh = document.createElement('div'); mh.className='mhead';
+  const num = document.createElement('span'); num.className='mnum'; num.textContent=String(mi+1);
+  const ch = document.createElement('span'); ch.className='mchord'; ch.textContent=meas.chord;
+  const tg = document.createElement('span'); tg.className='mtag'; tg.textContent='누르면 여기서 시작';
+  mh.appendChild(num); mh.appendChild(ch); mh.appendChild(tg);
+  box.appendChild(mh); box.appendChild(svg);
+  box.addEventListener('click', ()=>{ startPlayback(mi); });
+  $('staff').appendChild(box);
+
+  mdata[mi] = {box:box, svg:svg, notes:noteEls, xs:xs, ends:ends, onsets:onsets, evs:evs,
+               runOf:runOf, beamGrps:beamGrps, curRect:curRect, curLine:curLine, W:W};
+}
+
+// ───────────────────────────────── highlight ─────────────────────────────
+let hlState = {mi:-1, i:-1};
+function clearHl(){
+  for(const md of mdata){
+    md.box.classList.remove('active');
+    md.notes.forEach(n=>n.classList.remove('on','past'));
+    md.beamGrps.forEach(b=>b.classList.remove('on','past'));
+    md.curRect.classList.remove('show'); md.curLine.classList.remove('show');
+  }
+  hlState.mi=-1; hlState.i=-1;
+  kbClear();
+}
+function clearPastOnly(){
+  for(const md of mdata){
+    md.notes.forEach(n=>n.classList.remove('on','past'));
+    md.beamGrps.forEach(b=>b.classList.remove('on','past'));
+    md.curRect.classList.remove('show'); md.curLine.classList.remove('show');
+  }
+  hlState.mi=-1; hlState.i=-1;
+}
+function hlBeat(beatAbs){
+  const total = barBeatsCur*4;
+  if(beatAbs<0) beatAbs=0;
+  if(beatAbs >= total) return;
+  let mi = Math.floor(beatAbs/barBeatsCur + 1e-9); if(mi>3) mi=3;
+  const lt = beatAbs - mi*barBeatsCur;
+  const md = mdata[mi];
+  let i = md.evs.length-1;
+  for(let k=0;k<md.evs.length;k++){ if(lt + 1e-6 >= md.onsets[k] && lt + 1e-6 < md.onsets[k] + md.evs[k].dur){ i=k; break; } }
+  if(hlState.mi !== mi){
+    mdata.forEach((m,k)=>{ m.box.classList.toggle('active', k===mi); });
+    if(hlState.mi>=0 && mdata[hlState.mi]){
+      const old = mdata[hlState.mi];
+      old.notes.forEach(n=>{ if(n.classList.contains('on')){ n.classList.remove('on'); n.classList.add('past'); } });
+      old.beamGrps.forEach(b=>{ if(b.classList.contains('on')){ b.classList.remove('on'); b.classList.add('past'); } });
+      old.curRect.classList.remove('show'); old.curLine.classList.remove('show');
+    }
+  }
+  if(hlState.mi===mi && hlState.i===i) return;
+  if(hlState.mi===mi && hlState.i>=0){
+    const pn = md.notes[hlState.i]; if(pn){ pn.classList.remove('on'); pn.classList.add('past'); }
+  }
+  const el = md.notes[i];
+  if(el){ el.classList.remove('past'); el.classList.add('on'); }
+  const runIdx = md.runOf[i];
+  md.beamGrps.forEach((bg, bi)=>{ bg.classList.toggle('on', bi===runIdx); });
+  const cursorX = (xsMid(md, i));
+  md.curRect.setAttribute('x', fmt(cursorX-7)); md.curRect.classList.add('show');
+  md.curLine.setAttribute('x1', fmt(cursorX)); md.curLine.setAttribute('x2', fmt(cursorX)); md.curLine.classList.add('show');
+  hlState.mi=mi; hlState.i=i;
+  // now-note display + keyboard
+  const e = md.evs[i];
+  if(e.rest){
+    setNow('쉼표', '잠깐 쉬어요', (mi+1)+'마디');
+    kbClear();
+  } else {
+    const sols = e.notes.map(n=>n.sol);
+    const names = e.notes.map(noteName).join(' · ');
+    const durKo = DUR_KO[e.d] || '';
+    setNow(sols.join('+'), names + ' · ' + durKo, (mi+1)+'마디 · ' + (i+1)+'번째 소리');
+    kbSet(e.notes.map(n=>n.midi));
+  }
+}
+function xsMid(md, i){
+  const x0 = md.xs[i] + 9.4;
+  const xNext = (i+1 < md.xs.length) ? md.xs[i+1] + 9.4 : md.ends[i];
+  return (x0 + xNext)/2;
+}
+function setNow(sol, sub, sub2){
+  const el=$('nowSol'); el.textContent = sol;
+  el.style.fontSize = sol.length > 5 ? '1.15rem' : (sol.length > 3 ? '1.4rem' : (sol.length > 2 ? '1.6rem' : '2rem'));
+  $('nowSub').innerHTML = esc(sub||'') + (sub2 ? '<small>'+esc(sub2)+'</small>' : '');
+}
+function setNowIdle(){
+  const el=$('nowSol'); el.textContent='🎹'; el.style.fontSize='2rem';
+  $('nowSub').innerHTML='▶ 왼손 반주 듣기를 누르면 악보와 건반이 함께 움직여요<small>건반을 직접 눌러도 소리가 나요</small>';
+}
+
+// ───────────────────────────────── keyboard (C2 .. C5) ─────────────────────────────
+const kbKeys = {};
+function buildKeyboard(){
+  const kb=$('kb'); kb.innerHTML='';
+  const whites=[]; for(let m=KB_LO;m<=KB_HI;m++){ if(WHITE_PC.indexOf(m%12)>=0) whites.push(m); }
+  const nW=whites.length, ww=100/nW;
+  whites.forEach((m)=>{
+    const letter=LET[m%12], oct=Math.floor(m/12)-1;
+    const d=document.createElement('div'); d.className='wkey'+(letter==='C'?' ckey':''); d.dataset.m=m;
+    d.innerHTML='<span class="kl">'+SOL[letter]+'</span><span class="ko">'+oct+'</span>';
+    d.addEventListener('pointerdown', ev=>{ ev.preventDefault(); tapKey(m); });
+    kb.appendChild(d); kbKeys[m]=d;
+  });
+  for(let m=KB_LO;m<=KB_HI;m++){
+    const pc=m%12; if(WHITE_PC.indexOf(pc)>=0) continue;
+    const bi=whites.indexOf(m-1); const left=(bi+1)*ww;
+    const nm=({1:'도♯',3:'레♯',6:'파♯',8:'솔♯',10:'라♯'})[pc]; const oct=Math.floor(m/12)-1;
+    const d=document.createElement('div'); d.className='bkey'; d.dataset.m=m;
+    d.style.left=left+'%'; d.style.width=(ww*0.62)+'%';
+    d.innerHTML='<span class="kl">'+nm+'</span>';
+    d.addEventListener('pointerdown', ev=>{ ev.preventDefault(); tapKey(m); });
+    kb.appendChild(d); kbKeys[m]=d;
+  }
+}
+let kbOn = new Set();
+function kbClear(){ kbOn.forEach(m=>{ const el=kbKeys[m]; if(el) el.classList.remove('on'); }); kbOn=new Set(); }
+function kbCenter(midis, smooth){
+  const wrap=$('kbWrap'); let sum=0, n=0;
+  midis.forEach(m=>{ const el=kbKeys[m]; if(el){ sum += el.offsetLeft + el.offsetWidth/2; n++; } });
+  if(!n) return;
+  const target = sum/n - wrap.clientWidth/2;
+  try{ wrap.scrollTo({left: Math.max(0, target), behavior: smooth ? 'smooth' : 'auto'}); }catch(e){ wrap.scrollLeft = Math.max(0, target); }
+}
+function kbSet(midis){
+  const next = new Set(midis);
+  kbOn.forEach(m=>{ if(!next.has(m)){ const el=kbKeys[m]; if(el) el.classList.remove('on'); } });
+  midis.forEach(m=>{ const el=kbKeys[m]; if(el) el.classList.add('on'); });
+  kbOn = next;
+  kbCenter(midis, true);
+}
+function tapKey(midi){
+  const ctx = Piano.ensure();
+  const vel = midi < 48 ? 0.95 : 0.85;
+  Piano.note(midi, ctx.currentTime+0.005, 0.55, vel);
+  const el = kbKeys[midi]; if(el){ el.classList.add('hit'); setTimeout(()=>el.classList.remove('hit'), 180); }
+  const letter=LET[midi%12], alter=ALT[midi%12], oct=Math.floor(midi/12)-1;
+  setNow(SOL[letter] + (alter ? '♯' : ''), letter + (alter ? '♯' : '') + oct + ' · 건반을 직접 눌렀어요', '');
+}
+
+// ───────────────────────────────── playback ─────────────────────────────
+function buildSchedule(G){
+  const bar = G.barBeats, out=[];
+  for(let mi=0; mi<4; mi++){
+    for(const e of G.measures[mi].events){
+      if(e.rest) continue;
+      out.push({when: mi*bar + e.onset, dur: e.dur, midis: e.notes.map(n=>n.midi),
+                vel: 0.88 + (e.onset===0 ? 0.1 : 0) + (e.notes.length>1 ? 0.04 : 0)});
+    }
+  }
+  return out;
+}
+
+function startPlayback(fromMeasure){
+  fromMeasure = fromMeasure||0;
+  const G = cur; const bar = G.barBeats; const total = bar*4;
+  const ctx = Piano.ensure();
+  stopPlayback(true);
+  stopLesson();
+  const tm = timeMapOf(G);
+  const qSec = 60/(G.bpm*speed);
+  const t0 = ctx.currentTime + 0.15;
+  const startBeat = fromMeasure*bar;
+  const w0 = tm.warp(startBeat);
+  const sched = buildSchedule(G);
+  for(const s of sched){
+    if(s.when < startBeat - 1e-9) continue;
+    const when = t0 + (tm.warp(s.when) - w0)*qSec;
+    const durQ = tm.warp(s.when + s.dur) - tm.warp(s.when);
+    for(const m of s.midis) Piano.note(m, when, Math.max(0.22, durQ*qSec*0.97), s.vel);
+  }
+  if(metroOn){
+    const unit = G.metroUnit || 1;
+    for(let b=startBeat; b<total-1e-6; b+=unit){
+      const acc = Math.abs(b - Math.round(b/bar)*bar) < 1e-6;
+      Piano.click(t0 + (b - startBeat)*qSec, acc);
+    }
+  }
+  const state = {t0:t0, qSec:qSec, startBeat:startBeat, total:total, raf:0, fromMeasure:fromMeasure, tm:tm, w0:w0};
+  play = state;
+  $('playBtn').textContent = '▶ 처음부터 다시';
+  clearPastOnly();
+  const tick = ()=>{
+    if(play !== state) return;
+    const realBeats = state.w0 + (ctx.currentTime - t0)/qSec;
+    if(realBeats < state.w0){ state.raf = requestAnimationFrame(tick); return; }
+    let beat = state.tm.unwarp(realBeats);
+    if(beat < startBeat) beat = startBeat;
+    if(beat >= total){
+      if(repeatOn){ startPlayback(0); } else { endPlayback(true); }
+      return;
+    }
+    hlBeat(beat);
+    state.raf = requestAnimationFrame(tick);
+  };
+  state.raf = requestAnimationFrame(tick);
+}
+function stopPlayback(keepQuiet){
+  if(play){
+    cancelAnimationFrame(play.raf);
+    play=null;
+    Piano.stopAll();
+  }
+  $('playBtn').textContent = '▶ 왼손 반주 듣기';
+  if(!keepQuiet){ clearHl(); setNowIdle(); }
+}
+function endPlayback(completed){
+  if(play) cancelAnimationFrame(play.raf);
+  Piano.stopAll();
+  play=null;
+  $('playBtn').textContent = '▶ 왼손 반주 듣기';
+  clearHl();
+  if(completed){
+    markDone(cur.n, true);
+    setNow('🌟', '참 잘했어요! ' + cur.n + '번 ' + cur.name + '를 끝까지 들었어요.', '이제 악보를 보며 직접 쳐 보세요');
+  } else {
+    setNowIdle();
+  }
+}
+
+// ───────────────────────────────── genre UI ─────────────────────────────
+function buildGenreList(){
+  const host=$('genreGrid'); host.innerHTML='';
+  GENRES.forEach(G=>{
+    const b=document.createElement('button'); b.type='button'; b.className='gbtn'; b.dataset.n=G.n;
+    b.setAttribute('aria-label', G.n+' '+G.name);
+    b.innerHTML='<span class="gnum">'+G.n+'</span><span>'+esc(G.name)+'</span>';
+    b.addEventListener('click', ()=>{ loadGenre(G.n); });
+    host.appendChild(b);
+  });
+}
+function refreshList(){
+  document.querySelectorAll('.gbtn').forEach(b=>{
+    const n=+b.dataset.n;
+    b.classList.toggle('ok', done.has(n));
+    b.classList.toggle('cur', n===curN);
+  });
+  $('donePill').textContent='완료 '+done.size+' / 12';
+  $('doneCnt').textContent='(완료 '+done.size+' / 12)';
+}
+function refreshDoneBtn(){
+  const b=$('doneBtn'); const d=done.has(curN);
+  b.classList.toggle('isdone', d);
+  b.textContent = d ? '☑ 완료했어요 (누르면 취소)' : '✅ 이 장르 완료';
+}
+function markDone(n, val){
+  if(val) done.add(n); else done.delete(n);
+  saveDone(); refreshList(); refreshDoneBtn();
+}
+
+function loadGenre(n, fromHash){
+  n = Math.max(1, Math.min(12, n|0));
+  stopPlayback(false); stopLesson();
+  curN = n; cur = GENRES[n-1];
+  barBeatsCur = cur.barBeats;
+  try{ localStorage.setItem(STORE_LAST, String(n)); }catch(e){}
+  if(!fromHash){ try{ history.replaceState(null, '', '#g'+n); }catch(e){} }
+  $('tagChip').textContent = cur.tag + ' · ' + cur.n + ' / 12';
+  $('gTitle').textContent = cur.n + '. ' + cur.name + ' — ' + cur.subtitle;
+  $('gStory').textContent = cur.story;
+  $('gRhythm').textContent = cur.rhythm;
+  $('gProg').textContent = cur.prog;
+  $('gPattern').textContent = cur.pattern;
+  $('keyPill').textContent = cur.keyName;
+  $('timePill').textContent = cur.time[0] + '/' + cur.time[1] + ' 박자';
+  $('bpmPill').textContent = '♩ = ' + cur.bpm + (cur.swing ? ' · 셔플' : '');
+  $('gNum').textContent = String(cur.n);
+  $('prevBtn').disabled = cur.n <= 1;
+  $('nextBtn').disabled = cur.n >= 12;
+  renderStaff(cur);
+  // keyboard: centre on this genre's note range
+  const all = []; cur.measures.forEach(m=>m.events.forEach(e=>e.notes.forEach(nt=>all.push(nt.midi))));
+  if(all.length) kbCenter([Math.min.apply(null,all), Math.max.apply(null,all)], false);
+  clearHl(); setNowIdle();
+  $('scriptBox').textContent = cur.script;
+  const au=$('lessonAudio');
+  au.pause(); au.src = cur.audio; au.load();
+  $('lessonFill').style.width='0%'; $('lessonTime').textContent='0:00 / 0:00';
+  $('audioNote').textContent='「🎙️ 여선생님 레슨 듣기」를 누르면 이 장르의 설명을 들려드려요.';
+  $('lessonBtn').textContent='🎙️ 여선생님 레슨 듣기';
+  refreshList(); refreshDoneBtn();
+  if(!fromHash){ try{ $('staff').scrollIntoView({block:'nearest', behavior:'smooth'}); }catch(e){} }
+}
+
+// ───────────────────────────────── lesson audio ─────────────────────────────
+function stopLesson(){
+  const au=$('lessonAudio');
+  if(!au.paused){ au.pause(); }
+  lessonPlaying=false; $('lessonBtn').textContent='🎙️ 여선생님 레슨 듣기';
+}
+function fmtTime(t){ if(!isFinite(t)) return '0:00'; const m=Math.floor(t/60), s=Math.floor(t%60); return m+':'+String(s).padStart(2,'0'); }
+function setupLessonAudio(){
+  const au=$('lessonAudio');
+  au.addEventListener('play', ()=>{ lessonPlaying=true; $('lessonBtn').textContent='⏸ 레슨 멈춤'; if(play) stopPlayback(false); $('audioNote').textContent='🔊 지금 선생님 목소리가 나오고 있어요.'; });
+  au.addEventListener('pause', ()=>{ lessonPlaying=false; $('lessonBtn').textContent='🎙️ 여선생님 레슨 듣기'; });
+  au.addEventListener('ended', ()=>{ lessonPlaying=false; $('lessonBtn').textContent='🎙️ 여선생님 레슨 듣기'; $('lessonFill').style.width='100%'; $('audioNote').textContent='레슨 말씀을 다 들었어요. 이제 악보를 보며 직접 쳐 보세요.'; });
+  au.addEventListener('timeupdate', ()=>{ if(au.duration){ $('lessonFill').style.width = Math.min(100, 100*au.currentTime/au.duration)+'%'; $('lessonTime').textContent = fmtTime(au.currentTime)+' / '+fmtTime(au.duration); } });
+  au.addEventListener('loadedmetadata', ()=>{ $('lessonTime').textContent = '0:00 / '+fmtTime(au.duration); });
+  au.addEventListener('error', ()=>{ $('audioNote').textContent='⚠️ 레슨 소리를 불러오지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.'; });
+  $('lessonBtn').addEventListener('click', ()=>{
+    if(au.paused){
+      const p = au.play();
+      if(p && p.catch) p.catch(()=>{ $('audioNote').textContent='⚠️ 레슨 소리를 시작하지 못했어요. 한 번 더 눌러 주세요.'; });
+    } else au.pause();
+  });
+}
+
+// ───────────────────────────────── theme ─────────────────────────────
+function setupTheme(){
+  let th='light';
+  try{ th = localStorage.getItem(STORE_THEME) || 'light'; }catch(e){}
+  document.documentElement.setAttribute('data-theme', th);
+  $('themeBtn').addEventListener('click', ()=>{
+    const nt = document.documentElement.getAttribute('data-theme')==='dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', nt);
+    try{ localStorage.setItem(STORE_THEME, nt); }catch(e){}
+  });
+}
+
+// ───────────────────────────────── wiring ─────────────────────────────
+function setupUI(){
+  $('prevBtn').addEventListener('click', ()=>{ if(curN>1) loadGenre(curN-1); });
+  $('nextBtn').addEventListener('click', ()=>{ if(curN<12) loadGenre(curN+1); });
+  $('playBtn').addEventListener('click', ()=>{ startPlayback(0); });
+  $('stopBtn').addEventListener('click', ()=>{ stopPlayback(false); });
+  document.querySelectorAll('.spd').forEach(b=>{
+    b.addEventListener('click', ()=>{
+      speed = parseFloat(b.dataset.speed);
+      document.querySelectorAll('.spd').forEach(x=>x.classList.toggle('on', x===b));
+      if(play){ const from = Math.floor((play.startBeat + (Piano.ctx.currentTime - play.t0)/play.qSec)/barBeatsCur + 1e-6); startPlayback(Math.min(3, from)); }
+    });
+  });
+  $('repeatBtn').addEventListener('click', ()=>{
+    repeatOn=!repeatOn; $('repeatBtn').classList.toggle('on', repeatOn); $('repeatBtn').setAttribute('aria-pressed', repeatOn?'true':'false');
+  });
+  $('metroBtn').addEventListener('click', ()=>{
+    metroOn=!metroOn; $('metroBtn').classList.toggle('on', metroOn); $('metroBtn').setAttribute('aria-pressed', metroOn?'true':'false');
+    if(play){ const from = Math.floor((play.startBeat + (Piano.ctx.currentTime - play.t0)/play.qSec)/barBeatsCur + 1e-6); startPlayback(Math.min(3, from)); }
+  });
+  $('doneBtn').addEventListener('click', ()=>{ markDone(curN, !done.has(curN)); });
+  document.addEventListener('keydown', (e)=>{
+    if(e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    if(e.key==='ArrowLeft'){ if(curN>1) loadGenre(curN-1); }
+    else if(e.key==='ArrowRight'){ if(curN<12) loadGenre(curN+1); }
+    else if(e.key===' '){ e.preventDefault(); startPlayback(0); }
+  });
+  window.addEventListener('hashchange', ()=>{ const m=/^#g(\d+)$/.exec(location.hash); if(m) loadGenre(+m[1], true); });
+  document.addEventListener('pointerdown', ()=>{ try{ Piano.ensure(); }catch(e){} }, {passive:true});
+}
+
+// ───────────────────────────────── boot ─────────────────────────────
+function boot(){
+  setupTheme(); buildGenreList(); buildKeyboard(); setupLessonAudio(); setupUI();
+  let start=1; const m=/^#g(\d+)$/.exec(location.hash);
+  if(m) start=+m[1];
+  else { try{ const l=parseInt(localStorage.getItem(STORE_LAST)||'1',10); if(l>=1&&l<=12) start=l; }catch(e){} }
+  loadGenre(start, !!m);
+  window.__pkGenre = {loadGenre, startPlayback, stopPlayback, hlBeat, get cur(){return cur;}, get mdata(){return mdata;}, get play(){return play;}, Piano, tickBeat: function(b){ hlBeat(b); }};
+}
+boot();
+})();
+</script>
+</body>
+</html>
