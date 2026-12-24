@@ -651,7 +651,7 @@ function hlBeat(beatAbs){
   if(el){ el.classList.remove('past'); el.classList.add('on'); }
   // beam group colors
   const runIdx = md.runOf[i];
-  md.beamGrps.forEach((bg, bi)=>{ bg.classList.toggle('on', bi===runIdx); if(b._tups) b._tups.forEach(t=>t.classList.toggle('on', bi===runIdx)); });
+  md.beamGrps.forEach((bg, bi)=>{ bg.classList.toggle('on', bi===runIdx); if(bg._tups) bg._tups.forEach(t=>t.classList.toggle('on', bi===runIdx)); });
   // cursor
   const cursorX = (md.xs[i] + (i+1<md.xs.length ? md.xs[i+1] : md.ends[i]))/2;
   md.curRect.setAttribute('x', fmt(cursorX-7)); md.curRect.setAttribute('width', 14); md.curRect.classList.add('show');
