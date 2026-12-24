@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>헨델 울게 하소서 피아노 교실</title>
+<meta name="description" content="헨델 「울게 하소서」(Lascia ch'io pianga, 1711, 공개 저작물)를 바장조 3/4 피아노 악보로, 왕초보용 쉬운 악보와 함께 느린 빠르기로 배우는 피아노 레슨. 움직이는 악보로 전곡 듣기, 헨델 이야기, 헨델 작품과 같은 시대 음악가, 왜 음악의 어머니인가."/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6015033382241125" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="css/genre.css?v=20261031">
+<style>
+.score .ksig{fill:var(--staff);font-size:20px}
+.score .ott{fill:var(--staff);font-size:12px;font-weight:900;font-style:italic}
+.score .ottl{stroke:var(--staff);stroke-width:1.2;stroke-dasharray:5 4}
+.score .orn{fill:var(--staff);font-size:13px;font-weight:900;font-style:italic;text-anchor:middle}
+.bio{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:760px){.bio{grid-template-columns:1fr}}
+.bio .card p{margin:6px 0 0;color:var(--sub);font-size:.95rem}
+.score .sec{fill:var(--accent);font-size:13px;font-weight:900}
+.score .tup{fill:var(--staff);font-size:11px;font-weight:800;text-anchor:middle;font-style:italic}
+.score .phband{fill:var(--accent2);opacity:.16}
+.score .phball{fill:var(--accent);opacity:.9}
+.score .n.pl .hd{fill:color-mix(in srgb,var(--good) 70%,var(--staff))}
+.score .n.pl .hd.open{fill:var(--card);stroke:color-mix(in srgb,var(--good) 70%,var(--staff))}
+.score .n.on .hd{fill:var(--accent);stroke:var(--accent);stroke-width:2.5}
+.score .n.on .lab{font-size:15px}
+.fullscore{max-height:72vh;overflow-y:auto;scroll-behavior:smooth;position:relative;cursor:pointer}
+.fullbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.fullbar .now{font-weight:900;color:var(--accent2);font-size:.95rem}
+.jumps{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.jumps button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 10px;font:inherit;font-weight:800;font-size:.82rem;cursor:pointer}
+
+.score .beam{fill:var(--staff)}
+.score .n.on ~ .beam{fill:var(--staff)}
+.score .tie{fill:none;stroke:var(--staff);stroke-width:1.4}
+.part{margin-top:22px}
+.parth{margin:0 0 4px;font-size:1.25rem;font-weight:900}
+details.step{margin-top:10px;padding:0}
+details.step summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:14px 16px;font-weight:900}
+details.step summary::-webkit-details-marker{display:none}
+details.step summary::after{content:"▾";margin-left:auto;color:var(--sub);transition:transform .2s}
+details.step[open] summary::after{transform:rotate(180deg)}
+details.step .snum{display:inline-grid;place-items:center;min-width:32px;height:32px;border-radius:10px;background:var(--accent);color:#fff;font-size:1rem}
+details.step .stitle{font-size:1.05rem}
+details.step .sstar{color:#f5a623;font-size:.95rem;letter-spacing:1px}
+details.step .sbody{padding:0 16px 16px}
+.tip{margin:8px 0;font-size:.95rem}
+.beatline{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.beatdot{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--line);font-weight:900;font-size:.85rem;color:var(--sub)}
+.beatdot.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.ctrls.opts{gap:14px}
+.ctrls.opts select{font:inherit;font-weight:700;border:1.5px solid var(--line);border-radius:8px;padding:4px 6px;background:var(--card);color:var(--ink)}
+.btn.live{outline:3px solid var(--accent2);outline-offset:2px}
+.keybox{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:760px){.keybox{grid-template-columns:1fr}}
+.keybox h4{margin:0 0 4px}
+.keybox .say{font-weight:900;margin:6px 0 0}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:760px){.story{grid-template-columns:1fr}}
+.yt{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;margin-top:8px}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vids{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:860px){.vids{grid-template-columns:1fr 1fr 1fr}}
+details.lesson{margin-top:10px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}
+details.lesson summary{cursor:pointer;padding:12px 16px;font-weight:900;font-size:1.05rem}
+details.lesson>div{padding:0 16px 12px}
+details.lesson li{margin:6px 0}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="topbar">
+    <span class="logo">🕯️ 울게 하소서</span>
+    <nav>
+      <a href="#story">헨델·곡 이야기</a>
+      <a href="#handel">헨델 공부</a>
+      <a href="#key">조표·기호</a>
+      <a href="#map">곡 지도</a>
+      <a href="#full">전곡 듣기</a>
+      <a href="#lessons">단계 레슨</a>
+      <a href="#videos">영상</a>
+      <a href="#howto">연습 방법</a>
+    </nav>
+    <button class="themebtn" id="themeBtn" aria-label="밝기 전환">🌓</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>천천히, 노래하듯<br><em>울게 하소서 피아노 교실</em></h1>
+      <p>헨델의 <b>「울게 하소서」(Lascia ch'io pianga)</b>를 <b>피아노 악보</b>(바장조 ♭1, 3/4박자)로 배워요.</p>
+      <p>처음엔 <b>🌱 쉬운 악보</b>(오른손 멜로디 + 왼손 베이스 한 음)와 <b>🐢 느린 빠르기</b>로 시작하고, 익숙해지면 <b>🎼 피아노 편곡 그대로</b>로 바꿔요. 소리에 맞춰 <b>악보가 움직이고</b>, 전곡도 들을 수 있어요. 소리는 <b>야마하 그랜드 피아노 음색</b>이에요.</p>
+      <p style="margin-top:12px"><a class="btn" href="#lessons" style="text-decoration:none;display:inline-block">레슨 시작 ↓</a> <a class="btn alt" href="#full" style="text-decoration:none;display:inline-block">전곡 듣기</a> <a class="btn alt" href="index.html" style="text-decoration:none;display:inline-block">공부방 목록</a></p>
+    </div>
+    <svg viewBox="0 0 400 260" aria-hidden="true">
+      <rect x="10" y="20" width="380" height="220" rx="28" fill="#6a4bc4" opacity=".1"/>
+      <rect x="60" y="150" width="26" height="80" rx="4" fill="#fff4d6" stroke="#cfa94a" stroke-width="2"/>
+      <path d="M73 148 C60 128 70 112 73 100 C76 112 86 128 73 148Z" fill="#ffb347"><animate attributeName="d" dur="1.6s" repeatCount="indefinite" values="M73 148 C60 128 70 112 73 100 C76 112 86 128 73 148Z;M73 148 C62 130 68 110 75 102 C78 114 84 130 73 148Z;M73 148 C60 128 70 112 73 100 C76 112 86 128 73 148Z"/></path>
+      <path d="M73 146 C68 136 71 128 73 122 C75 128 78 136 73 146Z" fill="#fff1a8"/>
+      <g transform="translate(130,70)">
+        <rect width="240" height="150" rx="10" fill="#fff" stroke="#cfc7b8"/>
+        <g stroke="#9a92a8" stroke-width="1.4"><line x1="16" y1="40" x2="224" y2="40"/><line x1="16" y1="50" x2="224" y2="50"/><line x1="16" y1="60" x2="224" y2="60"/><line x1="16" y1="70" x2="224" y2="70"/><line x1="16" y1="80" x2="224" y2="80"/></g>
+        <text x="20" y="72" font-size="26" fill="#6a4bc4">♭</text><text x="40" y="58" font-size="20" font-weight="900" fill="#26232c">3</text><text x="40" y="79" font-size="20" font-weight="900" fill="#26232c">4</text>
+        <g fill="#26232c"><ellipse cx="80" cy="55" rx="7" ry="5"/><line x1="87" y1="55" x2="87" y2="22" stroke="#26232c" stroke-width="2"/><ellipse cx="110" cy="55" rx="7" ry="5"/><line x1="117" y1="55" x2="117" y2="22" stroke="#26232c" stroke-width="2"/><ellipse cx="150" cy="50" rx="7" ry="5"/><line x1="157" y1="50" x2="157" y2="18" stroke="#26232c" stroke-width="2"/><ellipse cx="190" cy="50" rx="7" ry="5"/><line x1="197" y1="50" x2="197" y2="18" stroke="#26232c" stroke-width="2"/></g>
+        <text x="20" y="125" font-size="18" font-weight="800" fill="#6a4bc4">Lascia ch'io pianga</text>
+      </g>
+      <text x="330" y="60" font-size="30">🎶</text>
+    </svg>
+  </div>
+
+  <section id="story">
+    <h2><span class="num">1</span>헨델과 곡 이야기</h2>
+    <div class="bio">
+      <div class="card">
+        <b>👨 게오르크 프리드리히 헨델 (Georg Friedrich Händel, 1685~1759)</b>
+        <p><b>1685년 독일 할레</b>에서 태어났어요. 아버지는 아들이 <b>법률가</b>가 되기를 바랐지만, 헨델은 몰래 다락방에서 건반을 연습했다고 전해져요.</p>
+        <p>함부르크 오페라 극장에서 바이올린과 쳄발로를 치며 일을 배우고, <b>이탈리아(1706~1710)</b>에서 오페라를 익혔어요. <b>1711년 런던</b>에서 오페라 《리날도》로 크게 성공한 뒤 영국에 자리 잡아, <b>1727년 영국 사람(귀화)</b>이 되었어요.</p>
+        <p>나이 들어 눈이 나빠져 <b>앞을 거의 보지 못하게</b> 되었지만 오르간 연주는 계속했어요. <b>1759년 런던</b>에서 세상을 떠나 <b>웨스트민스터 사원</b>에 잠들어 있어요.</p>
+      </div>
+      <div class="card">
+        <b>🎭 「울게 하소서」는 어떤 노래?</b>
+        <p>오페라 《리날도》(HWV 7, 1711) <b>2막</b>에서 주인공 <b>알미레나</b>가 부르는 노래(아리아)예요. 마녀 아르미다의 정원에 붙잡혀 있는 알미레나가 슬픔을 참으며 불러요.</p>
+        <p>가사 첫 줄: <i>Lascia ch'io pianga mia cruda sorte, e che sospiri la libertà</i><br>뜻: <b>「잔인한 운명에 울게 해 주세요, 자유를 그리며 한숨짓게 해 주세요」</b></p>
+        <p>이 멜로디는 헨델이 젊을 때 쓴 곡에서 가져와 다듬은 것이에요. 오페라 《알미라》(1705)의 춤곡(사라방드), 그리고 《시간과 깨달음의 승리》(1707)의 노래 「가시는 두고」에 먼저 나와요.</p>
+      </div>
+      <div class="card">
+        <b>💗 지금도 사랑받는 이유</b>
+        <p><b>① 느린 3박자 춤 「사라방드」</b>: 둘째 박에 힘이 실려 마음을 꾹 누르는 듯한 느낌이 나요.</p>
+        <p><b>② 단순한 멜로디</b>: 음이 많지 않아 왕초보도 오른손으로 노래하듯 칠 수 있어요.</p>
+        <p><b>③ 영화와 방송</b>: 영화 「파리넬리」(1994) 등에서 쓰여 많은 사람이 알아요.</p>
+      </div>
+      <div class="card">
+        <b>🎼 저작권은 괜찮을까?</b>
+        <p>헨델이 1759년에 세상을 떠나 <b>저작권이 오래전에 끝난 공개 저작물(퍼블릭 도메인)</b>이에요.</p>
+        <p>이 페이지 악보는 IMSLP 미셸 롱도(Michel Rondeau) 조판 바장조 판(악보 #222079, MIDI #222100)과 음을 하나하나 맞춰 본 피아노 편곡이에요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="handel">
+    <h2><span class="num">2</span>헨델 왕초보 공부</h2>
+    <details class="lesson" open><summary>🎵 헨델의 대표 작품</summary><div>
+      <ul>
+        <li><b>《메시아》(1741, 첫 공연 1742 더블린)</b>: 예수님 이야기를 노래하는 오라토리오. 「할렐루야」 합창이 가장 유명해요. 영국 왕이 이 합창에 일어섰다는 이야기가 전해져서, 지금도 「할렐루야」 때 일어서는 풍습이 있어요 (사실인지는 확실하지 않아요).</li>
+        <li><b>「수상 음악」(1717)</b>: 영국 왕이 템스강에서 배를 타고 놀 때, 옆 배에서 연주한 음악이에요.</li>
+        <li><b>「왕궁의 불꽃놀이 음악」(1749)</b>: 큰 불꽃놀이 잔치를 위해 쓴 관악 음악이에요.</li>
+        <li><b>「제사장 사독」(1727)</b>: 영국 왕 대관식 노래. 그 뒤로 영국 왕 대관식마다 불려요.</li>
+        <li><b>오페라 40곡 남짓</b>: 《리날도》, 《줄리오 체사레》, 《세르세》(「그리운 나무 그늘」, 흔히 「헨델의 라르고」) 등.</li>
+        <li><b>오라토리오 20곡 넘게</b>: 《사울》, 《이집트의 이스라엘인》, 《유다스 마카베우스》(「보아라 용사 돌아온다」, 시상식 음악으로 유명) 등.</li>
+        <li><b>건반 곡</b>: 「유쾌한 대장장이」(쳄발로 모음곡 5번 끝 곡), 「사라방드」(모음곡 D단조 HWV 437) 등.</li>
+      </ul>
+    </div></details>
+    <details class="lesson"><summary>👥 헨델과 같은 시대 음악가들 (바로크 시대, 약 1600~1750)</summary><div>
+      <ul>
+        <li><b>바흐 (1685~1750, 독일)</b>: 헨델과 <b>같은 해, 같은 나라</b>에서 태어났어요. 바흐가 두 번이나 만나러 갔지만 끝내 만나지 못했어요. 두 사람 모두 말년에 같은 눈 의사(존 테일러)에게 수술을 받았어요.</li>
+        <li><b>도메니코 스카를라티 (1685~1757, 이탈리아)</b>: 역시 같은 해에 태어났어요. 로마에서 헨델과 건반 솜씨 겨루기를 해서, 쳄발로는 스카를라티, 오르간은 헨델이 더 낫다는 평을 받았다고 전해져요.</li>
+        <li><b>비발디 (1678~1741, 이탈리아)</b>: 「사계」를 쓴 바이올린 작곡가예요.</li>
+        <li><b>텔레만 (1681~1767, 독일)</b>: 헨델의 오랜 친구로, 편지와 식물(꽃)을 주고받았어요.</li>
+        <li><b>라모 (1683~1764, 프랑스)</b>: 화성(화음) 공부 책을 쓴 오페라 작곡가예요.</li>
+        <li><b>코렐리 (1653~1713, 이탈리아)</b>: 로마에서 헨델의 곡을 직접 지휘하고 연주한 바이올린 대가예요.</li>
+        <li><b>퍼셀 (1659~1695, 영국)</b>: 헨델보다 앞선 영국 작곡가. 헨델이 영국 음악을 이어받았어요.</li>
+      </ul>
+    </div></details>
+    <details class="lesson"><summary>👩 왜 헨델은 음악의 「아버지」가 아니고 「어머니」일까?</summary><div>
+      <p><b>한국과 일본에서만 쓰는 별명</b>이에요. 서양에서는 헨델을 「음악의 어머니」라고 부르지 않아요.</p>
+      <ul>
+        <li><b>짝 맞추기</b>: 같은 해(1685) 같은 독일에서 태어난 두 거장 중, 바흐를 먼저 「음악의 아버지」라고 부르게 되었어요. 그래서 짝이 되는 헨델을 「어머니」라고 부르게 되었다는 설명이 많아요.</li>
+        <li><b>음악 느낌</b>: 바흐 음악은 촘촘하고 단단해서 「아버지」, 헨델 음악은 노래하듯 부드럽고 따뜻해서 「어머니」 같다는 설명도 있어요.</li>
+        <li><b>정확한 유래는 확실하지 않아요.</b> 옛날 일본 음악 교과서에서 시작되어 한국에 전해졌다는 이야기가 흔하지만, 기록으로 딱 정해진 것은 없어요.</li>
+        <li>헨델은 남자이고 평생 결혼하지 않았어요. 「어머니」는 진짜 엄마라는 뜻이 아니라 <b>짝을 맞춘 별명</b>이에요.</li>
+      </ul>
+    </div></details>
+  </section>
+
+  <section id="key">
+    <h2><span class="num">3</span>조표와 악보 기호 익히기</h2>
+    <p class="lead">이 악보는 <b>바장조(F major)</b>예요. 오선 앞의 <b>♭ 1개</b> 때문에 <b>시는 곡 내내 반음 내려서(시♭)</b> 쳐요. 계이름은 고정도법(C = 도)으로 적었어요.</p>
+    <div class="card">
+      <div class="score" id="scale-f"></div>
+      <p class="say" style="font-weight:900;margin:6px 0 0">파 · 솔 · 라 · 시♭ · 도 · 레 · 미 · 파</p>
+      <div class="ctrls"><button class="btn" id="scaleplay">▶ 바장조 음계 듣기</button></div>
+    </div>
+    <div class="card" style="margin-top:12px;font-size:.93rem">
+      <b>🔤 이 곡에 나오는 기호</b>
+      <ul style="margin:6px 0 0;padding-left:18px">
+        <li><b>3/4</b> = 한 마디 3박 · <b>Largo</b> = 아주 느리고 넓게 (이 페이지 원곡 빠르기 ♩=66)</li>
+        <li><b>사라방드</b>: 느린 3박자 춤. <b>둘째 박</b>에 긴 음이 오는 곳이 많아 무게가 실려요.</li>
+        <li><b>점4분음표(♩.)</b>: 1박 반. 7·13·15마디 등에서 '따–안 따'.</li>
+        <li><b>16분음표</b>: 9·23마디 끝의 <b>파·솔</b>은 반 박 안에 두 음을 빠르게.</li>
+        <li><b>tr(트릴)</b>: 33마디(레↔미), 37마디(시↔도). 그 음과 바로 위 음을 빠르게 번갈아 쳐요. 왕초보는 그 음 하나만 쳐도 괜찮아요. 37마디 트릴은 원본 악보에는 없고 이 편곡에서 넣었어요.</li>
+        <li><b>♮ 제자리표·♯ 올림표</b>: 14·16마디 <b>시♮</b>(하얀 건반 시), 28마디 <b>도♯</b>, 34·36마디 <b>솔♯</b>.</li>
+        <li><b>𝄐 늘임표</b>: 마지막 53마디는 조금 더 길게 늘여 조용히 끝내요.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="map">
+    <h2><span class="num">4</span>곡 지도 — A · A′ · B · A″</h2>
+    <div class="card table-wrap">
+      <table class="cmp">
+        <thead><tr><th>부분</th><th>마디</th><th>특징</th><th>레슨</th></tr></thead>
+        <tbody>
+          <tr><td>🎬 인트로</td><td>1~4</td><td>피아노만 · 왼손 펼친화음 (이 편곡에서 붙임)</td><td>1단계</td></tr>
+          <tr><td>🎵 A</td><td>5~18</td><td>가장 유명한 「울게 하소서」 노래 · 바장조 → 다장조에서 쉼</td><td>2 ~ 5단계</td></tr>
+          <tr><td>🔁 A′</td><td>19~26</td><td>A 앞부분을 한 번 더 (19마디 끝 음만 레)</td><td>2 ~ 3단계와 같아요</td></tr>
+          <tr><td>🌙 B</td><td>27~38</td><td>라단조·레단조로 어두워짐 · 도♯·솔♯ · 트릴 2곳</td><td>6 ~ 8단계</td></tr>
+          <tr><td>🔁 A″</td><td>39~52</td><td>처음 노래(A)로 돌아와요 (원본 악보의 D.C. al Fine)</td><td>2 ~ 5단계와 같아요</td></tr>
+          <tr><td>🕯️ 코다</td><td>53</td><td>높은 파 + 굴려 치는 화음으로 조용히 끝 (이 편곡에서 붙임)</td><td>9단계</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="full">
+    <h2><span class="num">5</span>전곡 듣기 — 움직이는 악보</h2>
+    <p class="lead"><b>53마디 전곡</b>(원곡 빠르기 약 2분 27초)을 들으며 악보를 따라가요. <b>공과 파란 줄</b>이 지금 치는 곳을 짚고, 치는 음표는 <b>주황</b>, 지나간 음표는 <b>초록</b>으로 바뀌어요. 악보는 저절로 넘어가고, <b>마디를 누르면 거기서부터</b> 들려줘요.</p>
+    <div class="card">
+      <div class="ctrls">
+        <button class="btn" data-full="B" id="fullBoth" style="background:#6a4bc4">▶ 전곡 양손 듣기</button>
+        <button class="btn" data-full="R">▶ 오른손만</button>
+        <button class="btn alt" data-full="L">▶ 왼손만</button>
+        <button class="btn alt" data-full="stop">⏹ 멈춤</button>
+      </div>
+      <div class="ctrls opts">
+        <label class="chk">빠르기 <select id="fullSpeed"><option value="1">🏃 원곡 빠르기</option><option value="0.8">🚶 조금 느리게 (80%)</option><option value="0.65" selected>🐢 느리게 (65%)</option><option value="0.5">🐌 아주 느리게 (50%)</option></select></label>
+        <label class="chk"><input type="checkbox" id="fullMetro"> 메트로놈</label>
+        <span class="now" id="fullNow"></span>
+      </div>
+      <div class="jumps">
+        <span style="font-weight:800;color:var(--sub);font-size:.85rem;align-self:center">바로 가기:</span>
+        <button data-jump="1">🎬 인트로</button><button data-jump="5">🎵 A</button><button data-jump="19">🔁 A′</button><button data-jump="27">🌙 B</button><button data-jump="39">🔁 A″</button><button data-jump="53">🕯️ 코다</button>
+      </div>
+      <div class="score fullscore" id="fullScore"><p style="padding:20px;color:var(--sub)">악보를 그리는 중…</p></div>
+      <div class="kb" id="fullKb"></div>
+      <p style="margin:8px 0 0;color:var(--sub);font-size:.88rem">※ 왼손 악보는 읽기 쉽게 8분음표 펼친화음으로 적었고, 소리에서는 첫 박 베이스가 길게 울려요. 트릴은 소리에서 빠른 음으로 풀어 쳐요. 처음 소리가 나기까지 야마하 음색을 불러오느라 1~2초 걸릴 수 있어요.</p>
+    </div>
+  </section>
+
+  <section id="lessons">
+    <h2><span class="num">6</span>단계별 레슨 (9단계)</h2>
+    <p class="lead">단계를 누르면 펼쳐져요. <b>🌱 쉬운 악보 + 🐢 아주 느리게</b>로 시작 → 익숙해지면 <b>🎼 피아노 편곡 그대로</b>. ★★ = 오른손·왼손 따라치기 완료</p>
+    <div id="lessonList"></div>
+  </section>
+
+  <section id="videos">
+    <h2><span class="num">7</span>바이올린과 피아노로 듣기 (1·2·3탄 영상)</h2>
+    <p class="lead">같은 편곡으로 만든 성실피아노 유튜브 영상이에요. 레슨과 <b>마디 번호가 같아요</b>.</p>
+    <div class="vids">
+      <div class="card"><b>🎻 1탄 — 바이올린이 노래, 피아노 반주</b><div class="yt"><iframe src="https://www.youtube.com/embed/wTV9al2izSI" title="울게 하소서 1탄" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="card"><b>🎹 2탄 — 피아노가 노래, 바이올린 반주</b><div class="yt"><iframe src="https://www.youtube.com/embed/PO2Hh6eJBu0" title="울게 하소서 2탄" loading="lazy" allowfullscreen></iframe></div></div>
+      <div class="card"><b>🎻 3탄 — 바이올린 80 · 피아노 20</b><div class="yt"><iframe src="https://www.youtube.com/embed/4T8LIFmepqk" title="울게 하소서 3탄" loading="lazy" allowfullscreen></iframe></div></div>
+    </div>
+    <p style="margin:8px 0 0;color:var(--sub);font-size:.88rem">※ 이 레슨의 오른손 멜로디는 2탄(피아노가 노래하는 판)과 같아요. 2·3탄 소리에서는 트릴을 치지 않고 한 음으로 길게 울려요.</p>
+  </section>
+
+  <section id="howto">
+    <h2><span class="num">8</span>왕초보 연습 순서</h2>
+    <div class="card">
+      <ol class="steps">
+        <li><b>듣기</b><p>전곡 듣기에서 <b>A(5~18마디)</b>를 여러 번 들으며 선율을 흥얼거려요. 영상 1탄도 좋아요.</p></li>
+        <li><b>쉬운 악보로 오른손</b><p>🌱 쉬운 악보 + 🎹 오른손 따라치기. 멜로디는 파(F4)~솔(G5) 안에서 움직여요.</p></li>
+        <li><b>쉬운 악보로 왼손</b><p>마디 첫 박 <b>베이스 한 음</b>을 길게 눌러요. 화음이 바뀌는 박에서만 바꿔요.</p></li>
+        <li><b>소리와 같이</b><p>🐢 아주 느리게 + 메트로놈 + 반복을 켜고 한 손씩 같이 쳐요. '<b>하나</b>·둘·셋', 둘째 박을 부드럽게 길게.</p></li>
+        <li><b>피아노 편곡으로</b><p>🎼 편곡 그대로로 바꿔 왼손 펼친화음과 트릴까지! 처음엔 왼손 펼친화음만 따로 연습해도 충분해요.</p></li>
+      </ol>
+      <p style="margin:8px 0 0;color:var(--sub);font-size:.92rem">💡 이 곡은 <b>노래</b>예요. 오른손을 사람 목소리처럼 <b>이어서(레가토)</b> 치고, 긴 음 끝에서 숨 쉬듯 살짝 손을 들어요.</p>
+    </div>
+  </section>
+
+  <section id="sources">
+    <h2><span class="num">9</span>악보 출처와 참고</h2>
+    <div class="card" style="font-size:.93rem">
+      <ul style="margin:0;padding-left:18px">
+        <li><b>원곡</b>: G. F. 헨델 《리날도》 HWV 7 (1711) 2막 아리아 「Lascia ch'io pianga」 — <b>공개 저작물(Public domain)</b>.</li>
+        <li><b>악보·MIDI 대조</b>: IMSLP Michel Rondeau 조판 바장조 판 (악보 #222079, MIDI #222100). 원본은 3/2박자 42마디인데, 음 길이를 반으로 줄여 <b>3/4박자</b>로 적었어요. 음높이와 시작 박은 MIDI 멜로디와 모두 같아요. 다른 곳: 7·21·41마디 도는 쉼표 자리를 이어 길게 쳤고, 37마디 트릴은 이 편곡에서 넣었어요.</li>
+        <li><b>편곡</b>: 인트로 4마디, 코다 1마디, 왼손 펼친화음은 성실피아노 2중주 편곡(1·2·3탄 영상과 같은 자료)이에요. 원본 23~30마디 간주는 넣지 않았어요.</li>
+        <li><b>쉬운 악보</b>: 오른손은 멜로디(트릴 없이), 왼손은 베이스 한 음만 남긴 연습용이에요. 음높이·박자는 편곡과 같아요.</li>
+        <li><b>피아노 음색</b>: Salamander Grand Piano (야마하 C5 녹음, Alexander Holm, CC BY 3.0). 불러오지 못하면 기본 소리로 바뀌어요.</li>
+        <li>헨델 정보: <a href="https://en.wikipedia.org/wiki/George_Frideric_Handel" target="_blank" rel="noopener">Wikipedia — George Frideric Handel</a>, <a href="https://en.wikipedia.org/wiki/Lascia_ch%27io_pianga" target="_blank" rel="noopener">Wikipedia — Lascia ch'io pianga</a></li>
+      </ul>
+      <p style="margin:10px 0 0;color:var(--sub)">틀린 음을 발견하시면 알려 주세요. 확인해서 고칠게요.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>소리는 브라우저에서 야마하 그랜드 음색(Salamander)으로 만들어요. 휴대폰은 무음 모드를 꺼 주세요. · 건반은 손가락이나 마우스로 눌러요.</p>
+  </footer>
+</div>
+<script src="js/music-engine.js?v=20261031"></script>
+<script src="js/score-engine.js?v=20261108"></script>
+<script src="js/salamander.js?v=20261224"></script>
+<script src="js/handel-lascia-data.js?v=20261224"></script>
+<script src="js/handel-lascia.js?v=20261224"></script>
+</body>
+</html>
