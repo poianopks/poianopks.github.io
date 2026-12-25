@@ -4,30 +4,30 @@
     "change": 22.990234,
     "changePercent": 0.4401359,
     "previousClose": 5223.44,
-    "marketState": "POSTPOST"
+    "marketState": "CLOSED"
   },
   "kosdaq": {
     "value": 737.23,
     "change": -3.3000488,
     "changePercent": -0.44563335,
-    "previousClose": 744.27
+    "previousClose": 740.53
   },
-  "bondYield10y": 5.024,
-  "bondYield30y": 5.425,
-  "vixLevel": 15.35,
+  "bondYield10y": 5.028,
+  "bondYield30y": 5.432,
+  "vixLevel": 14.82,
   "riskItems": [
     {
-      "title": "미국 30년물 금리 5.42%",
+      "title": "미국 30년물 금리 5.43%",
       "detail": "2007년 서브프라임 이후 최고치. 빅테크 AI 데이터센터 CAPEX에 자금 조달 부담 → 반도체 수요 감소 위험 상존.",
       "level": "high"
     },
     {
-      "title": "미국 10년물 금리 5.02%",
+      "title": "미국 10년물 금리 5.03%",
       "detail": "장기 기대수익률 기준선 상승. 위험자산 대비 국채 매력 증가, 코스피 외국인 이탈 압박.",
       "level": "high"
     },
     {
-      "title": "VIX 공포지수 15.3",
+      "title": "VIX 공포지수 14.8",
       "detail": "안정 구간. 과도한 낙관 시 역설적 경계 신호 — 공포가 없을 때가 위험한 때.",
       "level": "low"
     },
@@ -168,23 +168,23 @@
     },
     {
       "label": "1년",
-      "fromDate": "2025-12-24",
-      "fromClose": 4109,
+      "fromDate": "2025-12-26",
+      "fromClose": 4130,
       "toClose": 5246,
-      "returnPct": 27.69,
+      "returnPct": 27.04,
       "isATH": false
     },
     {
       "label": "2년",
-      "fromDate": "2024-12-24",
-      "fromClose": 2441,
+      "fromDate": "2024-12-26",
+      "fromClose": 2430,
       "toClose": 5246,
-      "returnPct": 114.97,
+      "returnPct": 115.93,
       "isATH": false
     }
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2026-12-24T14:49:14.506Z",
+  "updatedAt": "2026-12-25T03:23:45.095Z",
   "isRealtime": false
 }
