@@ -4,7 +4,7 @@
   "keyRisks": [
     {
       "title": "Fed 금리 불확실성",
-      "detail": "VIX 14.82 (-5.48%) — 현재 안정적이나, 인플레 재발 시 금리 인하 지연으로 성장주 타격 가능",
+      "detail": "VIX 14.82 (0.00%) — 현재 안정적이나, 인플레 재발 시 금리 인하 지연으로 성장주 타격 가능",
       "signal": "neutral"
     },
     {
@@ -41,12 +41,12 @@
     },
     {
       "title": "저변동성 리스크온 환경",
-      "detail": "VIX 14.82 (-5.48%) — 역사적 저변동성, 투자자 낙관적 포지셔닝, 반도체 등 성장주에 유리한 환경",
+      "detail": "VIX 14.82 (0.00%) — 역사적 저변동성, 투자자 낙관적 포지셔닝, 반도체 등 성장주에 유리한 환경",
       "signal": "positive"
     }
   ],
   "overallSignal": "yellow",
-  "updatedAt": "2026-12-25T03:23:49.730Z",
+  "updatedAt": "2026-12-25T10:21:50.384Z",
   "marketStatus": "장마감",
   "vixLevel": 14.82,
   "isRealtime": false
