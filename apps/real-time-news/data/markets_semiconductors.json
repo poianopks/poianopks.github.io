@@ -11,7 +11,7 @@
       "changePercent": 1.6039822,
       "volume": "13.60M",
       "week52High": 374500,
-      "week52Low": 111100,
+      "week52Low": 112400,
       "distFromHigh": -50.9479305740988,
       "priceToBook": 1.98,
       "bps": 92903,
@@ -31,7 +31,7 @@
       "changePercent": 0.084961765,
       "volume": "1.94M",
       "week52High": 2987000,
-      "week52Low": 588000,
+      "week52Low": 590000,
       "distFromHigh": -60.56243722798796,
       "priceToBook": 2.71,
       "bps": 433826,
@@ -69,8 +69,8 @@
       "week52High": 1999.96,
       "week52Low": 1061.07,
       "distFromHigh": -32.77165543310866,
-      "trailingPE": 33.454594,
-      "forwardPE": 20.987112
+      "trailingPE": 33.182133,
+      "forwardPE": 21.003756
     },
     {
       "symbol": "TSM",
@@ -134,7 +134,7 @@
       "week52Low": 170.76,
       "distFromHigh": -59.16761687571266,
       "trailingPE": 26.684053,
-      "forwardPE": 14.615015
+      "forwardPE": 14.589648
     },
     {
       "symbol": "KLAC",
@@ -149,8 +149,8 @@
       "week52High": 307.37,
       "week52Low": 121.409,
       "distFromHigh": -54.907765884764295,
-      "trailingPE": 34.824123,
-      "forwardPE": 19.493261
+      "trailingPE": 34.39206,
+      "forwardPE": 19.663313
     },
     {
       "symbol": "AMD",
@@ -166,7 +166,7 @@
       "week52Low": 188.22,
       "distFromHigh": -26.942234100710678,
       "trailingPE": 102.79915,
-      "forwardPE": 27.32568
+      "forwardPE": 27.272253
     },
     {
       "symbol": "INTC",
@@ -273,7 +273,7 @@
       "description": "마이크론 -1.41% 약세 — 메모리 재고 부담·가격 하락 우려"
     }
   ],
-  "updatedAt": "2026-12-25T10:21:50.383Z",
+  "updatedAt": "2026-12-25T14:43:41.100Z",
   "marketStatus": "장마감",
   "isRealtime": false
 }
