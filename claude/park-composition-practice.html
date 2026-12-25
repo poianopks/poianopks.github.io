@@ -56,7 +56,7 @@ MEL.forEach((n,i)=>{const x=50+n[1]*PX+PX/2,y=stepY(n[0]);const open=n[2]>=4;
 S.innerHTML=svg;
 let ac,t0=0,playing=false,raf;
 function tone(m,when,dur){const o=ac.createOscillator(),o2=ac.createOscillator(),g=ac.createGain();const f=440*Math.pow(2,(m-69)/12);o.type='triangle';o.frequency.value=f;o2.type='sine';o2.frequency.value=f*2;const g2=ac.createGain();g2.gain.value=0.25;o2.connect(g2).connect(g);o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(0.0001,when);g.gain.exponentialRampToValueAtTime(0.35,when+0.01);g.gain.exponentialRampToValueAtTime(0.0001,when+Math.max(0.4,dur*1.6));o.start(when);o2.start(when);o.stop(when+dur*1.7+0.1);o2.stop(when+dur*1.7+0.1);}
-function play(){ac=ac||new (window.AudioContext||window.webkitAudioContext)();stop();const q=60/bpm/2;t0=ac.currentTime+0.3;MEL.forEach(n=>tone(n[0],t0+n[1]*q,n[2]*q));playing=true;loop();}
+function play(){stop();ac=new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();const q=60/bpm/2;t0=ac.currentTime+0.3;MEL.forEach(n=>tone(n[0],t0+n[1]*q,n[2]*q));playing=true;loop();}
 function stop(){playing=false;cancelAnimationFrame(raf);if(ac){ac.close();ac=null;}draw(-1);}
 document.getElementById('play').onclick=play;document.getElementById('stop').onclick=stop;
 function draw(beat){fit(R);fit(K);const w=R.width,h=R.height,x=R.getContext('2d');x.fillStyle='#14121f';x.fillRect(0,0,w,h);
