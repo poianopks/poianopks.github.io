@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>진실이_자작곡1 2009 원곡 (진실이 직접 채보) — 박근성</title>
+<meta name="description" content="박근성 자작곡 1의 2009년 원본 녹음을 진실이가 직접 듣고 채보했어요. 오른손 멜로디와 왼손 반주를 나눠 듣고, 떨어지는 음표·피아노 건반·움직이는 악보를 함께 봐요."/>
+<link rel="stylesheet" href="css/genre.css?v=20261106"/>
+<style>
+:root{--rh:#e4572e;--lh:#2470c8}
+.hero2{padding:22px 0 6px}.hero2 h1{margin:0 0 8px;font-size:clamp(1.5rem,5vw,2.2rem);font-weight:900;line-height:1.3}.hero2 p{margin:6px 0;color:var(--sub)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:14px}
+.box h2{margin:0 0 8px;font-size:1.15rem;font-weight:900}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.b{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:11px 14px;font:inherit;font-weight:900;cursor:pointer;min-height:46px}
+.b.main{background:#8a4b10;border-color:#8a4b10;color:#fff}.b.on{outline:3px solid #f0a020;outline-offset:2px}
+.b.r{border-color:var(--rh)}.b.l{border-color:var(--lh)}
+select{font:inherit;font-weight:700;border:2px solid var(--line);border-radius:10px;padding:8px;background:var(--card);color:var(--ink);max-width:100%}
+#stage{width:100%;display:block;border-radius:14px;background:#10131c;touch-action:manipulation}
+.leg{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px;font-weight:800;font-size:.92rem}.leg i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px}
+#now{font-weight:900;min-height:1.6em;margin-top:8px}
+.score{max-height:66vh;overflow:auto;position:relative;cursor:pointer}
+.score svg{display:block;width:100%}
+.score .beam{fill:var(--staff)}.score .tie{fill:none;stroke:var(--staff);stroke-width:1.4}
+.score .ott{fill:var(--staff);font-size:12px;font-weight:900;font-style:italic}.score .ottl{stroke:var(--staff);stroke-width:1.2;stroke-dasharray:5 4}
+.score .phband{fill:#f0a020;opacity:.25}.score .phball{fill:#f0a020}
+.score .n.onR .hd{fill:var(--rh);stroke:var(--rh);stroke-width:2.5}.score .n.onL .hd{fill:var(--lh);stroke:var(--lh);stroke-width:2.5}
+#prog{width:100%;accent-color:#8a4b10}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:8px;text-align:left}
+.dl a{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-top:8px;font-weight:800;text-decoration:none}
+.small{color:var(--sub);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap" style="max-width:980px;margin:0 auto;padding:0 14px 60px">
+<div class="hero2">
+<p style="margin:14px 0"><a href="index.html">← 피아노 음악 공부방</a> · <a href="room-aside-samsung.html">Aside_삼성 방</a></p>
+<h1>🎹 진실이_자작곡1 2009 원곡<br>박근성 작곡 · 진실이 직접 채보</h1>
+<p>2009년 1월 17일 박근성 선생님이 디지털피아노로 직접 치신 녹음(WAV)을, 진실이가 소리만 분석해서 <b>오른손 멜로디</b>와 <b>왼손 반주</b>로 나눠 적었어요.</p>
+<p>ⓒ 작곡·연주 박근성 (성실피아노) · <a href="tel:010-8756-8740">010-8756-8740</a></p>
+</div>
+<div class="box">
+<h2>① 듣기 단추를 누르세요</h2>
+<div class="row">
+<button class="b main" data-p="B">▶ 양손 듣기</button>
+<button class="b r" data-p="R">▶ 오른손 멜로디만</button>
+<button class="b l" data-p="L">▶ 왼손 반주만</button>
+<button class="b" data-p="O">🎙️ 2009년 원본 녹음</button>
+<button class="b" id="stop">⏹ 멈춤</button>
+</div>
+<div class="row" style="margin-top:10px">
+<label>빠르기 <select id="spd"><option value="live">그날의 연주 그대로</option><option value="76">또박또박 ♩=76</option><option value="60">느리게 ♩=60</option><option value="44">아주 느리게 ♩=44</option></select></label>
+<label>반복 <select id="loop"><option value="0">안 함</option><option value="1">전체 반복</option><option value="2">지금 마디만 반복</option></select></label>
+<label><input type="checkbox" id="lab" checked> 악보에 계이름</label>
+</div>
+<div id="now">🎹 피아노 소리는 단추를 누르면 불러와요.</div>
+<input type="range" id="prog" min="0" max="1000" value="0" aria-label="재생 위치"/>
+</div>
+<div class="box">
+<h2>② 떨어지는 음표와 피아노 건반</h2>
+<canvas id="stage" height="420" role="img" aria-label="떨어지는 음표와 피아노 건반"></canvas>
+<div class="leg"><span><i style="background:var(--rh)"></i>오른손 멜로디</span><span><i style="background:var(--lh)"></i>왼손 반주</span><span class="small">건반을 누르면 소리가 나요</span></div>
+</div>
+<div class="box">
+<h2>③ 움직이는 악보 <span class="small">(17마디 · 마디를 누르면 거기서부터 들려요)</span></h2>
+<div class="score" id="score"></div>
+<p class="small"><b>8va</b>는 "적힌 것보다 한 옥타브 높게 치세요"라는 표시예요.</p>
+</div>
+<div class="box">
+<h2>④ 왼손은 이렇게 움직여요</h2>
+<table><tr><th>화음</th><th>녹음에서 들리는 왼손</th><th>나오는 곳</th></tr>
+<tr><td>도 화음 (C)</td><td>도 미 솔 도 솔 미 도 미</td><td>9마디</td></tr>
+<tr><td>파 화음 (F)</td><td>파 라 도 파 도 라 파 라</td><td>7마디 · 11마디(한 옥타브 위)</td></tr>
+<tr><td>솔 화음 (G)</td><td>솔 시 레 솔 레 시 솔 시</td><td>8마디 · 16마디(한 옥타브 위)</td></tr>
+<tr><td>위로 쭉 펼치기</td><td>솔 시 레 솔 시 레 솔</td><td>5마디 · 10마디</td></tr>
+<tr><td>끝맺음</td><td>도 미·솔 도 미 솔 도</td><td>17마디</td></tr></table>
+<p>산을 올라갔다가 내려오는 모양이에요. 첫 부분(1~3마디)은 낮은 음 하나를 치고 화음을 짚는 <b>쿵 · 짝</b> 반주예요.</p>
+</div>
+<div class="box">
+<h2>⑤ 왕초보 따라 치기</h2>
+<ol><li>🎙️ 원본 녹음을 세 번 들어요.</li><li>「왼손 반주만」을 아주 느리게 틀고, 7마디 "파 라 도 파 도 라 파 라"부터 따라 쳐요.</li><li>「오른손 멜로디만」으로 1~2마디 "솔 미 파미 레 / 도 레 미"를 쳐요.</li><li>「지금 마디만 반복」으로 한 마디씩 두 손을 합쳐요.</li></ol>
+</div>
+<div class="box dl">
+<h2>⑥ MIDI 받기</h2>
+<a href="media/midi/jinsil-song1-2009-both.mid" download>⬇️ 양손 (악보 박자 ♩=76)</a>
+<a href="media/midi/jinsil-song1-2009-rh.mid" download>⬇️ 오른손 멜로디만</a>
+<a href="media/midi/jinsil-song1-2009-lh.mid" download>⬇️ 왼손 반주만</a>
+<a href="media/midi/jinsil-song1-2009-live.mid" download>⬇️ 양손 (그날의 연주 시간 그대로)</a>
+</div>
+<div class="box">
+<h2>⑦ 채보 이야기</h2>
+<ul>
+<li>모두 148음(오른손 42, 왼손 106)이에요. 음마다 녹음과 대조해 147음에서 새로 울리는 소리를 확인했어요. 1마디의 아주 낮은 솔(G2) 하나는 소리가 약해서 <b>추정</b>이에요.</li>
+<li>옛 카메라로 녹음한 소리라, 아주 여린 음은 빠졌을 수 있어요. 겹친 소리에서 오른손과 왼손을 가른 것은 음높이와 흐름을 보고 정했어요.</li>
+<li>그날은 마디 끝에서 숨 쉬듯 늘여 치셨어요. 그래서 악보는 읽기 쉽게 박자를 고르게 적고, 「그날의 연주 그대로」에서는 실제 시간대로 움직이게 했어요.</li>
+<li>같은 곡의 다른 채보: <a href="pk-song1-2009.html">피클 채보</a> · <a href="song1-2009.html">윈도우10 채보</a></li>
+</ul>
+<p class="small">ⓒ 작곡·연주 박근성 (성실피아노) · 무단 복제·편곡·사용을 금합니다. · 채보·페이지: 진실이 (Aside_삼성) · 피아노 소리: Salamander Grand Piano (Yamaha C5 녹음, Alexander Holm, CC BY 3.0)</p>
+</div>
+</div>
+<audio id="orig" src="media/jinsil-song1-2009-orig.mp3" preload="auto"></audio>
+<script id="song" type="application/json">{"bars":[{"sig":4,"key":0,"ts":"4/4","ch":"C"},{"sig":4,"key":0,"ts":"4/4","ch":"C"},{"sig":2,"key":0,"ts":"2/4","ch":"C"},{"sig":4,"key":0,"ts":"4/4","ch":"C"},{"sig":4,"key":0,"ts":"4/4","ch":"G7"},{"sig":4,"key":0,"ts":"4/4","ch":"C"},{"sig":4,"key":0,"ts":"4/4","ch":"F"},{"sig":4,"key":0,"ts":"4/4","ch":"G"},{"sig":4,"key":0,"ts":"4/4","ch":"C"},{"sig":4,"key":0,"ts":"4/4","ch":"G"},{"sig":4,"key":0,"ts":"4/4","ch":"F"},{"sig":4,"key":0,"ts":"4/4","ch":"G"},{"sig":4,"key":0,"ts":"4/4","ch":""},{"sig":2,"key":0,"ts":"2/4","ch":""},{"sig":4,"key":0,"ts":"4/4","ch":"F"},{"sig":4,"key":0,"ts":"4/4","ch":"G"},{"sig":4,"key":0,"ts":"4/4","ch":"G → C"}],"rh":[["G5:q","E5:q","F5:e","E5:e","D5:q"],["C5:q","D5:q","E5:h~"],["E5:h"],["G5:q","G5:q","E5:h"],["F5:e","B5:e","D6:h","r:q"],["E6:q","D6:q","C6:h"],["F6:q","F6:q","r:h"],["D6:q","D6:q","r:h"],["E6:q","G6:q","E6:q","C6:q"],["D6:h","r:h"],["F7:q","F7:q","r:h"],["r:w"],["D7:q","D7:q","r:q","F6+F7:q"],["G6:e","F6:e","r:q"],["A6:q","A6:q","r:h"],["r:q","B6:q","B6:q","B6:e","F7:e"],["r:q","D7:q","C7:h"]],"lh":[["C3:q","C3+E3+G3:q","G2+G3:q","G3+D4:q"],["C3:q","E3+G3:q","C3+E3+G3:q","C3+E3+G3:q"],["E3+G3:q","C3:q"],["C4:q","C3:e","E3:e","G3:e","C4:dq"],["G3:e","B3:e","D4:e","G4:e","B4:e","D5:e","G5:q"],["C4:q","C4+E4+G4:q","C4+E4+G4:h"],["F3:e","A3:e","C4:e","F4:e","C4:e","A3:e","F3:e","A3:e"],["G3:e","B3:e","D4:e","G4:e","D4:e","B3:e","G3:e","B3:e"],["C3:e","E3:e","G3:e","C4:e","G3:e","E3:e","C3:e","E3:e"],["G3:e","B3+D4:e","G4:e","B4:e","D5:e","G5:dq"],["F4:e","A4:e","C5:e","F5:e","C5:e","A4:e","F4:e","A4:e"],["G4:e","B4:e","D5:e","G5:e~","G5:h"],["r:w"],["r:h"],["F3:e","A3:e","C4:e","F4:e","A4:e","C5:e","F5:q"],["G4:e","B4:e","D5:e","G5:e","D5:e","B4:e","G4:e","B4:e"],["D5+G5:h","C4:s","E4+G4:s","C5:s","E5:s","G5:s","C6:de"]],"notes":[{"h":"R","m":79,"g":0,"len":1,"k":0,"t":0.945,"i":0,"b":0,"d":0.858,"r":62},{"h":"R","m":76,"g":1,"len":1,"k":4,"t":1.803,"i":1,"b":0,"d":0.643,"r":45},{"h":"R","m":77,"g":2,"len":0.5,"k":7,"t":2.446,"i":2,"b":0,"d":0.475,"r":37},{"h":"R","m":76,"g":2.5,"len":0.5,"k":10,"t":3.09,"i":3,"b":0,"d":0.214,"r":7},{"h":"R","m":74,"g":3.0,"len":1,"k":11,"t":3.304,"i":4,"b":0,"d":0.858,"r":22},{"h":"L","m":48,"g":0,"len":1,"k":0,"t":0.945,"i":0,"b":0,"d":0.858,"r":36},{"h":"L","m":48,"g":1,"len":1,"k":4,"t":1.803,"i":1,"b":0,"d":0.95,"r":22},{"h":"L","m":52,"g":1,"len":1,"k":4,"t":1.803,"i":1,"b":0,"d":0.95,"r":49},{"h":"L","m":55,"g":1,"len":1,"k":4,"t":1.803,"i":1,"b":0,"d":0.643,"r":51},{"h":"L","m":43,"g":2,"len":1,"k":7,"t":2.446,"i":2,"b":0,"d":0.95,"r":8},{"h":"L","m":55,"g":2,"len":1,"k":7,"t":2.446,"i":2,"b":0,"d":0.858,"r":30},{"h":"L","m":55,"g":3,"len":1,"k":11,"t":3.304,"i":3,"b":0,"d":0.95,"r":26},{"h":"L","m":62,"g":3,"len":1,"k":11,"t":3.304,"i":3,"b":0,"d":0.95,"r":40},{"h":"R","m":72,"g":4,"len":1,"k":15,"t":4.162,"i":5,"b":1,"d":0.644,"r":48},{"h":"R","m":74,"g":5,"len":1,"k":18,"t":4.806,"i":6,"b":1,"d":0.858,"r":24},{"h":"R","m":76,"g":6,"len":4,"k":22,"t":5.664,"i":7,"b":1,"d":3.003,"r":43},{"h":"L","m":48,"g":4,"len":1,"k":15,"t":4.162,"i":4,"b":1,"d":0.95,"r":28},{"h":"L","m":52,"g":5,"len":1,"k":18,"t":4.806,"i":5,"b":1,"d":0.858,"r":30},{"h":"L","m":55,"g":5,"len":1,"k":18,"t":4.806,"i":5,"b":1,"d":0.858,"r":21},{"h":"L","m":48,"g":6,"len":1,"k":22,"t":5.664,"i":6,"b":1,"d":0.858,"r":33},{"h":"L","m":52,"g":6,"len":1,"k":22,"t":5.664,"i":6,"b":1,"d":0.858,"r":15},{"h":"L","m":55,"g":6,"len":1,"k":22,"t":5.664,"i":6,"b":1,"d":0.858,"r":20},{"h":"L","m":48,"g":7,"len":1,"k":26,"t":6.522,"i":7,"b":1,"d":0.95,"r":18},{"h":"L","m":52,"g":7,"len":1,"k":26,"t":6.522,"i":7,"b":1,"d":0.643,"r":12},{"h":"L","m":55,"g":7,"len":1,"k":26,"t":6.522,"i":7,"b":1,"d":0.643,"r":26},{"h":"L","m":52,"g":8,"len":1,"k":29,"t":7.165,"i":8,"b":2,"d":0.95,"r":21},{"h":"L","m":55,"g":8,"len":1,"k":29,"t":7.165,"i":8,"b":2,"d":0.95,"r":33},{"h":"L","m":48,"g":9,"len":1,"k":33,"t":8.024,"i":9,"b":2,"d":0.95,"r":39},{"h":"R","m":79,"g":10,"len":1,"k":36,"t":8.667,"i":9,"b":3,"d":0.858,"r":52},{"h":"R","m":79,"g":11,"len":1,"k":40,"t":9.525,"i":10,"b":3,"d":0.643,"r":13},{"h":"R","m":76,"g":12,"len":2,"k":43,"t":10.168,"i":11,"b":3,"d":1.717,"r":24},{"h":"L","m":60,"g":10,"len":1,"k":36,"t":8.667,"i":10,"b":3,"d":0.95,"r":35},{"h":"L","m":48,"g":11,"len":0.5,"k":40,"t":9.525,"i":11,"b":3,"d":0.475,"r":21},{"h":"L","m":52,"g":11.5,"len":0.5,"k":41,"t":9.739,"i":12,"b":3,"d":0.475,"r":32},{"h":"L","m":55,"g":12.0,"len":0.5,"k":43,"t":10.168,"i":13,"b":3,"d":0.475,"r":41},{"h":"L","m":60,"g":12.5,"len":1.5,"k":45,"t":10.598,"i":14,"b":3,"d":1.425,"r":38},{"h":"R","m":77,"g":14,"len":0.5,"k":51,"t":11.885,"i":12,"b":4,"d":0.214,"r":49},{"h":"R","m":83,"g":14.5,"len":0.5,"k":52,"t":12.099,"i":13,"b":4,"d":0.429,"r":29},{"h":"R","m":86,"g":15.0,"len":2,"k":54,"t":12.528,"i":14,"b":4,"d":1.9,"r":39},{"h":"L","m":55,"g":14,"len":0.5,"k":51,"t":11.885,"i":15,"b":4,"d":0.475,"r":25},{"h":"L","m":59,"g":14.5,"len":0.5,"k":52,"t":12.099,"i":16,"b":4,"d":0.475,"r":28},{"h":"L","m":62,"g":15.0,"len":0.5,"k":54,"t":12.528,"i":17,"b":4,"d":0.475,"r":46},{"h":"L","m":67,"g":15.5,"len":0.5,"k":56,"t":12.957,"i":18,"b":4,"d":0.475,"r":39},{"h":"L","m":71,"g":16.0,"len":0.5,"k":58,"t":13.386,"i":19,"b":4,"d":0.475,"r":35},{"h":"L","m":74,"g":16.5,"len":0.5,"k":60,"t":13.815,"i":20,"b":4,"d":0.475,"r":22},{"h":"L","m":79,"g":17.0,"len":1,"k":62,"t":14.244,"i":21,"b":4,"d":0.95,"r":51},{"h":"R","m":88,"g":18,"len":1,"k":67,"t":15.316,"i":16,"b":5,"d":0.858,"r":50},{"h":"R","m":86,"g":19,"len":1,"k":71,"t":16.174,"i":17,"b":5,"d":0.644,"r":44},{"h":"R","m":84,"g":20,"len":2,"k":74,"t":16.818,"i":18,"b":5,"d":1.9,"r":27},{"h":"L","m":60,"g":18,"len":1,"k":67,"t":15.316,"i":22,"b":5,"d":0.858,"r":42},{"h":"L","m":60,"g":19,"len":1,"k":71,"t":16.174,"i":23,"b":5,"d":0.858,"r":9},{"h":"L","m":64,"g":19,"len":1,"k":71,"t":16.174,"i":23,"b":5,"d":0.858,"r":38},{"h":"L","m":67,"g":19,"len":1,"k":71,"t":16.174,"i":23,"b":5,"d":0.858,"r":37},{"h":"L","m":60,"g":20,"len":2,"k":75,"t":17.032,"i":24,"b":5,"d":1.9,"r":15},{"h":"L","m":64,"g":20,"len":2,"k":75,"t":17.032,"i":24,"b":5,"d":1.9,"r":29},{"h":"L","m":67,"g":20,"len":2,"k":75,"t":17.032,"i":24,"b":5,"d":1.9,"r":14},{"h":"R","m":89,"g":22,"len":1,"k":85,"t":19.177,"i":19,"b":6,"d":0.644,"r":45},{"h":"R","m":89,"g":23,"len":1,"k":88,"t":19.821,"i":20,"b":6,"d":0.95,"r":23},{"h":"L","m":53,"g":22,"len":0.5,"k":85,"t":19.177,"i":25,"b":6,"d":0.475,"r":40},{"h":"L","m":57,"g":22.5,"len":0.5,"k":87,"t":19.607,"i":26,"b":6,"d":0.475,"r":27},{"h":"L","m":60,"g":23.0,"len":0.5,"k":88,"t":19.821,"i":27,"b":6,"d":0.475,"r":34},{"h":"L","m":65,"g":23.5,"len":0.5,"k":90,"t":20.25,"i":28,"b":6,"d":0.475,"r":29},{"h":"L","m":60,"g":24.0,"len":0.5,"k":92,"t":20.679,"i":29,"b":6,"d":0.475,"r":19},{"h":"L","m":57,"g":24.5,"len":0.5,"k":93,"t":20.893,"i":30,"b":6,"d":0.475,"r":26},{"h":"L","m":53,"g":25.0,"len":0.5,"k":95,"t":21.323,"i":31,"b":6,"d":0.475,"r":26},{"h":"L","m":57,"g":25.5,"len":0.5,"k":97,"t":21.752,"i":32,"b":6,"d":0.475,"r":9},{"h":"R","m":86,"g":26,"len":1,"k":104,"t":23.253,"i":22,"b":7,"d":0.643,"r":52},{"h":"R","m":86,"g":27,"len":1,"k":107,"t":23.896,"i":23,"b":7,"d":0.95,"r":24},{"h":"L","m":55,"g":26,"len":0.5,"k":104,"t":23.253,"i":33,"b":7,"d":0.475,"r":43},{"h":"L","m":59,"g":26.5,"len":0.5,"k":106,"t":23.682,"i":34,"b":7,"d":0.475,"r":30},{"h":"L","m":62,"g":27.0,"len":0.5,"k":108,"t":24.111,"i":35,"b":7,"d":0.475,"r":47},{"h":"L","m":67,"g":27.5,"len":0.5,"k":109,"t":24.325,"i":36,"b":7,"d":0.475,"r":24},{"h":"L","m":62,"g":28.0,"len":0.5,"k":111,"t":24.755,"i":37,"b":7,"d":0.475,"r":15},{"h":"L","m":59,"g":28.5,"len":0.5,"k":113,"t":25.183,"i":38,"b":7,"d":0.475,"r":33},{"h":"L","m":55,"g":29.0,"len":0.5,"k":115,"t":25.613,"i":39,"b":7,"d":0.475,"r":41},{"h":"L","m":59,"g":29.5,"len":0.5,"k":117,"t":26.041,"i":40,"b":7,"d":0.475,"r":16},{"h":"R","m":88,"g":30,"len":1,"k":121,"t":26.899,"i":25,"b":8,"d":0.644,"r":57},{"h":"R","m":91,"g":31,"len":1,"k":124,"t":27.543,"i":26,"b":8,"d":0.858,"r":40},{"h":"R","m":88,"g":32,"len":1,"k":128,"t":28.401,"i":27,"b":8,"d":0.643,"r":25},{"h":"R","m":84,"g":33,"len":1,"k":131,"t":29.044,"i":28,"b":8,"d":0.858,"r":36},{"h":"L","m":48,"g":30,"len":0.5,"k":122,"t":27.114,"i":41,"b":8,"d":0.475,"r":30},{"h":"L","m":52,"g":30.5,"len":0.5,"k":123,"t":27.328,"i":42,"b":8,"d":0.475,"r":26},{"h":"L","m":55,"g":31.0,"len":0.5,"k":124,"t":27.543,"i":43,"b":8,"d":0.475,"r":33},{"h":"L","m":60,"g":31.5,"len":0.5,"k":126,"t":27.972,"i":44,"b":8,"d":0.475,"r":24},{"h":"L","m":55,"g":32.0,"len":0.5,"k":128,"t":28.401,"i":45,"b":8,"d":0.475,"r":24},{"h":"L","m":52,"g":32.5,"len":0.5,"k":129,"t":28.616,"i":46,"b":8,"d":0.475,"r":25},{"h":"L","m":48,"g":33.0,"len":0.5,"k":131,"t":29.044,"i":47,"b":8,"d":0.475,"r":34},{"h":"L","m":52,"g":33.5,"len":0.5,"k":133,"t":29.474,"i":48,"b":8,"d":0.475,"r":17},{"h":"R","m":86,"g":34,"len":2,"k":135,"t":29.902,"i":29,"b":9,"d":1.9,"r":10},{"h":"L","m":55,"g":34,"len":0.5,"k":135,"t":29.902,"i":49,"b":9,"d":0.475,"r":48},{"h":"L","m":59,"g":34.5,"len":0.5,"k":137,"t":30.331,"i":50,"b":9,"d":0.475,"r":28},{"h":"L","m":62,"g":34.5,"len":0.5,"k":137,"t":30.331,"i":50,"b":9,"d":0.475,"r":44},{"h":"L","m":67,"g":35.0,"len":0.5,"k":139,"t":30.761,"i":51,"b":9,"d":0.475,"r":16},{"h":"L","m":71,"g":35.5,"len":0.5,"k":141,"t":31.189,"i":52,"b":9,"d":0.475,"r":30},{"h":"L","m":74,"g":36.0,"len":0.5,"k":142,"t":31.404,"i":53,"b":9,"d":0.475,"r":32},{"h":"L","m":79,"g":36.5,"len":1.5,"k":144,"t":31.833,"i":54,"b":9,"d":1.425,"r":26},{"h":"R","m":101,"g":38,"len":1,"k":149,"t":32.905,"i":31,"b":10,"d":0.859,"r":46},{"h":"R","m":101,"g":39,"len":1,"k":153,"t":33.764,"i":32,"b":10,"d":0.95,"r":33},{"h":"L","m":65,"g":38,"len":0.5,"k":149,"t":32.905,"i":55,"b":10,"d":0.475,"r":52},{"h":"L","m":69,"g":38.5,"len":0.5,"k":151,"t":33.334,"i":56,"b":10,"d":0.475,"r":46},{"h":"L","m":72,"g":39.0,"len":0.5,"k":153,"t":33.764,"i":57,"b":10,"d":0.475,"r":47},{"h":"L","m":77,"g":39.5,"len":0.5,"k":155,"t":34.193,"i":58,"b":10,"d":0.475,"r":23},{"h":"L","m":72,"g":40.0,"len":0.5,"k":157,"t":34.621,"i":59,"b":10,"d":0.475,"r":27},{"h":"L","m":69,"g":40.5,"len":0.5,"k":158,"t":34.836,"i":60,"b":10,"d":0.475,"r":32},{"h":"L","m":65,"g":41.0,"len":0.5,"k":160,"t":35.265,"i":61,"b":10,"d":0.475,"r":41},{"h":"L","m":69,"g":41.5,"len":0.5,"k":162,"t":35.694,"i":62,"b":10,"d":0.475,"r":18},{"h":"L","m":67,"g":42,"len":0.5,"k":170,"t":37.41,"i":63,"b":11,"d":0.475,"r":43},{"h":"L","m":71,"g":42.5,"len":0.5,"k":172,"t":37.839,"i":64,"b":11,"d":0.475,"r":42},{"h":"L","m":74,"g":43.0,"len":0.5,"k":174,"t":38.268,"i":65,"b":11,"d":0.475,"r":38},{"h":"L","m":79,"g":43.5,"len":2.5,"k":177,"t":38.911,"i":66,"b":11,"d":2.375,"r":34},{"h":"R","m":98,"g":46,"len":1,"k":191,"t":41.914,"i":35,"b":12,"d":0.859,"r":63},{"h":"R","m":98,"g":47,"len":1,"k":195,"t":42.773,"i":36,"b":12,"d":0.95,"r":34},{"h":"R","m":89,"g":49,"len":1,"k":202,"t":44.274,"i":38,"b":12,"d":0.858,"r":50},{"h":"R","m":101,"g":49,"len":1,"k":202,"t":44.274,"i":38,"b":12,"d":0.858,"r":56},{"h":"R","m":91,"g":50,"len":0.5,"k":206,"t":45.132,"i":39,"b":13,"d":0.214,"r":50},{"h":"R","m":89,"g":50.5,"len":0.5,"k":207,"t":45.346,"i":40,"b":13,"d":0.475,"r":16},{"h":"R","m":93,"g":52,"len":1,"k":213,"t":46.633,"i":42,"b":14,"d":0.859,"r":48},{"h":"R","m":93,"g":53,"len":1,"k":217,"t":47.492,"i":43,"b":14,"d":0.95,"r":23},{"h":"L","m":53,"g":52,"len":0.5,"k":213,"t":46.633,"i":70,"b":14,"d":0.475,"r":37},{"h":"L","m":57,"g":52.5,"len":0.5,"k":215,"t":47.062,"i":71,"b":14,"d":0.475,"r":23},{"h":"L","m":60,"g":53.0,"len":0.5,"k":218,"t":47.706,"i":72,"b":14,"d":0.475,"r":30},{"h":"L","m":65,"g":53.5,"len":0.5,"k":219,"t":47.92,"i":73,"b":14,"d":0.475,"r":26},{"h":"L","m":69,"g":54.0,"len":0.5,"k":221,"t":48.349,"i":74,"b":14,"d":0.475,"r":29},{"h":"L","m":72,"g":54.5,"len":0.5,"k":222,"t":48.564,"i":75,"b":14,"d":0.475,"r":23},{"h":"L","m":77,"g":55.0,"len":1,"k":224,"t":48.993,"i":76,"b":14,"d":0.95,"r":24},{"h":"R","m":95,"g":57,"len":1,"k":232,"t":50.709,"i":46,"b":15,"d":0.858,"r":23},{"h":"R","m":95,"g":58,"len":1,"k":236,"t":51.567,"i":47,"b":15,"d":0.858,"r":32},{"h":"R","m":95,"g":59,"len":0.5,"k":240,"t":52.425,"i":48,"b":15,"d":0.214,"r":29},{"h":"R","m":101,"g":59.5,"len":0.5,"k":241,"t":52.639,"i":49,"b":15,"d":0.475,"r":49},{"h":"L","m":67,"g":56,"len":0.5,"k":228,"t":49.851,"i":77,"b":15,"d":0.475,"r":50},{"h":"L","m":71,"g":56.5,"len":0.5,"k":230,"t":50.28,"i":78,"b":15,"d":0.475,"r":39},{"h":"L","m":74,"g":57.0,"len":0.5,"k":232,"t":50.709,"i":79,"b":15,"d":0.475,"r":43},{"h":"L","m":79,"g":57.5,"len":0.5,"k":234,"t":51.138,"i":80,"b":15,"d":0.475,"r":45},{"h":"L","m":74,"g":58.0,"len":0.5,"k":237,"t":51.782,"i":81,"b":15,"d":0.475,"r":24},{"h":"L","m":71,"g":58.5,"len":0.5,"k":238,"t":51.996,"i":82,"b":15,"d":0.475,"r":22},{"h":"L","m":67,"g":59.0,"len":0.5,"k":240,"t":52.425,"i":83,"b":15,"d":0.475,"r":36},{"h":"L","m":71,"g":59.5,"len":0.5,"k":241,"t":52.639,"i":84,"b":15,"d":0.475,"r":15},{"h":"R","m":98,"g":61,"len":1,"k":246,"t":53.712,"i":51,"b":16,"d":0.858,"r":53},{"h":"R","m":96,"g":62,"len":2,"k":250,"t":54.57,"i":52,"b":16,"d":1.9,"r":48},{"h":"L","m":74,"g":60,"len":2,"k":243,"t":53.069,"i":85,"b":16,"d":1.9,"r":17},{"h":"L","m":79,"g":60,"len":2,"k":243,"t":53.069,"i":85,"b":16,"d":1.9,"r":36},{"h":"L","m":60,"g":62,"len":0.25,"k":251,"t":54.785,"i":86,"b":16,"d":0.25,"r":29},{"h":"L","m":64,"g":62.25,"len":0.25,"k":252,"t":54.999,"i":87,"b":16,"d":0.25,"r":38},{"h":"L","m":67,"g":62.25,"len":0.25,"k":252,"t":54.999,"i":87,"b":16,"d":0.25,"r":19},{"h":"L","m":72,"g":62.5,"len":0.25,"k":253,"t":55.213,"i":88,"b":16,"d":0.25,"r":33},{"h":"L","m":76,"g":62.75,"len":0.25,"k":255,"t":55.642,"i":89,"b":16,"d":0.25,"r":32},{"h":"L","m":79,"g":63.0,"len":0.25,"k":256,"t":55.857,"i":90,"b":16,"d":0.25,"r":34},{"h":"L","m":84,"g":63.25,"len":0.75,"k":257,"t":56.072,"i":91,"b":16,"d":0.712,"r":41}],"anch":[[0,0.945],[1,1.803],[2,2.446],[2.5,3.09],[3.0,3.304],[4,4.162],[5,4.806],[6,5.664],[7,6.522],[8,7.165],[9,8.024],[10,8.667],[11,9.525],[11.5,9.739],[12,10.168],[12.5,10.598],[14,11.885],[14.5,12.099],[15.0,12.528],[15.5,12.957],[16.0,13.386],[16.5,13.815],[17.0,14.244],[18,15.316],[19,16.174],[20,16.818],[22,19.177],[22.5,19.607],[23,19.821],[23.5,20.25],[24.0,20.679],[24.5,20.893],[25.0,21.323],[25.5,21.752],[26,23.253],[26.5,23.682],[27,23.896],[27.5,24.325],[28.0,24.755],[28.5,25.183],[29.0,25.613],[29.5,26.041],[30,26.899],[30.5,27.328],[31,27.543],[31.5,27.972],[32,28.401],[32.5,28.616],[33,29.044],[33.5,29.474],[34,29.902],[34.5,30.331],[35.0,30.761],[35.5,31.189],[36.0,31.404],[36.5,31.833],[38,32.905],[38.5,33.334],[39,33.764],[39.5,34.193],[40.0,34.621],[40.5,34.836],[41.0,35.265],[41.5,35.694],[42,37.41],[42.5,37.839],[43.0,38.268],[43.5,38.911],[46,41.914],[47,42.773],[49,44.274],[50,45.132],[50.5,45.346],[52,46.633],[52.5,47.062],[53,47.492],[53.5,47.92],[54.0,48.349],[54.5,48.564],[55.0,48.993],[56,49.851],[56.5,50.28],[57,50.709],[57.5,51.138],[58,51.567],[58.5,51.996],[59,52.425],[59.5,52.639],[60,53.069],[61,53.712],[62,54.57],[62.25,54.999],[62.5,55.213],[62.75,55.642],[63.0,55.857],[63.25,56.072],[64,58.6]],"beats":64}</script>
+<script src="js/music-engine.js?v=20261114b"></script>
+<script src="js/jinsil-score-engine.js?v=20261225a"></script>
+<script>
+(function(){
+"use strict";
+var ME=window.ME,SE=window.SE,S=JSON.parse(document.getElementById("song").textContent),$=function(i){return document.getElementById(i);};
+var SOL=["도","도♯","레","레♯","미","파","파♯","솔","솔♯","라","라♯","시"];
+var N=S.notes,BARS=S.bars,off=[0];BARS.forEach(function(b){off.push(off[off.length-1]+b.sig);});
+var R=SE.parseBars(S.rh),L=SE.parseBars(S.lh),box=$("score"),ORIG=$("orig");
+/* ---- 박 <-> 그날의 시간 ---- */
+var AN=S.anch;
+function b2t(g){var k=0;while(k<AN.length-2&&AN[k+1][0]<=g)k++;var a=AN[k],b=AN[k+1];return a[1]+(g-a[0])*(b[1]-a[1])/(b[0]-a[0]);}
+function t2b(t){if(t<=AN[0][1])return 0;var k=0;while(k<AN.length-2&&AN[k+1][1]<=t)k++;var a=AN[k],b=AN[k+1];return Math.min(S.beats,a[0]+(t-a[1])*(b[0]-a[0])/(b[1]-a[1]));}
+function barOf(g){var b=0;while(b<BARS.length-1&&off[b+1]<=g+1e-6)b++;return b;}
+/* ---- 상태 ---- */
+var st={on:false,mode:"B",live:true,bpm:76,pos:0,t0:0,ix:0,ev:[],loop:0,bar:0,end:0};
+function live(){return st.mode==="O"||$("spd").value==="live";}
+function nT(n){return st.live?n.t:n.g*60/st.bpm;}
+function nD(n){return st.live?n.d:Math.max(.12,n.len*60/st.bpm*.95);}
+function p2b(p){return st.live?t2b(p):p*st.bpm/60;}
+function b2p(g){return st.live?b2t(g):g*60/st.bpm;}
+/* ---- 소리 ---- */
+var ctx=null,out,bufs={},keys=[],voices=[],loading=null;
+function ac(){if(!ctx){ctx=new(window.AudioContext||window.webkitAudioContext)();out=ctx.createGain();out.gain.value=.95;var c=ctx.createDynamicsCompressor();out.connect(c);c.connect(ctx.destination);}if(ctx.state==="suspended")ctx.resume();return ctx;}
+function load(){if(loading)return loading;ac();var pcs={C:0,Ds:3,Fs:6,A:9},jobs=[];
+ for(var o=2;o<=7;o++)Object.keys(pcs).forEach(function(p){var m=12*(o+1)+pcs[p];if(m<41||m>104)return;jobs.push(fetch("https://tonejs.github.io/audio/salamander/"+p+o+".mp3").then(function(r){if(!r.ok)throw 0;return r.arrayBuffer();}).then(function(b){return ctx.decodeAudioData(b);}).then(function(b){bufs[m]=b;}).catch(function(){}));});
+ loading=Promise.race([Promise.all(jobs),new Promise(function(r){setTimeout(r,9000);})]).then(function(){keys=Object.keys(bufs).map(Number);});return loading;}
+function tone(m,at,d,v){ac();var g=ctx.createGain(),near=null;Object.keys(bufs).forEach(function(k){k=+k;if(near===null||Math.abs(k-m)<Math.abs(near-m))near=k;});var s;
+ if(near!==null&&Math.abs(near-m)<=4){s=ctx.createBufferSource();s.buffer=bufs[near];s.playbackRate.value=Math.pow(2,(m-near)/12);g.gain.setValueAtTime(v,at);}
+ else{s=ctx.createOscillator();s.type="triangle";s.frequency.value=440*Math.pow(2,(m-69)/12);g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(v*.5,at+.01);g.gain.exponentialRampToValueAtTime(.01,at+d+.2);}
+ g.gain.setTargetAtTime(0,at+d,.12);s.connect(g);g.connect(out);s.start(at);s.stop(at+d+.9);voices.push([s,g]);if(voices.length>90)voices.splice(0,30);}
+function hush(){voices.forEach(function(v){try{v[1].gain.cancelScheduledValues(0);v[1].gain.setTargetAtTime(0,ctx.currentTime,.02);v[0].stop(ctx.currentTime+.15);}catch(e){}});voices=[];}
+/* ---- 재생 ---- */
+function pos(){if(!st.on)return st.pos;return st.mode==="O"?ORIG.currentTime:Math.max(0,ctx.currentTime-st.t0);}
+function hears(n){return st.mode==="B"||st.mode==="O"||st.mode===n.h;}
+function stop(){if(st.on)st.pos=pos();st.on=false;ORIG.pause();if(ctx)hush();document.querySelectorAll("[data-p]").forEach(function(b){b.classList.remove("on");});}
+var token=0;
+function start(mode,g){stop();var my=++token;st.mode=mode;st.live=live();st.bpm=+$("spd").value||76;st.loop=+$("loop").value;
+ st.bar=barOf(g);var from=g<=0?0:b2p(g)-.02;st.pos=from;
+ document.querySelector('[data-p="'+mode+'"]').classList.add("on");
+ st.end=st.loop===2?b2p(off[st.bar+1]):st.live?59.2:S.beats*60/st.bpm+1;
+ if(mode==="O"){ORIG.currentTime=from;ORIG.play().then(function(){if(my===token)st.on=true;else ORIG.pause();}).catch(function(){$("now").textContent="원본 녹음을 불러오지 못했어요. 한 번 더 눌러 주세요.";stop();});return;}
+ $("now").textContent="그랜드피아노 소리를 불러오는 중이에요…";ac();
+ load().then(function(){if(my!==token)return;st.ev=N.filter(function(n){return hears(n)&&nT(n)>=from-.01&&nT(n)<st.end-.01;}).sort(function(a,b){return nT(a)-nT(b);});st.ix=0;st.t0=ctx.currentTime+.15-from;st.on=true;});}
+setInterval(function(){if(!st.on||st.mode==="O")return;var p=ctx.currentTime-st.t0;while(st.ix<st.ev.length&&nT(st.ev[st.ix])<p+.4){var n=st.ev[st.ix++];tone(n.m,Math.max(ctx.currentTime,nT(n)+st.t0),nD(n),n.h==="R"?.8:.5);}},60);
+/* ---- 악보 ---- */
+function draw(){SE.render(box,{staves:[{clef:"treble",items:R,prefix:"R",labels:$("lab").checked,ott:true},{clef:"bass",items:L,prefix:"L",labels:$("lab").checked,autoClef:"bar"}],bars:BARS,startBar:1});lit={};lastRow=null;}
+var lit={},lastRow=null;
+function light(p,g){var now={};N.forEach(function(n){if(!hears(n))return;var a=nT(n);if(p>=a&&p<a+Math.max(.15,nD(n)))now[n.h+n.i]=n.h;});
+ Object.keys(lit).forEach(function(k){if(!now[k]&&box._nodes[k])box._nodes[k].classList.remove("onR","onL");});
+ Object.keys(now).forEach(function(k){if(!lit[k]&&box._nodes[k])box._nodes[k].classList.add("on"+now[k]);});lit=now;
+ var b=barOf(g),B=box._bars&&box._bars[b];if(!B)return;var row=box._rows[B.row],ph=row.querySelector(".ph");
+ if(lastRow!==row){if(lastRow)lastRow.querySelector(".ph").style.display="none";ph.style.display="";lastRow=row;if(st.on)box.scrollTo({top:Math.max(0,box.scrollTop+row.getBoundingClientRect().top-box.getBoundingClientRect().top-6),behavior:"smooth"});}
+ ph.setAttribute("transform","translate("+B.x(Math.min(BARS[b].sig-.001,g-off[b])).toFixed(1)+",0)");}
+box.addEventListener("click",function(e){var b=SE.barFromClick(box,e);if(b!=null)start(st.mode,off[b]);});
+/* ---- 떨어지는 음표 + 건반 ---- */
+var cv=$("stage"),cx=cv.getContext("2d"),W=0,H=0,LO=43,HI=101,K={},KH=0,css=getComputedStyle(document.documentElement),CR=css.getPropertyValue("--rh").trim(),CL=css.getPropertyValue("--lh").trim();
+function black(m){return[1,3,6,8,10].indexOf(m%12)>=0;}
+function size(){var d=Math.min(2,window.devicePixelRatio||1);W=cv.clientWidth;H=W<600?400:460;cv.style.height=H+"px";cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);var w=0,m;for(m=LO;m<=HI;m++)if(!black(m))w++;var kw=W/w,x=0;KH=W<600?92:120;K={};for(m=LO;m<=HI;m++){if(black(m))K[m]={x:x-kw*.32,w:kw*.64,b:1};else{K[m]={x:x,w:kw};x+=kw;}}}
+function paint(){var p=pos(),g=Math.max(0,p2b(p));
+ if(st.on&&p>=st.end){if(st.loop===2){start(st.mode,off[st.bar]);}else if(st.loop===1){start(st.mode,0);}else{stop();st.pos=0;p=0;g=0;$("now").textContent="끝났어요. 다시 들으려면 단추를 누르세요.";}}
+ var sig=[st.on,p,g,W,st.mode,st.live,st.bpm,Object.keys(press).join()].join("|");if(!st.on&&sig===lastSig){requestAnimationFrame(paint);return;}lastSig=sig;
+ var top=H-KH,SP=3.2,on={};cx.fillStyle="#10131c";cx.fillRect(0,0,W,H);
+ cx.strokeStyle="rgba(255,255,255,.10)";cx.fillStyle="rgba(255,255,255,.5)";cx.font="bold 11px sans-serif";cx.textAlign="left";
+ BARS.forEach(function(b,i){var y=top-(b2p(off[i])-p)/SP*top;if(y>0&&y<top){cx.beginPath();cx.moveTo(0,y);cx.lineTo(W,y);cx.stroke();cx.fillText((i+1)+"마디",4,y-4);}});
+ N.forEach(function(n){var a=nT(n),d=nD(n);if(a>p+SP||a+d<p-.1)return;var k=K[n.m],y1=top-(a-p)/SP*top,h=Math.max(12,d/SP*top-2),c=n.h==="R"?CR:CL,play=p>=a&&p<a+Math.max(.15,d);
+  cx.save();cx.beginPath();cx.rect(0,0,W,top);cx.clip();cx.globalAlpha=hears(n)?1:.18;cx.fillStyle=c;var w=Math.max(7,k.w-2),x=k.x+k.w/2-w/2;cx.beginPath();if(cx.roundRect)cx.roundRect(x,y1-h,w,h,4);else cx.rect(x,y1-h,w,h);cx.fill();
+  if(W>=600||w>11){cx.fillStyle="#fff";cx.font="bold 11px sans-serif";cx.textAlign="center";if(h>13)cx.fillText(SOL[n.m%12],x+w/2,y1-4);}cx.restore();if(play&&hears(n))on[n.m]=c;});
+ for(var pass=0;pass<2;pass++)for(var m=LO;m<=HI;m++){var k=K[m];if(!!k.b!==!!pass)continue;cx.fillStyle=on[m]||(press[m]?"#f0a020":pass?"#1a1a1f":"#fbf8f1");cx.fillRect(k.x+.5,top,k.w-1,pass?KH*.62:KH);
+  if(!pass&&(W>=600||m%12===0)){cx.fillStyle=on[m]?"#fff":"#777";cx.font=(W<600?9:11)+"px sans-serif";cx.textAlign="center";cx.fillText(SOL[m%12],k.x+k.w/2,H-7);}}
+ cx.fillStyle="#f0a020";cx.fillRect(0,top-2,W,3);
+ light(p,g);var b=barOf(g);if(st.on){$("now").textContent="▶ "+(b+1)+" / 17마디"+(BARS[b].ch?" · "+BARS[b].ch+" 화음":"")+" · "+({B:"양손",R:"오른손 멜로디",L:"왼손 반주",O:"2009년 원본 녹음"}[st.mode]);if(document.activeElement!==$("prog"))$("prog").value=Math.round(g/S.beats*1000);}
+ requestAnimationFrame(paint);}
+var press={},lastSig="";
+cv.addEventListener("pointerdown",function(e){var r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top-(H-KH);if(y<0)return;var hit=null;for(var m=LO;m<=HI;m++){var k=K[m];if(x>=k.x&&x<k.x+k.w&&(k.b?y<KH*.62:hit===null))hit=m;}if(hit===null)return;ac();load();tone(hit,ctx.currentTime,1.2,.8);press[hit]=1;setTimeout(function(){delete press[hit];},350);$("now").textContent="방금 누른 건반: "+SOL[hit%12];});
+document.querySelectorAll("[data-p]").forEach(function(b){b.onclick=function(){if(st.on&&st.mode===b.dataset.p){token++;stop();return;}var g=p2b(st.pos);start(b.dataset.p,g>=S.beats-.2?0:g);};});
+$("stop").onclick=function(){token++;stop();st.pos=0;$("prog").value=0;$("now").textContent="처음으로 돌아왔어요.";};
+function redo(){var g=p2b(pos()),was=st.on;stop();st.live=live();st.bpm=+$("spd").value||76;st.pos=g<=0?0:b2p(g);if(was)start(st.mode,g);}
+$("spd").onchange=redo;$("loop").onchange=redo;$("lab").onchange=function(){draw();lastSig="";};
+$("prog").onchange=function(){var g=this.value/1000*S.beats,was=st.on;this.blur();if(was)start(st.mode,g);else st.pos=b2p(g);};
+var rt;addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){size();draw();lastSig="";},200);});
+size();draw();paint();window.__song={st:st,pos:pos,bufs:bufs};
+})();
+</script>
+</body>
+</html>
