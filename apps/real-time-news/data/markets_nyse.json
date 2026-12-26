@@ -30,7 +30,7 @@
       "value": 2701.3967,
       "change": 12.616943,
       "changePercent": 0.4692442,
-      "previousClose": 2688.78
+      "previousClose": 2688.7798
     },
     {
       "name": "VIX 공포지수",
@@ -125,7 +125,7 @@
       "volume": "1.50M"
     }
   ],
-  "updatedAt": "2026-12-25T14:43:32.440Z",
+  "updatedAt": "2026-12-26T06:18:40.861Z",
   "marketStatus": "장마감",
   "isRealtime": false
 }

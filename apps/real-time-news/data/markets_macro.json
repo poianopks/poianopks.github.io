@@ -1,8 +1,8 @@
 {
   "fearGreed": 68,
   "fearGreedLabel": "탐욕",
-  "usdKrw": 1342.14,
-  "usdKrwChange": 0.6871847,
+  "usdKrw": 1332.78,
+  "usdKrwChange": -0.0150003135,
   "gold": 3646.7,
   "goldChangePercent": 0.7765393,
   "oil": 80.93,
@@ -11,5 +11,5 @@
   "erpLabel": "고평가",
   "spyPE": 22.45547,
   "yield10y": 5.028,
-  "updatedAt": "2026-12-25T14:43:33.877Z"
+  "updatedAt": "2026-12-26T06:18:42.471Z"
 }

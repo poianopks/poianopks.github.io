@@ -9,7 +9,7 @@
       "price": 183700,
       "change": 2900,
       "changePercent": 1.6039822,
-      "volume": "13.60M",
+      "volume": "12.22M",
       "week52High": 374500,
       "week52Low": 112400,
       "distFromHigh": -50.9479305740988,
@@ -29,7 +29,7 @@
       "price": 1178000,
       "change": 1000,
       "changePercent": 0.084961765,
-      "volume": "1.94M",
+      "volume": "1.82M",
       "week52High": 2987000,
       "week52Low": 590000,
       "distFromHigh": -60.56243722798796,
@@ -273,7 +273,7 @@
       "description": "마이크론 -1.41% 약세 — 메모리 재고 부담·가격 하락 우려"
     }
   ],
-  "updatedAt": "2026-12-25T14:43:41.100Z",
+  "updatedAt": "2026-12-26T06:18:50.666Z",
   "marketStatus": "장마감",
   "isRealtime": false
 }

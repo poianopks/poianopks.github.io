@@ -10,7 +10,7 @@
     "value": 737.23,
     "change": -3.3000488,
     "changePercent": -0.44563335,
-    "previousClose": 744.27
+    "previousClose": 740.53
   },
   "bondYield10y": 5.028,
   "bondYield30y": 5.432,
@@ -185,6 +185,6 @@
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2026-12-25T14:43:36.488Z",
+  "updatedAt": "2026-12-26T06:18:45.420Z",
   "isRealtime": false
 }
