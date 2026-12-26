@@ -167,12 +167,12 @@ function hears(n){return st.mode===n.h||"BOM".indexOf(st.mode)>=0;}
 function pos(){return st.on?Math.max(0,ctx.currentTime-st.t0):st.pos;}
 function halt(){if(st.on)st.pos=pos();st.on=false;st.tok++;hush();if(st.os){try{st.os.stop();}catch(e){}st.os=null;}$("go").textContent="▶ 듣기";}
 function origSrc(from,at){if(!buf.o||T.bpm||T.rate!==1)return;var s=ctx.createBufferSource();s.buffer=buf.o;s.connect(bus.O);s.start(at,Math.max(0,from+(buf.shift||0)));st.os=s;}
-function play(from){
+function play(from,bar){
   halt();var my=st.tok;ac();st.pos=from;$("go").textContent="⏸ 멈춤";say("피아노 소리를 불러오는 중이에요.");
   var need=st.mode==="O"||st.mode==="M"?Promise.all([load(),buf.op]):load();
   need.then(function(){
     if(my!==st.tok)return;if((st.mode==="O"||st.mode==="M")&&!buf.o){say("원본 녹음을 불러오지 못했어요. 한 번 더 눌러 주세요.");$("go").textContent="▶ 듣기";loading=null;return;}
-    st.loop=+$("lp").value;st.bar=barOf(t2g(from+.001));st.ev=sorted().filter(function(n){return nt(n)>=from-.015;});st.ix=0;
+    st.loop=+$("lp").value;st.bar=bar==null?barOf(t2g(from+.03)):bar;st.ev=sorted().filter(function(n){return nt(n)>=from-.015;});st.ix=0;
     var at=ctx.currentTime+.12;st.t0=at-from;st.on=true;origSrc(from,at);gains();feed();
     if(!buf.o&&buf.op)buf.op.then(function(){if(my===st.tok&&st.on&&!st.os&&buf.o){var q=ctx.currentTime+.08;origSrc(q-st.t0,q);gains();}});
   }).catch(function(){if(my===st.tok){say("소리를 불러오지 못했어요. 인터넷을 확인하고 다시 눌러 주세요.");$("go").textContent="▶ 듣기";}});
@@ -264,7 +264,7 @@ function light(p,g){
   for(k in now)if(!lit[k])(view.nodes[k]||[]).forEach(function(e){e.classList.add("on");});lit=now;
   var b=barOf(Math.min(g,END8-.001)),B=view.bars[b];if(!B)return;
   var x=interp(B.cols.map(function(c,i){return[c,B.xs[i]];}),g-b*8,0,1)+5,ph=view.phs[B.row];
-  if(view.last!==B.row){view.phs.forEach(function(q){q.style.display="none";});ph.style.display="";view.last=B.row;if(view.all&&st.on){var sv=view.svgs[B.row];$("sc").scrollTo({top:sv.offsetTop-6,behavior:"smooth"});}}
+  if(view.last!==B.row){view.phs.forEach(function(q){q.style.display="none";});ph.style.display="";view.last=B.row;if(view.all&&st.on){var bx=$("sc");bx.scrollTo({top:bx.scrollTop+view.svgs[B.row].getBoundingClientRect().top-bx.getBoundingClientRect().top-6,behavior:"smooth"});}}
   ph.setAttribute("transform","translate("+x.toFixed(1)+",0)");
   if(!view.all&&st.on)$("sc").scrollLeft=x-$("sc").clientWidth*.3;
 }
@@ -299,7 +299,7 @@ function draw(p){
 var sig="";
 function tick(){
   var p=pos();
-  if(st.on&&p>=stopAt()){if(st.loop===2){var q=g2t(st.bar*8);halt();play(Math.max(0,q-.02));}else if(st.loop===1){halt();play(0);}else{halt();st.pos=0;say("끝났어요. 다시 들으려면 듣기를 누르세요.");}p=st.pos;}
+  if(st.on&&p>=stopAt()){if(st.loop===2){var bb=st.bar;halt();play(Math.max(0,g2t(bb*8)-.02),bb);}else if(st.loop===1){halt();play(0);}else{halt();st.pos=0;say("끝났어요. 다시 들으려면 듣기를 누르세요.");}p=st.pos;}
   var g=t2g(p),k=[st.on,p,W,st.mode,big,T.rate,T.bpm,Object.keys(press).length,view.all].join();
   if(st.on||k!==sig||(big&&cam&&Math.abs(cam[0]-cam[2])+Math.abs(cam[1]-cam[3])>.02)){sig=k;draw(p);light(p,g);
     if(st.on){say((barOf(g)+1)+" / "+NB+"마디 · "+S.ch[barOf(g)]+" 화음 · "+{B:"양손",R:"오른손 멜로디",L:"왼손 반주",O:"2009년 원본 녹음",M:"원본과 피아노 함께"}[st.mode]);}
@@ -319,10 +319,10 @@ $("sp").onchange=function(){var o=st.mode==="O"||st.mode==="M";if(o&&this.value!
 $("lp").onchange=function(){st.loop=+this.value;st.bar=barOf(t2g(pos()));};
 $("bar").oninput=function(){drag=true;if(!st.on){st.pos=this.value/1000*total();sig="";}};
 $("bar").onchange=function(){drag=false;var t=this.value/1000*total();if(st.on)play(t);else{st.pos=t;sig="";}};
-$("vw").onclick=function(){view.all=!view.all;this.setAttribute("aria-pressed",view.all);this.textContent=view.all?"흐르는 악보로":"전체 악보 펼치기";build();sig="";};
+$("vw").onclick=function(){view.all=!view.all;this.setAttribute("aria-pressed",view.all);this.textContent=view.all?"흐르는 악보로":"전체 악보 펼치기";build();$("sc").scrollLeft=0;$("sc").scrollTop=0;sig="";};
 $("zm").onclick=function(){big=!big;this.setAttribute("aria-pressed",big);this.textContent=big?"건반 전체":"건반 크게";sig="";};
 $("nm").onchange=function(){build();sig="";};
-$("sc").onclick=function(e){var v=e.target.closest("svg");if(!v)return;var r=v.getBoundingClientRect(),x=e.clientX-r.left,row=+v.dataset.r;for(var i=0;i<NB;i++){var B=view.bars[i];if(B.row===row&&x>=B.x0&&x<B.x1){play(Math.max(0,g2t(i*8)-.02));return;}}};
+$("sc").onclick=function(e){var v=e.target.closest("svg");if(!v)return;var r=v.getBoundingClientRect(),x=e.clientX-r.left,row=+v.dataset.r;for(var i=0;i<NB;i++){var B=view.bars[i];if(B.row===row&&x>=B.x0&&x<B.x1){play(Math.max(0,g2t(i*8)-.02),i);return;}}};
 $("sc").onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();$("go").click();}};
 cv.addEventListener("pointerdown",function(e){var r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top-(H-KH);if(y<0||!cam)return;var kw=W/(cam[1]-cam[0]),hit=null;for(var m=LO;m<=HI;m++){var a=(wi(m)-cam[0])*kw;if(black(m)?(y<KH*.62&&x>=a+kw*.2&&x<a+kw*.8):(x>=a&&x<a+kw&&hit===null))hit=m;}
   if(hit===null)return;press[hit]=1;setTimeout(function(){delete press[hit];},380);ac();load().then(function(){tone(hit,ctx.currentTime+.005,1.4,-7,"K");});if(!st.on)say("방금 누른 건반은 "+SOL[hit%12]+"예요.");});
