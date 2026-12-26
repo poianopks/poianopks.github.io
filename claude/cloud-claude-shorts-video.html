@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>클라우드 클로드코드 쇼츠 — 3D·SVG 화면</title>
+<title>클라우드 C로드코드 쇼츠 — 3D·SVG 화면</title>
 <meta name="robots" content="noindex"/>
 <style>
 html,body{margin:0;background:#03040f}
@@ -33,7 +33,7 @@ body{display:grid;place-items:center;min-height:100vh}
 <body>
 <div id="wrap"><div id="stage">
   <canvas id="gl" width="1080" height="830"></canvas>
-  <div id="top"><div class="a">🎹 성실피아노 010-8756-8740</div><div class="b">왕초보 1분 · 클라우드 클로드코드 + GitHub</div></div>
+  <div id="top"><div class="a">🎹 성실피아노 010-8756-8740</div><div class="b">왕초보 1분 · 클라우드 C로드코드 + GitHub</div></div>
   <div id="title"></div>
   <div id="svgbox">
 <!-- hook: 컴퓨터 ✕ / 스마트폰 ✓ -->
@@ -59,7 +59,7 @@ body{display:grid;place-items:center;min-height:100vh}
     <circle cx="540" cy="225" r="34" fill="#e8835a"/><circle cx="527" cy="218" r="5" fill="#fff"/><circle cx="553" cy="218" r="5" fill="#fff"/><path d="M526 235 q14 12 28 0" class="ln" stroke="#fff" stroke-width="5"/>
   </g>
   <text x="540" y="400" text-anchor="middle" class="t2">구름 위 컴퓨터에서</text>
-  <text x="540" y="460" text-anchor="middle" class="t3">AI 클로드가 직접 일해요
+  <text x="540" y="460" text-anchor="middle" class="t3">AI C로드가 직접 일해요
     <animate attributeName="opacity" values="0;1" begin="2s" dur=".5s" fill="freeze"/></text>
 </svg>
 <!-- pcoff -->
@@ -130,9 +130,9 @@ body{display:grid;place-items:center;min-height:100vh}
 </svg>
 <!-- vault -->
 <svg id="sv-vault" viewBox="0 0 1080 520">
-  <g transform="translate(180,200)"><path d="M-110 40 a60 60 0 0 1 40 -110 a80 80 0 0 1 150 -10 a60 60 0 0 1 30 120 z" fill="#fff" fill-opacity=".15" stroke="#fff" stroke-width="10"/><text y="140" text-anchor="middle" class="t3">클라우드 클로드</text></g>
+  <g transform="translate(180,200)"><path d="M-110 40 a60 60 0 0 1 40 -110 a80 80 0 0 1 150 -10 a60 60 0 0 1 30 120 z" fill="#fff" fill-opacity=".15" stroke="#fff" stroke-width="10"/><text y="140" text-anchor="middle" class="t3">클라우드 C로드</text></g>
   <g transform="translate(540,200)"><rect x="-100" y="-100" width="200" height="200" rx="24" fill="#161b22" stroke="#ffd166" stroke-width="10"/><circle r="45" fill="none" stroke="#8b93c9" stroke-width="10"/><path d="M-14 -6 v-18 a14 14 0 0 1 28 0 v18" class="ln" stroke="#ffd166" stroke-width="8"/><rect x="-22" y="-6" width="44" height="34" rx="6" fill="#ffd166"/><text y="150" text-anchor="middle" class="t3">🔒 비공개 금고</text></g>
-  <g transform="translate(900,200)"><path d="M-100 0 L0 -90 L100 0" class="ln" stroke="#6ec3ff" stroke-width="12"/><rect x="-80" y="0" width="160" height="100" fill="#141a40" stroke="#6ec3ff" stroke-width="10"/><rect x="-40" y="25" width="80" height="50" rx="6" fill="#6ec3ff"/><text y="150" text-anchor="middle" class="t3">집 컴퓨터 클로드</text></g>
+  <g transform="translate(900,200)"><path d="M-100 0 L0 -90 L100 0" class="ln" stroke="#6ec3ff" stroke-width="12"/><rect x="-80" y="0" width="160" height="100" fill="#141a40" stroke="#6ec3ff" stroke-width="10"/><rect x="-40" y="25" width="80" height="50" rx="6" fill="#6ec3ff"/><text y="150" text-anchor="middle" class="t3">집 컴퓨터 C로드</text></g>
   <g><rect x="-30" y="-24" width="60" height="48" rx="6" fill="#ffd166"/><text y="12" text-anchor="middle" font-size="30">🎵</text>
     <animateMotion path="M260 120 L540 120 L820 120" dur="2s" begin=".6s" repeatCount="indefinite"/></g>
   <text x="540" y="470" text-anchor="middle" class="t2">안전하게 주고받기</text>
@@ -184,11 +184,11 @@ function label(txt,col,w){var c=document.createElement("canvas");c.width=512;c.h
   var s=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),transparent:true,depthTest:false}));s.scale.set(w||4,(w||4)/4,1);return s;}
 /* 별 */
 (function(){var g=new THREE.BufferGeometry(),p=[],sd=7;function r(){sd=(sd*16807)%2147483647;return sd/2147483647;}for(var i=0;i<500;i++)p.push((r()-.5)*70,(r()-.2)*40,-15-r()*30);g.setAttribute("position",new THREE.Float32BufferAttribute(p,3));scene.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xfff6dc,size:.15})));})();
-/* 구름 + 클로드 */
+/* 구름 + C로드 */
 var cloud=new THREE.Group();[[0,0,0,1.6],[-1.7,-.35,0,1.15],[1.7,-.3,0,1.2],[-.8,.7,0,1.15],[.9,.65,.1,1.05],[0,-.6,.4,1.2]].forEach(function(a){var m=new THREE.Mesh(new THREE.SphereGeometry(a[3],28,20),std(0xffffff,{e:0x8899ff,ei:.18,r:.8}));m.position.set(a[0],a[1],a[2]);cloud.add(m);});
 var sun=new THREE.Mesh(new THREE.SphereGeometry(.62,28,20),std(0xe8835a,{e:0xe8835a,ei:.5}));sun.position.set(0,.1,1.55);cloud.add(sun);
 [-.22,.22].forEach(function(x){var e=new THREE.Mesh(new THREE.SphereGeometry(.09,12,10),new THREE.MeshBasicMaterial({color:0xffffff}));e.position.set(x,.22,2.1);cloud.add(e);});
-var cl=label("클라우드 클로드","#ffd166",4.6);cl.position.set(0,-1.9,1);cloud.add(cl);
+var cl=label("클라우드 C로드","#ffd166",4.6);cl.position.set(0,-1.9,1);cloud.add(cl);
 cloud.position.set(0,5.2,0);scene.add(cloud);
 /* 스마트폰 */
 var phone=new THREE.Group();var pb=new THREE.Mesh(new THREE.BoxGeometry(2.1,4,.28),std(0x141a40,{m:.4,r:.3}));phone.add(pb);
@@ -197,7 +197,7 @@ var scr=new THREE.Mesh(new THREE.PlaneGeometry(1.86,3.6),new THREE.MeshBasicMate
 var rim=new THREE.Mesh(new THREE.BoxGeometry(2.2,4.1,.2),std(0xffd166,{m:.6,r:.3,e:0xffd166,ei:.2}));rim.position.z=-.06;phone.add(rim);
 var pl=label("내 스마트폰","#ffd166",3.6);pl.position.set(0,-2.6,0);phone.add(pl);
 phone.position.set(0,-.6,1);scene.add(phone);
-function drawScreen(n){var x=scrX;x.fillStyle="#0d1236";x.fillRect(0,0,256,480);x.fillStyle="#ffd166";x.font="900 22px sans-serif";x.textAlign="center";x.fillText("Claude",128,34);
+function drawScreen(n){var x=scrX;x.fillStyle="#0d1236";x.fillRect(0,0,256,480);x.fillStyle="#ffd166";x.font="900 22px sans-serif";x.textAlign="center";x.fillText("C로드",128,34);
   var B=[["악보 만들어 줘",1],["🎼 완성!",0],["3D 영상!",1],["🎹 완성!",0],["홈페이지!",1],["🌐 완성!",0]];
   for(var i=0;i<Math.min(n,B.length);i++){var me=B[i][1],y=60+i*66;x.fillStyle=me?"#ffd166":"#6ec3ff";var w=170;x.beginPath();x.roundRect?x.roundRect(me?256-w-12:12,y,w,50,16):x.rect(me?256-w-12:12,y,w,50);x.fill();x.fillStyle="#06102a";x.font="900 22px sans-serif";x.fillText(B[i][0],me?256-w/2-12:12+w/2,y+33);}
   scrT.needsUpdate=true;}

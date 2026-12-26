@@ -71,7 +71,7 @@ function setCard(txt){var t=canvasTex(1024,368,function(x,w,h){var g=x.createLin
   var fs=L.length>1?118:140;x.font="900 "+fs+"px Noto Sans KR, sans-serif";var mw=Math.max.apply(null,L.map(function(q){return x.measureText(q).width;}));if(mw>w-90){fs=Math.floor(fs*(w-90)/mw);x.font="900 "+fs+"px Noto Sans KR, sans-serif";}
   L.forEach(function(s,i){var y=h/2+(i-(L.length-1)/2)*134;x.lineWidth=16;x.strokeStyle="#05061a";x.strokeText(s,w/2,y+6);x.fillStyle=i===L.length-1&&L.length>1?"#ffd166":"#ffffff";x.fillText(s,w/2,y);});});
   cardBox.material[4].map=t;cardBox.material[4].needsUpdate=true;}
-/* ---------- 구름 + 클로드 ---------- */
+/* ---------- 구름 + C로드 ---------- */
 var cloud=new THREE.Group();[[0,0,0,1.6],[-1.7,-.35,0,1.15],[1.7,-.3,0,1.2],[-.8,.7,0,1.15],[.9,.65,.1,1.05],[0,-.6,.4,1.2],[0,.2,-.8,1.3]].forEach(function(a){var m=sh(new THREE.Mesh(new THREE.SphereGeometry(a[3],32,22),std(0xffffff,{e:0x8899ff,ei:.15,r:.85})));m.position.set(a[0],a[1],a[2]);cloud.add(m);});
 var sun=new THREE.Mesh(new THREE.SphereGeometry(.68,32,22),std(0xe8835a,{e:0xe8835a,ei:.55}));sun.position.set(0,.1,1.6);cloud.add(sun);
 [-.24,.24].forEach(function(x){var e=new THREE.Mesh(new THREE.SphereGeometry(.1,12,10),new THREE.MeshBasicMaterial({color:0xffffff}));e.position.set(x,.24,2.22);cloud.add(e);});
@@ -88,7 +88,7 @@ function drawJoin(n){var x=scrC.getContext("2d");x.fillStyle="#f6f8fa";x.fillRec
   x.fillStyle="#24292f";x.font="900 30px sans-serif";x.fillText("무료 가입",150,120);
   var R2=[["📧 이메일",n>0],["🔑 비밀번호",n>1],["🙂 사용자 이름",n>2]];R2.forEach(function(r,i){x.fillStyle="#fff";rr(x,24,150+i*90,252,66,14);x.fill();x.strokeStyle="#d0d7de";x.lineWidth=3;x.stroke();x.fillStyle="#24292f";x.font="800 24px sans-serif";x.textAlign="left";x.fillText(r[0],40,192+i*90);if(r[1]){x.fillStyle="#2da44e";x.font="900 34px sans-serif";x.fillText("✓",236,194+i*90);}});
   x.textAlign="center";x.fillStyle=n>3?"#2da44e":"#94d3a2";rr(x,24,440,252,74,18);x.fill();x.fillStyle="#fff";x.font="900 32px sans-serif";x.fillText(n>3?"가입 완료! 🎉":"Sign up",150,488);scrT.needsUpdate=true;}
-function drawScreen(n){var x=scrC.getContext("2d");x.fillStyle="#0d1236";x.fillRect(0,0,300,560);x.fillStyle="#ffd166";x.font="900 28px sans-serif";x.textAlign="center";x.fillText("Claude",150,42);
+function drawScreen(n){var x=scrC.getContext("2d");x.fillStyle="#0d1236";x.fillRect(0,0,300,560);x.fillStyle="#ffd166";x.font="900 28px sans-serif";x.textAlign="center";x.fillText("C로드",150,42);
   var B=[["악보 만들어 줘",1],["🎼 완성!",0],["영상도!",1],["🎬 완성!",0],["홈페이지!",1],["🌐 완성!",0]];
   for(var i=0;i<Math.min(n,6);i++){var me=B[i][1],y=70+i*78,w=190;x.fillStyle=me?"#ffd166":"#6ec3ff";rr(x,me?300-w-14:14,y,w,60,20);x.fill();x.fillStyle="#06102a";x.font="900 26px sans-serif";x.fillText(B[i][0],me?300-w/2-14:14+w/2,y+40);}
   scrT.needsUpdate=true;}

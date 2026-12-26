@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>클라우드 클로드코드 쇼츠 왕초보판 — 입체 3D 화면</title>
+<title>클라우드 C로드코드 쇼츠 왕초보판 — 입체 3D 화면</title>
 <meta name="robots" content="noindex"/>
 <style>
 html,body{margin:0;background:#03040f}
@@ -25,7 +25,7 @@ body{display:grid;place-items:center;min-height:100vh}
 <body>
 <div id="wrap"><div id="stage">
   <canvas id="gl" width="1080" height="1920"></canvas>
-  <div id="top"><div class="a">🎹 성실피아노 010-8756-8740</div><div class="b">왕초보 · 스마트폰 하나로 클로드 + GitHub</div></div>
+  <div id="top"><div class="a">🎹 성실피아노 010-8756-8740</div><div class="b">왕초보 · 스마트폰 하나로 C로드 + GitHub</div></div>
   <div id="dots"></div>
   <div id="cap"></div>
   <canvas id="kb" width="1080" height="150"></canvas>
@@ -70,7 +70,7 @@ function setCard(txt){var t=canvasTex(1024,368,function(x,w,h){var g=x.createLin
   var L=txt.split("\n");x.textAlign="center";x.textBaseline="middle";x.font="900 "+(L.length>1?118:140)+"px Noto Sans KR, sans-serif";
   L.forEach(function(s,i){var y=h/2+(i-(L.length-1)/2)*134;x.lineWidth=16;x.strokeStyle="#05061a";x.strokeText(s,w/2,y+6);x.fillStyle=i===L.length-1&&L.length>1?"#ffd166":"#ffffff";x.fillText(s,w/2,y);});});
   cardBox.material[4].map=t;cardBox.material[4].needsUpdate=true;}
-/* ---------- 구름 + 클로드 ---------- */
+/* ---------- 구름 + C로드 ---------- */
 var cloud=new THREE.Group();[[0,0,0,1.6],[-1.7,-.35,0,1.15],[1.7,-.3,0,1.2],[-.8,.7,0,1.15],[.9,.65,.1,1.05],[0,-.6,.4,1.2],[0,.2,-.8,1.3]].forEach(function(a){var m=sh(new THREE.Mesh(new THREE.SphereGeometry(a[3],32,22),std(0xffffff,{e:0x8899ff,ei:.15,r:.85})));m.position.set(a[0],a[1],a[2]);cloud.add(m);});
 var sun=new THREE.Mesh(new THREE.SphereGeometry(.68,32,22),std(0xe8835a,{e:0xe8835a,ei:.55}));sun.position.set(0,.1,1.6);cloud.add(sun);
 [-.24,.24].forEach(function(x){var e=new THREE.Mesh(new THREE.SphereGeometry(.1,12,10),new THREE.MeshBasicMaterial({color:0xffffff}));e.position.set(x,.24,2.22);cloud.add(e);});
@@ -83,7 +83,7 @@ var prim=new THREE.Mesh(new THREE.BoxGeometry(2.52,4.72,.22),std(0xffd166,{m:.7,
 var scrC=document.createElement("canvas");scrC.width=300;scrC.height=560;var scrT=new THREE.CanvasTexture(scrC);
 var scr=new THREE.Mesh(new THREE.PlaneGeometry(2.14,4.2),new THREE.MeshBasicMaterial({map:scrT}));scr.position.z=.17;phone.add(scr);
 scene.add(phone);
-function drawScreen(n){var x=scrC.getContext("2d");x.fillStyle="#0d1236";x.fillRect(0,0,300,560);x.fillStyle="#ffd166";x.font="900 28px sans-serif";x.textAlign="center";x.fillText("Claude",150,42);
+function drawScreen(n){var x=scrC.getContext("2d");x.fillStyle="#0d1236";x.fillRect(0,0,300,560);x.fillStyle="#ffd166";x.font="900 28px sans-serif";x.textAlign="center";x.fillText("C로드",150,42);
   var B=[["악보 만들어 줘",1],["🎼 완성!",0],["영상도!",1],["🎬 완성!",0],["홈페이지!",1],["🌐 완성!",0]];
   for(var i=0;i<Math.min(n,6);i++){var me=B[i][1],y=70+i*78,w=190;x.fillStyle=me?"#ffd166":"#6ec3ff";rr(x,me?300-w-14:14,y,w,60,20);x.fill();x.fillStyle="#06102a";x.font="900 26px sans-serif";x.fillText(B[i][0],me?300-w/2-14:14+w/2,y+40);}
   scrT.needsUpdate=true;}

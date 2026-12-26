@@ -2,7 +2,7 @@
 <html lang="ko"><head><meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="robots" content="noindex">
-<title>클로드코드 · Aside · 에고라이트 AI 협업 왕초보 맛보기 (3D 쇼츠) — Aside LG 작업방</title>
+<title>C로드코드 · AS · 에고라이트 AI 협업 왕초보 맛보기 (3D 쇼츠) — AS LG 작업방</title>
 <style>html,body{margin:0;height:100%;background:#05030d;overflow:hidden}#out{height:100%;display:block;margin:auto;aspect-ratio:9/16}</style>
 </head><body>
 <canvas id="out" width="1080" height="1920"></canvas>
@@ -43,8 +43,8 @@ function robot(col,eye,name,badge){var g=new THREE.Group();var m=new THREE.MeshS
   var lb=label(name,"#"+col.toString(16).padStart(6,"0"),"#111",name.length>4?640:420,1.4);lb.position.set(0,9.4,0);g.add(lb);
   if(badge){var b2=label(badge,"#1b1b2b","#7cffc4",560,1.0);b2.position.set(0,8.0,0);g.add(b2);}
   scene.add(g);return {g:g,arms:arms,head:head,bulb:bulb};}
-var A=robot(0x4fc3f7,"#4fc3f7","Aside");
-var C=robot(0xd97757,"#ffb08a","클로드코드","🌐 에고라이트 사용");
+var A=robot(0x4fc3f7,"#4fc3f7","AS");
+var C=robot(0xd97757,"#ffb08a","C로드코드","🌐 에고라이트 사용");
 // icons
 function iconCube(txt,bg,fg,size){var t=tex(256,256,function(x,w,h){x.fillStyle=bg;x.fillRect(0,0,w,h);x.fillStyle=fg;x.font="900 "+(txt.length>2?84:120)+"px "+FN;x.textAlign="center";x.textBaseline="middle";x.fillText(txt,w/2,h/2+6);});var m=new THREE.Mesh(new THREE.BoxGeometry(size||1.7,size||1.7,size||1.7),new THREE.MeshStandardMaterial({map:t,roughness:.4}));m.visible=false;scene.add(m);return m;}
 var IA=[iconCube("▶","#ff0033","#fff"),iconCube("N","#03c75a","#fff"),iconCube("🔑","#ffd54f","#111")];
@@ -102,10 +102,10 @@ function place(t){var sc=sceneAt(t).k;
 var out=document.getElementById("out"),X=out.getContext("2d");
 function T(txt,x,y,font,fill,stroke,lw){X.font=font;X.lineJoin="round";if(stroke){X.lineWidth=lw||8;X.strokeStyle=stroke;X.strokeText(txt,x,y);}X.fillStyle=fill;X.fillText(txt,x,y);}
 function wrap(txt,maxW,font){X.font=font;var words=txt.split(" "),lines=[],cur="";words.forEach(function(w){var tt=cur?cur+" "+w:w;if(X.measureText(tt).width>maxW&&cur){lines.push(cur);cur=w;}else cur=tt;});if(cur)lines.push(cur);return lines;}
-var CHIP={hook:"🤝 AI 협업 왕초보 맛보기",aside:"① Aside = 브라우저 담당",ego:"② 클로드코드 = 컴퓨터 담당",how:"③ 이렇게 주고받아요",pro1:"👍 장점 하나 · 사실 확인",pro2:"👍 장점 둘 · 셋",con:"💡 알아 둘 점",out:"🎉 오늘 시작해 보세요"};
+var CHIP={hook:"🤝 AI 협업 왕초보 맛보기",aside:"① AS = 브라우저 담당",ego:"② C로드코드 = 컴퓨터 담당",how:"③ 이렇게 주고받아요",pro1:"👍 장점 하나 · 사실 확인",pro2:"👍 장점 둘 · 셋",con:"💡 알아 둘 점",out:"🎉 오늘 시작해 보세요"};
 function hud(t){var s=sceneAt(t);
   var hg=X.createLinearGradient(0,0,0,330);hg.addColorStop(0,"rgba(5,3,13,.95)");hg.addColorStop(1,"rgba(5,3,13,0)");X.fillStyle=hg;X.fillRect(0,0,W,330);
-  X.textAlign="center";T("클로드코드 × Aside",W/2,150,"900 76px "+FN,"#ffd54f","#000",10);T("🌐 에고라이트와 함께하는 AI 협업",W/2,226,"900 44px "+FN,"#e9e3ff","#000",8);
+  X.textAlign="center";T("C로드코드 × AS",W/2,150,"900 76px "+FN,"#ffd54f","#000",10);T("🌐 에고라이트와 함께하는 AI 협업",W/2,226,"900 44px "+FN,"#e9e3ff","#000",8);
   var bg=X.createLinearGradient(0,H3,0,H);bg.addColorStop(0,"#120c24");bg.addColorStop(1,"#05030d");X.fillStyle=bg;X.fillRect(0,H3,W,H-H3);
   // chip
   var chip=CHIP[s.k]||"";X.font="900 46px "+FN;var cw=X.measureText(chip).width+70;X.fillStyle="rgba(255,213,79,.95)";X.beginPath();X.roundRect(W/2-cw/2,H3-50,cw,84,42);X.fill();X.fillStyle="#1a1200";X.fillText(chip,W/2,H3+8);
