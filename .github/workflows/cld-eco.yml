@@ -59,6 +59,8 @@ jobs:
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           update_once() {
+            # 늦게 시작된 실행도 옛 사본이 아닌 최신 main 위에서 갱신하도록 먼저 맞춤 (저장 충돌 방지)
+            git -C .. fetch -q origin main && git -C .. reset -q --hard origin/main || return 1
             npm run data || return 1
             npm run build || return 1
             # (if 안에서 부른 함수는 set -e가 듣지 않으므로 단계마다 실패를 직접 확인)
@@ -71,7 +73,7 @@ jobs:
                 echo "바뀐 내용 없음"
               else
                 git commit -m "cld_eco 데이터 자동 갱신 ($(date -u +%Y-%m-%dT%H:%MZ))" || exit 1
-                git pull --rebase origin main || exit 1
+                git pull --rebase -X theirs origin main || exit 1   # 그사이 다른 갱신이 올라와도 이번 자료로 저장
                 git push origin HEAD:main || exit 1
               fi
             )
