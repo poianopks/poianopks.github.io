@@ -4,8 +4,8 @@
       "name": "다우존스",
       "symbol": "^DJI",
       "value": 50539.15,
-      "change": 432.6875,
-      "changePercent": 0.86353636,
+      "change": 432.64844,
+      "changePercent": 0.86345774,
       "previousClose": 50106.5
     },
     {
@@ -20,17 +20,17 @@
       "name": "나스닥",
       "symbol": "^IXIC",
       "value": 25187.15,
-      "change": 158.1875,
-      "changePercent": 0.6320178,
-      "previousClose": 25028.963
+      "change": 158.15039,
+      "changePercent": 0.6318686,
+      "previousClose": 25029
     },
     {
       "name": "러셀 2000",
       "symbol": "^RUT",
       "value": 2701.3967,
-      "change": 12.616943,
-      "changePercent": 0.4692442,
-      "previousClose": 2688.7798
+      "change": 12.616699,
+      "changePercent": 0.4692351,
+      "previousClose": 2688.78
     },
     {
       "name": "VIX 공포지수",
@@ -62,16 +62,16 @@
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
       "price": 466.63,
-      "change": 6.42001,
-      "changePercent": 1.39502,
+      "change": 6.4200134,
+      "changePercent": 1.3950183,
       "volume": "7.26M"
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
       "price": 292.91,
-      "change": 3.48999,
-      "changePercent": 1.20586,
+      "change": 3.4899902,
+      "changePercent": 1.2058566,
       "volume": "13.25M"
     },
     {
@@ -89,15 +89,15 @@
       "name": "Tesla, Inc.",
       "price": 393.52,
       "change": -0.5,
-      "changePercent": -0.126897,
+      "changePercent": -0.12689711,
       "volume": "13.76M"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
       "price": 274.21,
-      "change": 0.970001,
-      "changePercent": 0.355,
+      "change": 0.9700012,
+      "changePercent": 0.35499972,
       "volume": "13.95M"
     },
     {
@@ -125,7 +125,7 @@
       "volume": "1.50M"
     }
   ],
-  "updatedAt": "2026-12-26T06:18:40.861Z",
+  "updatedAt": "2026-12-28T03:18:20.642Z",
   "marketStatus": "장마감",
   "isRealtime": false
 }
