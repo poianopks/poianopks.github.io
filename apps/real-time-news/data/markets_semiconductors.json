@@ -6,17 +6,17 @@
       "nameKo": "삼성전자",
       "role": "DRAM/NAND/파운드리",
       "currency": "KRW",
-      "price": 181000,
-      "change": -2700,
-      "changePercent": -1.4697877,
-      "volume": "6.11M",
+      "price": 178700,
+      "change": -5000,
+      "changePercent": -2.7218292,
+      "volume": "21.57M",
       "week52High": 374500,
       "week52Low": 118200,
-      "distFromHigh": -51.66889185580774,
-      "priceToBook": 1.95,
+      "distFromHigh": -52.283044058745,
+      "priceToBook": 1.93,
       "bps": 92903,
-      "trailingPE": 5.71,
-      "forwardPE": 4.02,
+      "trailingPE": 5.63,
+      "forwardPE": 3.96,
       "eps": 31809,
       "cnsEps": 45205
     },
@@ -26,17 +26,17 @@
       "nameKo": "SK하이닉스",
       "role": "DRAM/HBM",
       "currency": "KRW",
-      "price": 1149000,
-      "change": -29000,
-      "changePercent": -2.4617996,
-      "volume": "815.64K",
+      "price": 1134000,
+      "change": -44000,
+      "changePercent": -3.7351444,
+      "volume": "3.09M",
       "week52High": 2987000,
       "week52Low": 625000,
-      "distFromHigh": -61.53331101439572,
-      "priceToBook": 2.65,
+      "distFromHigh": -62.03548711081353,
+      "priceToBook": 2.58,
       "bps": 433826,
-      "trailingPE": 4.4,
-      "forwardPE": 3.25,
+      "trailingPE": 4.28,
+      "forwardPE": 3.16,
       "eps": 261625,
       "cnsEps": 354185
     },
@@ -238,13 +238,13 @@
   "signals": [
     {
       "label": "섹터 평균 등락",
-      "value": "-0.97%",
-      "signal": "yellow",
-      "description": "12종목 평균 -0.97% — 보합세, 방향성 탐색 중"
+      "value": "-1.15%",
+      "signal": "red",
+      "description": "12종목 평균 -1.15% — 섹터 전반 하락, 추가 약세 주의"
     },
     {
       "label": "52주 고점 거리",
-      "value": "평균 -41.76%",
+      "value": "평균 -41.84%",
       "signal": "green",
       "description": "고점 41.8% 하회 — 저가 구간 진입 가능성"
     },
@@ -273,7 +273,7 @@
       "description": "마이크론 -1.41% 약세 — 메모리 재고 부담·가격 하락 우려"
     }
   ],
-  "updatedAt": "2026-12-28T03:18:30.452Z",
-  "marketStatus": "장개장중",
-  "isRealtime": true
+  "updatedAt": "2026-12-28T11:16:34.370Z",
+  "marketStatus": "장마감",
+  "isRealtime": false
 }
