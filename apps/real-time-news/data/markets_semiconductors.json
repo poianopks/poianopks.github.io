@@ -6,17 +6,17 @@
       "nameKo": "삼성전자",
       "role": "DRAM/NAND/파운드리",
       "currency": "KRW",
-      "price": 179600,
-      "change": 1466,
-      "changePercent": 0.8234382,
-      "volume": "9.37M",
+      "price": 181100,
+      "change": 2966,
+      "changePercent": 1.6650386,
+      "volume": "16.00M",
       "week52High": 374500,
       "week52Low": 118200,
-      "distFromHigh": -52.04272363150868,
+      "distFromHigh": -51.64218958611482,
       "priceToBook": 1.94,
       "bps": 92903,
-      "trailingPE": 5.66,
-      "forwardPE": 3.99,
+      "trailingPE": 5.67,
+      "forwardPE": 4,
       "eps": 31809,
       "cnsEps": 45103
     },
@@ -26,17 +26,17 @@
       "nameKo": "SK하이닉스",
       "role": "DRAM/HBM",
       "currency": "KRW",
-      "price": 1153000,
-      "change": 19000,
-      "changePercent": 1.6769638,
-      "volume": "1.46M",
+      "price": 1157000,
+      "change": 23000,
+      "changePercent": 2.0282187,
+      "volume": "2.36M",
       "week52High": 2987000,
       "week52Low": 625000,
-      "distFromHigh": -61.39939738868429,
+      "distFromHigh": -61.265483762972885,
       "priceToBook": 2.66,
       "bps": 433826,
-      "trailingPE": 4.41,
-      "forwardPE": 3.26,
+      "trailingPE": 4.42,
+      "forwardPE": 3.27,
       "eps": 261625,
       "cnsEps": 354010
     },
@@ -85,7 +85,7 @@
       "week52High": 487.47,
       "week52Low": 298.65,
       "distFromHigh": -28.604837220752056,
-      "trailingPE": 22.540804,
+      "trailingPE": 22.55541,
       "forwardPE": 14.857502
     },
     {
@@ -101,7 +101,7 @@
       "week52High": 1255,
       "week52Low": 278.5,
       "distFromHigh": -40.537051792828684,
-      "trailingPE": 6.6081643,
+      "trailingPE": 6.7315536,
       "forwardPE": 3.6271799
     },
     {
@@ -117,7 +117,7 @@
       "week52High": 739.67,
       "week52Low": 255.96,
       "distFromHigh": -58.90194275825705,
-      "trailingPE": 24.087955,
+      "trailingPE": 24.614573,
       "forwardPE": 12.25996
     },
     {
@@ -134,7 +134,7 @@
       "week52Low": 170.76,
       "distFromHigh": -57.59863169897377,
       "trailingPE": 27.709387,
-      "forwardPE": 15.150255
+      "forwardPE": 15.176597
     },
     {
       "symbol": "KLAC",
@@ -149,8 +149,8 @@
       "week52High": 307.37,
       "week52Low": 121.409,
       "distFromHigh": -53.87968897420048,
-      "trailingPE": 35.176174,
-      "forwardPE": 20.111624
+      "trailingPE": 35.618088,
+      "forwardPE": 19.937695
     },
     {
       "symbol": "AMD",
@@ -166,7 +166,7 @@
       "week52Low": 188.22,
       "distFromHigh": -26.482111401324183,
       "trailingPE": 103.44659,
-      "forwardPE": 27.444016
+      "forwardPE": 27.424988
     },
     {
       "symbol": "INTC",
@@ -197,7 +197,7 @@
       "week52Low": 121.99,
       "distFromHigh": -36.74592182209911,
       "trailingPE": 12.94567,
-      "forwardPE": 13.471216
+      "forwardPE": 13.539454
     },
     {
       "symbol": "AVGO",
@@ -228,7 +228,7 @@
       "week52High": 334.03,
       "week52Low": 173.44,
       "distFromHigh": -11.627698110948112,
-      "trailingPE": 38.48631,
+      "trailingPE": 38.28664,
       "forwardPE": 25.07394
     }
   ],
@@ -238,13 +238,13 @@
   "signals": [
     {
       "label": "섹터 평균 등락",
-      "value": "+1.28%",
+      "value": "+1.37%",
       "signal": "green",
-      "description": "12종목 평균 +1.28% — 섹터 전반 강세, 싸이클 모멘텀 확인"
+      "description": "12종목 평균 +1.37% — 섹터 전반 강세, 싸이클 모멘텀 확인"
     },
     {
       "label": "52주 고점 거리",
-      "value": "평균 -41.20%",
+      "value": "평균 -41.16%",
       "signal": "green",
       "description": "고점 41.2% 하회 — 저가 구간 진입 가능성"
     },
@@ -273,7 +273,7 @@
       "description": "마이크론 -1.81% 약세 — 메모리 재고 부담·가격 하락 우려"
     }
   ],
-  "updatedAt": "2026-12-29T04:57:33.922Z",
-  "marketStatus": "장개장중",
-  "isRealtime": true
+  "updatedAt": "2026-12-29T10:49:53.003Z",
+  "marketStatus": "장마감",
+  "isRealtime": false
 }
