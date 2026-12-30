@@ -3,41 +3,41 @@
     {
       "name": "다우존스",
       "symbol": "^DJI",
-      "value": 50433.24,
-      "change": -48.683594,
-      "changePercent": -0.096436895,
+      "value": 50455.94,
+      "change": -25.980469,
+      "changePercent": -0.051464897,
       "previousClose": 50481.92
     },
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": 7403.48,
-      "change": -15.490234,
-      "changePercent": -0.20879196,
+      "value": 7393.4,
+      "change": -25.570312,
+      "changePercent": -0.3446612,
       "previousClose": 7418.97
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
-      "value": 25076.895,
-      "change": -13.736328,
-      "changePercent": -0.05474421,
+      "value": 24936.332,
+      "change": -154.29883,
+      "changePercent": -0.6149659,
       "previousClose": 25090.63
     },
     {
       "name": "러셀 2000",
       "symbol": "^RUT",
-      "value": 2687.7136,
-      "change": -4.47876,
-      "changePercent": -0.16636293,
+      "value": 2686.3296,
+      "change": -5.862793,
+      "changePercent": -0.2177702,
       "previousClose": 2692.1924
     },
     {
       "name": "VIX 공포지수",
       "symbol": "^VIX",
-      "value": 15.58,
-      "change": 0.14999962,
-      "changePercent": 0.97339135,
+      "value": 15.55,
+      "change": 0.119999886,
+      "changePercent": 0.777705,
       "previousClose": 15.43
     }
   ],
@@ -45,87 +45,87 @@
     {
       "symbol": "XOM",
       "name": "ExxonMobil Holdings Corporation",
-      "price": 162.805,
-      "change": 1.4049988,
-      "changePercent": 0.87050736,
-      "volume": "1.93M"
+      "price": 162.84,
+      "change": 1.44,
+      "changePercent": 0.892195,
+      "volume": "9.94M"
     },
     {
-      "symbol": "TSLA",
-      "name": "Tesla, Inc.",
-      "price": 386.81,
-      "change": 0.980011,
-      "changePercent": 0.25400072,
-      "volume": "5.70M"
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway Inc. New",
+      "price": 590.88,
+      "change": 1.69,
+      "changePercent": 0.286835,
+      "volume": "2.28M"
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "price": 259.8,
+      "change": 0.669983,
+      "changePercent": 0.258551,
+      "volume": "4.43M"
     },
     {
       "symbol": "MA",
       "name": "Mastercard Incorporated",
-      "price": 682.25,
-      "change": 0.23999023,
-      "changePercent": 0.035188667,
-      "volume": "337.35K"
+      "price": 683.18,
+      "change": 1.16998,
+      "changePercent": 0.171549,
+      "volume": "2.42M"
     },
     {
-      "symbol": "AAPL",
-      "name": "Apple Inc.",
-      "price": 343.645,
-      "change": -0.11502075,
-      "changePercent": -0.033459608,
-      "volume": "3.89M"
-    },
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA Corporation",
-      "price": 141.7,
-      "change": -0.15000916,
-      "changePercent": -0.105751954,
-      "volume": "44.88M"
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "price": 273.99,
+      "change": -0.0500183,
+      "changePercent": -0.0182522,
+      "volume": "18.67M"
     }
   ],
   "topLosers": [
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": 287.335,
-      "change": -2.8250122,
-      "changePercent": -0.973605,
-      "volume": "4.53M"
+      "price": 285.55,
+      "change": -4.61002,
+      "changePercent": -1.58878,
+      "volume": "22.60M"
     },
     {
-      "symbol": "UNH",
-      "name": "UnitedHealth Group Incorporated",
-      "price": 353.5626,
-      "change": -1.6473999,
-      "changePercent": -0.46378273,
-      "volume": "516.18K"
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 140.11,
+      "change": -1.74001,
+      "changePercent": -1.22665,
+      "volume": "134.92M"
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms, Inc.",
+      "price": 722.07,
+      "change": -7.03998,
+      "changePercent": -0.965558,
+      "volume": "7.68M"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "price": 384.24,
+      "change": -1.59,
+      "changePercent": -0.412098,
+      "volume": "15.56M"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 461.6,
-      "change": -2.130005,
-      "changePercent": -0.45932004,
-      "volume": "2.44M"
-    },
-    {
-      "symbol": "PG",
-      "name": "Procter & Gamble Company (The)",
-      "price": 174.57,
-      "change": -0.7799988,
-      "changePercent": -0.44482392,
-      "volume": "617.27K"
-    },
-    {
-      "symbol": "JNJ",
-      "name": "Johnson & Johnson",
-      "price": 258.225,
-      "change": -0.9049988,
-      "changePercent": -0.34924507,
-      "volume": "490.73K"
+      "price": 461.84,
+      "change": -1.89001,
+      "changePercent": -0.407568,
+      "volume": "11.72M"
     }
   ],
-  "updatedAt": "2026-12-29T15:45:17.936Z",
-  "marketStatus": "장개장중",
-  "isRealtime": true
+  "updatedAt": "2026-12-30T03:44:58.414Z",
+  "marketStatus": "장마감",
+  "isRealtime": false
 }
