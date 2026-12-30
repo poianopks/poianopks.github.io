@@ -4,7 +4,7 @@
     "change": -60.640137,
     "changePercent": -1.1575992,
     "previousClose": 5238.44,
-    "marketState": "POSTPOST"
+    "marketState": "CLOSED"
   },
   "kosdaq": {
     "value": 779.11,
@@ -12,22 +12,22 @@
     "changePercent": 2.2722497,
     "previousClose": 737.7
   },
-  "bondYield10y": 5.064,
-  "bondYield30y": 5.46,
-  "vixLevel": 15.75,
+  "bondYield10y": 5.066,
+  "bondYield30y": 5.468,
+  "vixLevel": 15.5,
   "riskItems": [
     {
-      "title": "미국 30년물 금리 5.46%",
+      "title": "미국 30년물 금리 5.47%",
       "detail": "2007년 서브프라임 이후 최고치. 빅테크 AI 데이터센터 CAPEX에 자금 조달 부담 → 반도체 수요 감소 위험 상존.",
       "level": "high"
     },
     {
-      "title": "미국 10년물 금리 5.06%",
+      "title": "미국 10년물 금리 5.07%",
       "detail": "장기 기대수익률 기준선 상승. 위험자산 대비 국채 매력 증가, 코스피 외국인 이탈 압박.",
       "level": "high"
     },
     {
-      "title": "VIX 공포지수 15.8",
+      "title": "VIX 공포지수 15.5",
       "detail": "안정 구간. 과도한 낙관 시 역설적 경계 신호 — 공포가 없을 때가 위험한 때.",
       "level": "low"
     },
@@ -136,55 +136,55 @@
   "kospiReturns": [
     {
       "label": "1주일",
-      "fromDate": "2026-12-23",
-      "fromClose": 5223,
-      "toClose": 5178,
-      "returnPct": -0.87,
+      "fromDate": "2026-12-24",
+      "fromClose": 5246,
+      "toClose": 5238,
+      "returnPct": -0.15,
       "isATH": false
     },
     {
       "label": "1개월",
-      "fromDate": "2026-11-30",
-      "fromClose": 5221,
-      "toClose": 5178,
-      "returnPct": -0.83,
+      "fromDate": "2026-12-01",
+      "fromClose": 5285,
+      "toClose": 5238,
+      "returnPct": -0.87,
       "isATH": false
     },
     {
       "label": "3개월",
-      "fromDate": "2026-09-30",
-      "fromClose": 6838,
-      "toClose": 5178,
-      "returnPct": -24.28,
+      "fromDate": "2026-10-01",
+      "fromClose": 6971,
+      "toClose": 5238,
+      "returnPct": -24.86,
       "isATH": false
     },
     {
       "label": "6개월",
-      "fromDate": "2026-07-01",
-      "fromClose": 8303,
-      "toClose": 5178,
-      "returnPct": -37.64,
+      "fromDate": "2026-07-02",
+      "fromClose": 7648,
+      "toClose": 5238,
+      "returnPct": -31.51,
       "isATH": false
     },
     {
       "label": "1년",
       "fromDate": "2025-12-30",
       "fromClose": 4214,
-      "toClose": 5178,
-      "returnPct": 22.87,
+      "toClose": 5238,
+      "returnPct": 24.31,
       "isATH": false
     },
     {
       "label": "2년",
       "fromDate": "2024-12-30",
       "fromClose": 2399,
-      "toClose": 5178,
-      "returnPct": 115.79,
+      "toClose": 5238,
+      "returnPct": 118.31,
       "isATH": false
     }
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2026-12-30T10:38:31.853Z",
+  "updatedAt": "2026-12-30T15:02:54.473Z",
   "isRealtime": false
 }
