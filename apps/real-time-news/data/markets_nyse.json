@@ -6,7 +6,7 @@
       "value": 50455.94,
       "change": -25.980469,
       "changePercent": -0.051464897,
-      "previousClose": 50481.92
+      "previousClose": 50481.9
     },
     {
       "name": "S&P 500",
@@ -30,15 +30,15 @@
       "value": 2686.3296,
       "change": -5.862793,
       "changePercent": -0.2177702,
-      "previousClose": 2692.1924
+      "previousClose": 2692.19
     },
     {
       "name": "VIX 공포지수",
       "symbol": "^VIX",
-      "value": 15.55,
-      "change": 0.119999886,
-      "changePercent": 0.777705,
-      "previousClose": 15.43
+      "value": 15.75,
+      "change": 0.19999981,
+      "changePercent": 1.2861724,
+      "previousClose": 15.55
     }
   ],
   "topGainers": [
@@ -125,7 +125,7 @@
       "volume": "11.72M"
     }
   ],
-  "updatedAt": "2026-12-30T03:44:58.414Z",
-  "marketStatus": "장마감",
-  "isRealtime": false
+  "updatedAt": "2026-12-30T10:38:27.595Z",
+  "marketStatus": "프리마켓",
+  "isRealtime": true
 }
