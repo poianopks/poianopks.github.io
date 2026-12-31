@@ -14,7 +14,7 @@
   },
   "bondYield10y": 5.056,
   "bondYield30y": 5.4709997,
-  "vixLevel": 16.82,
+  "vixLevel": 17.7,
   "riskItems": [
     {
       "title": "미국 30년물 금리 5.47%",
@@ -27,7 +27,7 @@
       "level": "high"
     },
     {
-      "title": "VIX 공포지수 16.8",
+      "title": "VIX 공포지수 17.7",
       "detail": "안정 구간. 과도한 낙관 시 역설적 경계 신호 — 공포가 없을 때가 위험한 때.",
       "level": "low"
     },
@@ -185,6 +185,6 @@
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2026-12-31T03:53:30.087Z",
+  "updatedAt": "2026-12-31T10:42:12.243Z",
   "isRealtime": false
 }

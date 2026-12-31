@@ -7,11 +7,11 @@
   "pbrScore": 78,
   "pbrLabel": "고평가",
   "pbrDesc": "PBR 1.40배 — 역사적 고점 구간. 낙관론이 충분히 가격에 반영됨. 신규 진입 주의.",
-  "buffettPct": 259,
+  "buffettPct": 257,
   "buffettZone": "고평가",
   "buffettScore": 93,
   "buffettLabel": "극단 과열",
-  "buffettDesc": "버핏지수 259% — GDP 2배 초과. 사상 최고권. 버핏이 \"위험한 영역\"이라 경고한 레벨.",
+  "buffettDesc": "버핏지수 257% — GDP 2배 초과. 사상 최고권. 버핏이 \"위험한 영역\"이라 경고한 레벨.",
   "buffettGdpYear": "2025",
   "disparityMa20": -0.7,
   "disparityMa60": -4.4,
@@ -29,6 +29,6 @@
   "compositeZone": "고평가",
   "compositeLabel": "약간 고평가 — 신중 구간",
   "compositeDesc": "복수 지표가 과열 신호를 보냅니다. 기존 보유 유지가 신규 진입보다 유리. 리스크 관리 강화 권장.",
-  "updatedAt": "2026-12-31T03:53:30.945Z",
+  "updatedAt": "2026-12-31T10:42:13.218Z",
   "isRealtime": false
 }
