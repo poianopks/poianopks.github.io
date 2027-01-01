@@ -1,4 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { ReversionStatsCard } from "@/components/ReversionStats";
 import { Badge } from "@/components/ui/badge";
 import { ComposedChart, Area, Line, BarChart, Bar, Cell, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
@@ -173,11 +174,11 @@ const deviationHistory = [
 
 // min: 이 구간의 하한(이상). 현재 위치는 실시간 200일 이격도로 자동 판정합니다.
 const deviationGuide = [
-  { range: "+20% 이상",    min: 20,        color: "bg-destructive",  textColor: "text-destructive",  action: "🔴 신규 매수 자제, 일부 익절 고려" },
-  { range: "+5% ~ +20%",  min: 5,         color: "bg-amber-500",    textColor: "text-amber-400",    action: "🟡 정기적립(DCA) 유지" },
-  { range: "-5% ~ +5%",   min: -5,        color: "bg-blue-500",     textColor: "text-blue-400",     action: "🔵 분할 매수 시작 (좋은 구간)" },
+  { range: "+20% 이상",    min: 20,        color: "bg-destructive",  textColor: "text-destructive",  action: "🔴 장기 추세는 강하지만 평균보다 많이 올라 신규 진입 시 단기 조정 위험이 커요. 비중 점검" },
+  { range: "+5% ~ +20%",  min: 5,         color: "bg-amber-500",    textColor: "text-amber-400",    action: "🟡 정기적립(DCA)처럼 미리 정한 계획대로" },
+  { range: "-5% ~ +5%",   min: -5,        color: "bg-blue-500",     textColor: "text-blue-400",     action: "🔵 평균 근처. 실적·수급을 보며 계획한 분할매수를 검토" },
   { range: "-15% ~ -5%",  min: -15,       color: "bg-sky-500",      textColor: "text-sky-500",      action: "🔷 조정 진행 — 계획한 분할매수를 천천히 이어가기" },
-  { range: "-15% 이하",   min: -Infinity, color: "bg-emerald-500",  textColor: "text-emerald-400",  action: "🟢 적극 매수 기회 (핵심 구간)" },
+  { range: "-15% 이하",   min: -Infinity, color: "bg-emerald-500",  textColor: "text-emerald-400",  action: "🟢 과거 큰 조정 구간과 비슷할 수 있어요. 실적·수급·재무 확인 후 나눠서 접근 (아래 과거 성과표: 그사이 평균 15~20% 더 떨어진 적도 많음)" },
 ];
 
 function guideIndexFor(dev: number | null | undefined) {
@@ -224,9 +225,10 @@ function PbrMeter({ item, isLive }: { item: PbrItem; isLive: boolean }) {
   const scaleMax = t.high * 1.5;
   const pct = Math.min(100, Math.max(0, ((pbr - scaleMin) / (scaleMax - scaleMin)) * 100));
 
-  const gradeEmoji = verdict.grade === "cheap" ? "🟢" : verdict.grade === "fair" ? "🔵" : verdict.grade === "pricey" ? "🟡" : "🔴";
-  const gradeTextColor = verdict.grade === "cheap" ? "text-emerald-600" : verdict.grade === "fair" ? "text-blue-600" : verdict.grade === "pricey" ? "text-amber-600" : "text-red-600";
-  const gradeBorderColor = verdict.grade === "cheap" ? "border-emerald-300" : verdict.grade === "fair" ? "border-blue-300" : verdict.grade === "pricey" ? "border-amber-300" : "border-red-400";
+  const unk = verdict.grade === "unknown" || !!isEstimate;
+  const gradeEmoji = unk ? "⚪" : verdict.grade === "cheap" ? "🟢" : verdict.grade === "fair" ? "🔵" : verdict.grade === "pricey" ? "🟡" : "🔴";
+  const gradeTextColor = unk ? "text-gray-500" : verdict.grade === "cheap" ? "text-emerald-600" : verdict.grade === "fair" ? "text-blue-600" : verdict.grade === "pricey" ? "text-amber-600" : "text-red-600";
+  const gradeBorderColor = unk ? "border-gray-300 border-dashed" : verdict.grade === "cheap" ? "border-emerald-300" : verdict.grade === "fair" ? "border-blue-300" : verdict.grade === "pricey" ? "border-amber-300" : "border-red-400";
 
   return (
     <div className={`p-4 border-2 rounded-xl space-y-3 ${gradeBorderColor} bg-white/60`}>
@@ -272,6 +274,10 @@ function PbrMeter({ item, isLive }: { item: PbrItem; isLive: boolean }) {
 
       {/* Reason */}
       <p className={`text-xs leading-relaxed ${gradeTextColor} font-medium`}>{verdict.reason}</p>
+      <div className="text-[10px] leading-relaxed text-muted-foreground border-t border-border/30 pt-1.5">
+        출처: {item.source ?? "-"} · 장부가(BPS) 기준: {item.basisDate ?? "-"} · 주가 기준: {item.priceAsOf ? new Date(item.priceAsOf).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" }) + " 받은 시세" : "-"}
+        <br />{item.formula ?? "PBR = 주가 ÷ 주당순자산(BPS)"} · {item.isEstimate ? "추정값" : "실제 표시값"} · {item.consolidated ?? "연결·별도 구분 표시 없음"}
+      </div>
 
       {/* Zone labels */}
       <div className="grid grid-cols-4 gap-1 text-[9px] text-center">
@@ -279,7 +285,7 @@ function PbrMeter({ item, isLive }: { item: PbrItem; isLive: boolean }) {
           { label: "저평가", color: "bg-emerald-100 text-emerald-700 border-emerald-200", active: verdict.grade === "cheap" },
           { label: "적정", color: "bg-blue-100 text-blue-700 border-blue-200", active: verdict.grade === "fair" },
           { label: "고평가", color: "bg-amber-100 text-amber-700 border-amber-200", active: verdict.grade === "pricey" },
-          { label: "극단과열", color: "bg-red-100 text-red-700 border-red-200", active: verdict.grade === "extreme" },
+          { label: "상단 위", color: "bg-red-100 text-red-700 border-red-200", active: verdict.grade === "extreme" },
         ].map(({ label, color, active }) => (
           <div key={label} className={`py-1 rounded border font-bold ${color} ${active ? "ring-2 ring-offset-1 ring-current" : "opacity-50"}`}>
             {active ? "▶ " : ""}{label}
@@ -380,7 +386,7 @@ function GapAnalysisSection({ data, loading, error }: { data: GapAnalysisData | 
     );
   }
 
-  const updatedAt = new Date(data.updatedAt).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+  const updatedAt = new Date(data.updatedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
   return (
     <Card className="border-2 border-orange-200">
       <CardHeader className="pb-3 bg-gradient-to-r from-orange-50 to-white border-b border-orange-100">
@@ -446,7 +452,7 @@ export function Dashboard({ stockData }: Props) {
   const athBreached   = minAlivePrice != null && kospiPrice != null && kospiPrice < minAlivePrice;
 
   const updatedAt = data.updatedAt
-    ? new Date(data.updatedAt).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit", second: "2-digit" })
+    ? new Date(data.updatedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })
     : "";
 
   const globalIndexes = [
@@ -587,7 +593,7 @@ export function Dashboard({ stockData }: Props) {
         <CardHeader className="bg-slate-50/80 border-b border-border/30 pb-3">
           <CardTitle>KOSPI & 200주 이동평균선 — 현재 시세 반영</CardTitle>
           <CardDescription>
-            현재가 {fmt(kospiPrice, 2)} | MA200주: {fmt(ma200w, 0)} | 이격도 {fmtDev(dev200w)} (양수 = 강세 추세 / 매수 부당)
+            현재가 {fmt(kospiPrice, 2)} | MA200주: {fmt(ma200w, 0)} | 이격도 {fmtDev(dev200w)} (양수 = 장기 추세 위 / 음수 = 장기 추세 아래)
           </CardDescription>
         </CardHeader>
         <CardContent className="p-3">
@@ -614,11 +620,11 @@ export function Dashboard({ stockData }: Props) {
           <div className="mt-3 grid grid-cols-2 gap-2 text-xs">
             <div className="p-2 bg-emerald-500/10 border border-emerald-500/20 rounded-md text-center">
               <span className="text-emerald-400 font-bold">양수 = 지지선 위</span>
-              <br /><span className="text-muted-foreground">강세 추세 / 신규 매수 부담</span>
+              <br /><span className="text-muted-foreground">장기 상승 추세는 강하지만, 신규 진입 시 단기 조정 위험이 커질 수 있음</span>
             </div>
             <div className="p-2 bg-blue-500/10 border border-blue-500/20 rounded-md text-center">
               <span className="text-blue-400 font-bold">음수 = 지지선 아래</span>
-              <br /><span className="text-muted-foreground">약세 추세 / 매수 기회</span>
+              <br /><span className="text-muted-foreground">평균보다 싸진 상태지만, 실적 악화 여부를 먼저 확인해야 함</span>
             </div>
           </div>
         </CardContent>
@@ -701,10 +707,10 @@ export function Dashboard({ stockData }: Props) {
             {!pbrData.loading && <span className="text-xs text-amber-600 font-normal flex items-center gap-1"><span className="w-1.5 h-1.5 rounded-full bg-amber-400" />실제·추정 구분 표시</span>}
           </CardTitle>
           <CardDescription className="text-xs">
-            PBR(주가순자산비율) = 주가 ÷ 1주당 순자산 · KOSPI·미국 지수·반도체 핵심주를 같은 카드 기준으로 비교 · 역사적 고점 = 고평가 버블 신호
+            PBR(주가순자산비율) = 주가 ÷ 1주당 순자산 · KOSPI·미국 지수·반도체 핵심주를 같은 카드 기준으로 비교 · 반도체처럼 경기를 타는 기업은 이익이 바닥일 때 PBR이 높아 보이고 정점일 때 낮아 보일 수 있어요
             {pbrData.data.updatedAt && (
               <span className="ml-2 text-[10px] text-muted-foreground/60">
-                업데이트: {new Date(pbrData.data.updatedAt).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit", second: "2-digit" })}
+                받은 시각: {new Date(pbrData.data.updatedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })}
               </span>
             )}
           </CardDescription>
@@ -719,15 +725,19 @@ export function Dashboard({ stockData }: Props) {
 
           {/* 종합 판정 */}
           {(() => {
-            const allVerdicts = pbrData.data.items.map(i => i.verdict?.grade).filter(Boolean);
+            const realItems = pbrData.data.items.filter(i => !i.isEstimate);
+            const allVerdicts = realItems.map(i => i.verdict?.grade).filter(Boolean);
             const extremeCount = allVerdicts.filter(g => g === "extreme").length;
             const priceyCount  = allVerdicts.filter(g => g === "pricey").length;
             const overallGrade = extremeCount >= 2 ? "extreme" : extremeCount >= 1 && priceyCount >= 1 ? "extreme" : priceyCount >= 2 ? "pricey" : "fair";
-            const overallMsg = overallGrade === "extreme"
-              ? "🔴 전체 시장 극단 과열 — 역사적으로 대규모 조정 전 패턴과 일치. 신규 매수 자제 권고."
+            const basis = `(지금 값 ${realItems.length}개 기준 · 추정값 ${pbrData.data.items.length - realItems.length}개는 판정 제외)`;
+            const overallMsg = realItems.length < 3
+              ? `⚪ 지금 받은 실제 PBR이 ${realItems.length}개뿐이라 종합 판정을 하지 않아요. 카드별 값과 기준일을 보세요.`
+              : overallGrade === "extreme"
+              ? `🔴 여러 곳이 역사적 PBR 상단 위예요. 이익 전망이 함께 오르지 않으면 가격 부담이 커질 수 있어요. ${basis}`
               : overallGrade === "pricey"
-              ? "🟡 전반적 고평가 — 밸류에이션 부담 구간. 분할 매수 유지, 신규 진입 신중."
-              : "🔵 전반적 적정 수준 — 정상적 밸류에이션 구간.";
+              ? `🟡 전반적으로 역사 평균보다 높아요. 실적 전망 변화를 함께 확인하세요. ${basis}`
+              : `🔵 전반적으로 역사 범위 안이에요. ${basis}`;
             const overallBg  = overallGrade === "extreme" ? "bg-red-50 border-red-300" : overallGrade === "pricey" ? "bg-amber-50 border-amber-300" : "bg-blue-50 border-blue-200";
             return (
               <div className={`p-3 rounded-lg border text-sm font-medium ${overallBg}`}>
@@ -750,11 +760,14 @@ export function Dashboard({ stockData }: Props) {
         </CardContent>
       </Card>
 
+      {/* 200일 이격도별 과거 실제 성과 */}
+      <ReversionStatsCard dev={dev200d} />
+
       {/* 이격도 행동 가이드 */}
       <Card>
         <CardHeader className="pb-3">
           <CardTitle>📏 이격도 수준별 행동 가이드</CardTitle>
-          <CardDescription>Mebane Faber 연구 기반 | 200일 이동평균선 활용 실전 기준</CardDescription>
+          <CardDescription>Mebane Faber 연구 참고 | 매수·매도 지시가 아니라 확인할 조건을 정리한 참고 기준이에요</CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">
           {deviationGuide.map((guide, gi) => ({ ...guide, current: gi === guideIndexFor(dev200d) })).map((guide) => (

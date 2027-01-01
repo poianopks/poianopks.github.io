@@ -94,37 +94,49 @@ async function getQuote(symbol: string, name: string) {
 }
 
 // ── PBR 밸류에이션 ─────────────────────────────────────────────────────────────
-// Try multiple Yahoo Finance endpoints to get priceToBook
-async function fetchPbr(symbol: string): Promise<number | null> {
-  // Method 1: v10 quoteSummary defaultKeyStatistics
+// Yahoo Finance quoteSummary 는 쿠키+crumb 가 있어야 답합니다 (없으면 "Invalid Crumb").
+const YUA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36";
+let yahooAuth: { cookie: string; crumb: string; ts: number } | null = null;
+async function getYahooAuth(): Promise<{ cookie: string; crumb: string } | null> {
+  if (yahooAuth && Date.now() - yahooAuth.ts < 30 * 60 * 1000) return yahooAuth;
   try {
-    const url = `https://query1.finance.yahoo.com/v10/finance/quoteSummary/${encodeURIComponent(symbol)}?modules=defaultKeyStatistics`;
-    const res = await fetch(url, {
-      headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36", Accept: "application/json" },
-      signal: AbortSignal.timeout(8000),
-    });
-    if (res.ok) {
-      const json: any = await res.json();
-      const raw = json?.quoteSummary?.result?.[0]?.defaultKeyStatistics?.priceToBook?.raw;
-      if (typeof raw === "number" && raw > 0) return Math.round(raw * 100) / 100;
-    }
-  } catch { /* fall through */ }
+    const r1 = await fetch("https://fc.yahoo.com", { headers: { "User-Agent": YUA }, redirect: "manual", signal: AbortSignal.timeout(8000) });
+    const raw = (r1.headers as any).getSetCookie?.() ?? [r1.headers.get("set-cookie") ?? ""];
+    const cookie = (raw as string[]).map((c) => c.split(";")[0]).filter(Boolean).join("; ");
+    if (!cookie) return null;
+    const r2 = await fetch("https://query2.finance.yahoo.com/v1/test/getcrumb", { headers: { "User-Agent": YUA, Cookie: cookie }, signal: AbortSignal.timeout(8000) });
+    const crumb = (await r2.text()).trim();
+    if (!r2.ok || !crumb || crumb.length > 40 || crumb.includes("<")) return null;
+    yahooAuth = { cookie, crumb, ts: Date.now() };
+    return yahooAuth;
+  } catch {
+    return null;
+  }
+}
 
-  // Method 2: v8 chart meta (summaryProfile not available but try)
-  try {
-    const url = `https://query1.finance.yahoo.com/v7/finance/quote?symbols=${encodeURIComponent(symbol)}&fields=priceToBook,bookValue,regularMarketPrice`;
-    const res = await fetch(url, {
-      headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36", Accept: "application/json" },
-      signal: AbortSignal.timeout(8000),
-    });
-    if (res.ok) {
-      const json: any = await res.json();
-      const result = json?.quoteResponse?.result?.[0];
-      const raw = result?.priceToBook;
-      if (typeof raw === "number" && raw > 0) return Math.round(raw * 100) / 100;
-    }
-  } catch { /* fall through */ }
+type PbrDetail = { pbr: number; bookValue: number | null; basisDate: string | null; source: string };
 
+async function fetchPbrDetail(symbol: string): Promise<PbrDetail | null> {
+  const auth = await getYahooAuth();
+  if (auth) {
+    try {
+      const url = `https://query2.finance.yahoo.com/v10/finance/quoteSummary/${encodeURIComponent(symbol)}?modules=defaultKeyStatistics&crumb=${encodeURIComponent(auth.crumb)}`;
+      const res = await fetch(url, { headers: { "User-Agent": YUA, Accept: "application/json", Cookie: auth.cookie }, signal: AbortSignal.timeout(8000) });
+      if (res.ok) {
+        const json: any = await res.json();
+        const ks = json?.quoteSummary?.result?.[0]?.defaultKeyStatistics;
+        const raw = ks?.priceToBook?.raw;
+        if (typeof raw === "number" && raw > 0) {
+          return {
+            pbr: Math.round(raw * 100) / 100,
+            bookValue: typeof ks?.bookValue?.raw === "number" ? ks.bookValue.raw : null,
+            basisDate: ks?.mostRecentQuarter?.fmt ?? null,
+            source: "Yahoo Finance",
+          };
+        }
+      }
+    } catch { /* 아래 자료 없음 */ }
+  }
   return null;
 }
 
@@ -176,7 +188,7 @@ function getPbrVerdict(symbol: string, pbr: number): { grade: string; label: str
   if (pbr < t.low)     return { grade: "cheap",   label: "저평가", color: "text-emerald-700", bg: "bg-emerald-50", border: "border-emerald-300", reason: `역사적 저점 구간 (${t.histRange}배 범위 하단)` };
   if (pbr < t.midHigh) return { grade: "fair",    label: "중간·적정",  color: "text-blue-700",    bg: "bg-blue-50",    border: "border-blue-300",    reason: `역사적 평균 구간 (역대 평균 ${t.histAvg}배)` };
   if (pbr < t.high)    return { grade: "pricey",  label: "고평가",  color: "text-amber-700",   bg: "bg-amber-50",   border: "border-amber-300",   reason: `역사적 부담 구간 (평균 ${t.histAvg}배 대비 ${Math.round((pbr/t.histAvg-1)*100)}% 초과)` };
-  return               { grade: "extreme", label: "극단 과열", color: "text-red-700",     bg: "bg-red-50",     border: "border-red-400",     reason: `역사적 고점 구간 — 평균 ${t.histAvg}배 대비 ${Math.round((pbr/t.histAvg-1)*100)}% 과열` };
+  return               { grade: "extreme", label: "역사적 상단 위", color: "text-red-700",     bg: "bg-red-50",     border: "border-red-400",     reason: `역사적 상단(${t.high}배) 위 — 평균 ${t.histAvg}배보다 ${Math.round((pbr/t.histAvg-1)*100)}% 높음. 이익이 빠르게 늘면 부담이 줄 수 있어요` };
 }
 
 function naverNote(n: { bps: number | null } | null) {
@@ -197,139 +209,134 @@ const PBR_ESTIMATES: Record<string, number> = {
   "000660.KS": 4.8,    // SK하이닉스: HBM 사이클 고점 수준 추정
 };
 
+// 받은 PBR 이 역사 범위와 동떨어지면(예: ADR 주가와 본국 통화 장부가가 섞인 값) 쓰지 않습니다.
+function saneFor(symbol: string, d: PbrDetail | null): PbrDetail | null {
+  const t = PBR_THRESHOLDS[symbol];
+  if (!d || !t) return d;
+  return d.pbr >= t.low * 0.3 && d.pbr <= t.high * 2.5 ? d : null;
+}
+
+const UNJUDGED = { grade: "unknown", label: "판정 안 함", color: "text-gray-500", bg: "bg-gray-50", border: "border-gray-300",
+  reason: "지금 값을 받지 못해 2026년 7월 추정값을 참고로만 보여 줘요. 종합 판정에서 뺐어요." };
+
 router.get("/stocks/pbr", async (req, res) => {
-  const KEY = "pbr_v4";
+  const KEY = "pbr_v5";
   const hit = cache.get(KEY);
   if (hit && Date.now() - hit.ts < CACHE_TTL) {
     res.json({ ...(hit.data as object), cached: true });
     return;
   }
-
-  // Broad indexes do not expose a reliable priceToBook field, so use
-  // their investable SPY/QQQ ETF proxies while keeping the index labels in the UI.
+  const now = new Date().toISOString();
   const [samNaver, skNaver] = await Promise.all([fetchNaverPbr("005930"), fetchNaverPbr("000660")]);
-  const [samPbr, skPbr, kodexPbr, spyPbr, qqqPbr, tsmPbr, muPbr, nvdaPbr] = await Promise.all([
-    samNaver?.pbr ?? fetchPbr("005930.KS"),
-    skNaver?.pbr ?? fetchPbr("000660.KS"),
-    fetchPbr("069500.KS"),
-    fetchPbr("SPY"),
-    fetchPbr("QQQ"),
-    fetchPbr("TSM"),
-    fetchPbr("MU"),
-    fetchPbr("NVDA"),
-  ]);
+  // 지수는 믿을 만한 PBR 필드가 없어 ETF(KODEX 200·SPY·QQQ) 값을 찾아보고, 없으면 추정값(판정 제외)을 씁니다.
+  const y: Record<string, PbrDetail | null> = {};
+  const ysym: Record<string, string> = { "^KS11": "069500.KS", "005930.KS": "005930.KS", "000660.KS": "000660.KS", "^GSPC": "SPY", "^NDX": "QQQ", TSM: "TSM", MU: "MU", NVDA: "NVDA" };
+  await Promise.all(Object.entries(ysym).map(async ([k, s2]) => {
+    if ((k === "005930.KS" && samNaver) || (k === "000660.KS" && skNaver)) return;
+    y[k] = saneFor(k, await fetchPbrDetail(s2));
+  }));
+  if (samNaver) y["005930.KS"] = { pbr: samNaver.pbr, bookValue: samNaver.bps, basisDate: "최근 확정 BPS", source: "네이버 증권" };
+  if (skNaver) y["000660.KS"] = { pbr: skNaver.pbr, bookValue: skNaver.bps, basisDate: "최근 확정 BPS", source: "네이버 증권" };
 
-  // Fall back to static estimates when Yahoo Finance returns null
-  const kospiPbr  = kodexPbr ?? PBR_ESTIMATES["^KS11"];
-  const samFinal  = samPbr   ?? PBR_ESTIMATES["005930.KS"];
-  const skFinal   = skPbr    ?? PBR_ESTIMATES["000660.KS"];
-  const sp500Pbr  = spyPbr   ?? PBR_ESTIMATES["^GSPC"];
-  const ndxPbr    = qqqPbr   ?? PBR_ESTIMATES["^NDX"];
-  const tsmFinal  = tsmPbr   ?? PBR_ESTIMATES["TSM"];
-  const muFinal   = muPbr    ?? PBR_ESTIMATES["MU"];
-  const nvdaFinal = nvdaPbr  ?? PBR_ESTIMATES["NVDA"];
+  const META: Record<string, { name: string; proxy?: string; extra?: string }> = {
+    "^KS11": { name: "KOSPI", proxy: "KODEX 200 ETF(069500) 기준 근사치" },
+    "005930.KS": { name: "삼성전자" },
+    "000660.KS": { name: "SK하이닉스", extra: "반도체 사이클에 따라 PBR 변동 폭 매우 큼" },
+    "^GSPC": { name: "S&P 500", proxy: "SPY ETF 기준 근사치" },
+    "^NDX": { name: "NASDAQ 100", proxy: "QQQ ETF 기준 근사치" },
+    TSM: { name: "TSMC", extra: "미국 ADR(1주=본국 5주)이라 자료가 자주 어긋나요 · 파운드리 업황 민감" },
+    MU: { name: "마이크론", extra: "메모리 사이클 민감" },
+    NVDA: { name: "엔비디아", extra: "성장주라 PBR 기준이 경기순환주와 달라요" },
+  };
 
-  const isKospiEstimate  = kodexPbr == null;
-  const isSamEstimate    = samPbr   == null;
-  const isSkEstimate     = skPbr    == null;
-  const isSp500Estimate  = spyPbr   == null;
-  const isNdxEstimate    = qqqPbr   == null;
-  const isTsmEstimate    = tsmPbr   == null;
-  const isMuEstimate     = muPbr    == null;
-  const isNvdaEstimate   = nvdaPbr  == null;
+  const items = Object.keys(META).map((symbol) => {
+    const m = META[symbol];
+    const d = y[symbol];
+    const isEstimate = !d;
+    const pbr = d ? d.pbr : PBR_ESTIMATES[symbol];
+    const bv = d?.bookValue != null ? ` · 주당순자산 ${d.bookValue.toLocaleString("ko-KR")}` : "";
+    const note = isEstimate
+      ? `2026년 7월 추정값 (지금 값 아님 · 판정 제외)${m.extra ? " · " + m.extra : ""}`
+      : [`${d!.source}${m.proxy ? " · " + m.proxy : ""}`, d!.basisDate ? `장부가 기준: ${d!.basisDate}${bv}` : "", m.extra ?? ""].filter(Boolean).join(" · ");
+    return {
+      symbol,
+      name: m.name,
+      pbr,
+      isEstimate,
+      note,
+      source: isEstimate ? "고정 추정값 (2026.07)" : d!.source,
+      basisDate: isEstimate ? "2026.07 추정" : d!.basisDate,
+      priceAsOf: isEstimate ? null : now,
+      formula: "PBR = 주가 ÷ 주당순자산(BPS)",
+      consolidated: "연결·별도 구분은 출처가 따로 알려 주지 않아요",
+      thresholds: PBR_THRESHOLDS[symbol],
+      verdict: isEstimate ? UNJUDGED : getPbrVerdict(symbol, pbr),
+    };
+  });
 
-  const items = [
-    {
-      symbol: "^KS11",
-      name: "KOSPI",
-      pbr: kospiPbr,
-      isEstimate: isKospiEstimate,
-      note: isKospiEstimate
-        ? "KOSPI 추정값 (2026.07 현재 주가 기준 추정 · 참고용)"
-        : "KODEX 200 ETF(069500) 기준 — KOSPI 전체 PBR 근사치",
-      thresholds: PBR_THRESHOLDS["^KS11"],
-      verdict: getPbrVerdict("^KS11", kospiPbr),
-    },
-    {
-      symbol: "005930.KS",
-      name: "삼성전자",
-      pbr: samFinal,
-      isEstimate: isSamEstimate,
-      note: isSamEstimate ? "추정값 (2026.07 현재 주가 기준 추정 · 참고용)" : naverNote(samNaver),
-      thresholds: PBR_THRESHOLDS["005930.KS"],
-      verdict: getPbrVerdict("005930.KS", samFinal),
-    },
-    {
-      symbol: "000660.KS",
-      name: "SK하이닉스",
-      pbr: skFinal,
-      isEstimate: isSkEstimate,
-      note: isSkEstimate
-        ? "추정값 (2026.07 현재 주가 기준 추정 · 참고용) · 반도체 사이클 민감"
-        : [naverNote(skNaver), "반도체 사이클에 따라 PBR 변동 폭 매우 큼"].filter(Boolean).join(" · "),
-      thresholds: PBR_THRESHOLDS["000660.KS"],
-      verdict: getPbrVerdict("000660.KS", skFinal),
-    },
-    {
-      symbol: "^GSPC",
-      name: "S&P 500",
-      pbr: sp500Pbr,
-      isEstimate: isSp500Estimate,
-      note: isSp500Estimate
-        ? "SPY ETF 구성 기업 기준 추정값 (참고용)"
-        : "SPY ETF 구성 기업 평균 PBR — S&P 500 참고치",
-      thresholds: PBR_THRESHOLDS["^GSPC"],
-      verdict: getPbrVerdict("^GSPC", sp500Pbr),
-    },
-    {
-      symbol: "^NDX",
-      name: "NASDAQ 100",
-      pbr: ndxPbr,
-      isEstimate: isNdxEstimate,
-      note: isNdxEstimate
-        ? "QQQ ETF 구성 기업 기준 추정값 (참고용)"
-        : "QQQ ETF 구성 기업 평균 PBR — NASDAQ 100 참고치",
-      thresholds: PBR_THRESHOLDS["^NDX"],
-      verdict: getPbrVerdict("^NDX", ndxPbr),
-    },
-    {
-      symbol: "TSM",
-      name: "TSMC",
-      pbr: tsmFinal,
-      isEstimate: isTsmEstimate,
-      note: isTsmEstimate
-        ? "추정값 (참고용) · 파운드리 업황 민감"
-        : "Yahoo Finance 실시간 PBR · 파운드리 업황 민감",
-      thresholds: PBR_THRESHOLDS["TSM"],
-      verdict: getPbrVerdict("TSM", tsmFinal),
-    },
-    {
-      symbol: "MU",
-      name: "마이크론",
-      pbr: muFinal,
-      isEstimate: isMuEstimate,
-      note: isMuEstimate
-        ? "추정값 (참고용) · 메모리 사이클 민감"
-        : "Yahoo Finance 실시간 PBR · 메모리 사이클 민감",
-      thresholds: PBR_THRESHOLDS["MU"],
-      verdict: getPbrVerdict("MU", muFinal),
-    },
-    {
-      symbol: "NVDA",
-      name: "엔비디아",
-      pbr: nvdaFinal,
-      isEstimate: isNvdaEstimate,
-      note: isNvdaEstimate
-        ? "추정값 (참고용) · AI 성장주 특성상 변동 큼"
-        : "Yahoo Finance 실시간 PBR · AI 성장주 특성상 변동 큼",
-      thresholds: PBR_THRESHOLDS["NVDA"],
-      verdict: getPbrVerdict("NVDA", nvdaFinal),
-    },
-  ];
-
-  const payload = { items, updatedAt: new Date().toISOString(), cached: false };
+  const payload = { items, updatedAt: now, cached: false };
   cache.set(KEY, { data: payload, ts: Date.now() });
   res.json(payload);
+});
+
+// ── 200일선 이격도별 과거 성과 (KOSPI 실제 일봉) ─────────────────────────────
+// "평균회귀 확률" 같은 고정 숫자 대신, 같은 구간에 있던 날들의 실제 뒤 수익률을 셉니다.
+router.get("/stocks/reversion-stats", async (_req, res) => {
+  try {
+    const p2 = Math.floor(Date.now() / 1000);
+    const url = `https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=852076800&period2=${p2}&interval=1d&includePrePost=false`;
+    const r = await fetch(url, { headers: { "User-Agent": YUA }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const j: any = await r.json();
+    const res0 = j?.chart?.result?.[0];
+    const ts: number[] = res0?.timestamp ?? [];
+    const cl: (number | null)[] = res0?.indicators?.quote?.[0]?.close ?? [];
+    const t: number[] = [], c: number[] = [];
+    ts.forEach((x, i) => { const v = cl[i]; if (v != null && v > 0) { t.push(x); c.push(v); } });
+    if (c.length < 2000) throw new Error("일봉 자료 부족");
+    const dev: number[] = [], cc: number[] = [], tt: number[] = [];
+    let sum = 0;
+    for (let i = 0; i < c.length; i++) {
+      sum += c[i];
+      if (i >= 200) sum -= c[i - 200];
+      if (i >= 199) { dev.push((c[i] / (sum / 200) - 1) * 100); cc.push(c[i]); tt.push(t[i]); }
+    }
+    const H: [string, number][] = [["1개월", 21], ["3개월", 63], ["6개월", 126], ["1년", 252]];
+    const BUCKETS: [string, number, number][] = [
+      ["-20% 이하", -1e9, -20], ["-20% ~ -15%", -20, -15], ["-15% ~ -10%", -15, -10], ["-10% ~ 0%", -10, 0],
+      ["0% ~ +10%", 0, 10], ["+10% ~ +20%", 10, 20], ["+20% ~ +30%", 20, 30], ["+30% ~ +40%", 30, 40], ["+40% 이상", 40, 1e9],
+    ];
+    const r1 = (x: number) => Math.round(x * 10) / 10;
+    const rows = BUCKETS.map(([label, lo, hi]) => {
+      const idx: number[] = [];
+      dev.forEach((d, i) => { if (d > lo && d <= hi) idx.push(i); });
+      let episodes = 0, prev = -999;
+      for (const i of idx) { if (i - prev > 20) episodes++; prev = i; }
+      const horizons = H.map(([name, h]) => {
+        const rs = idx.filter((i) => i + h < cc.length).map((i) => (cc[i + h] / cc[i] - 1) * 100);
+        if (!rs.length) return { name, n: 0, avg: null, positive: null, lossRate: null };
+        const avg = rs.reduce((a, b) => a + b, 0) / rs.length;
+        const pos = rs.filter((x) => x > 0).length / rs.length * 100;
+        return { name, n: rs.length, avg: r1(avg), positive: Math.round(pos), lossRate: Math.round(100 - pos) };
+      });
+      const full = idx.filter((i) => i + 252 < cc.length);
+      const dd = full.map((i) => { let m = cc[i]; for (let k = i; k <= i + 252; k++) m = Math.min(m, cc[k]); return (m / cc[i] - 1) * 100; });
+      return {
+        label, days: idx.length, episodes, horizons,
+        maxDrawdownAvg: dd.length ? r1(dd.reduce((a, b) => a + b, 0) / dd.length) : null,
+        maxDrawdownWorst: dd.length ? r1(Math.min(...dd)) : null,
+      };
+    });
+    const iso = (x: number) => new Date(x * 1000).toISOString().slice(0, 10);
+    res.json({
+      symbol: "^KS11", source: "Yahoo Finance 일봉 종가", from: iso(tt[0]), to: iso(tt[tt.length - 1]),
+      current: { dev200d: r1(dev[dev.length - 1]), date: iso(tt[tt.length - 1]) },
+      note: "겹치는 날을 모두 센 값이에요. 실제로 따로 일어난 일(묶음)은 \"묶음 수\"만큼이라 표본이 생각보다 적어요. 지난 결과가 앞으로도 같다는 뜻이 아니에요.",
+      rows, updatedAt: new Date().toISOString(),
+    });
+  } catch (e) {
+    res.status(502).json({ error: (e as Error).message });
+  }
 });
 
 // ── KOSPI 갭 캔들 방향 분석 (Python) ─────────────────────────────────────────

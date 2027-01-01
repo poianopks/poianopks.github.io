@@ -85,6 +85,7 @@ async function main() {
     { route: "stocks/alive-ath" },
     { route: "stocks/gap-analysis" },
     { route: "stocks/pbr" },
+    { route: "stocks/reversion-stats" },
     { route: "stocks/semiconductor-history" },
     { route: "stocks/signal-chart" },
     { route: "stocks/dram-history" },
@@ -151,10 +152,10 @@ async function main() {
     }
   }
 
-  fs.writeFileSync(
-    path.join(OUT, "_status.json"),
-    JSON.stringify({ builtAt: new Date().toISOString(), ok: ok.length, reused, failed }, null, 2),
-  );
+  const status = JSON.stringify({ builtAt: new Date().toISOString(), ok: ok.length, reused, failed }, null, 2);
+  fs.writeFileSync(path.join(OUT, "_status.json"), status);
+  // 이름이 "_"로 시작하는 파일은 GitHub Pages 가 내보내지 않아서, 화면용으로 status.json 도 만듭니다.
+  fs.writeFileSync(path.join(OUT, "status.json"), status);
   console.log(`✅ 새로 받음 ${ok.length}개 · ♻️ 이전 파일 재사용 ${reused.length}개 · ❌ 실패 ${failed.length}개`);
   for (const r of reused) console.log("  ♻️", r);
   for (const f of failed) console.log("  ❌", f);

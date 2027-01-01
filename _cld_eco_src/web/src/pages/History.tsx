@@ -213,7 +213,7 @@ export function History() {
           </div>
 
           <div className="p-3 bg-destructive/10 border border-destructive/20 rounded-lg text-xs">
-            <strong className="text-destructive">핵심 발견:</strong> 이격도가 클수록 평균회귀 확률 급증.
+            <strong className="text-destructive">핵심 발견:</strong> 이격도가 클수록 평균 쪽으로 돌아온 사례가 많았어요 (사례 수가 적어 확률은 아님).
             현재 KOSPI +67% → 역사상 극단치 → 동전 던지기(50%) 훨씬 초과하는 통계적 유의미한 위험 신호.
           </div>
         </CardContent>
@@ -349,7 +349,7 @@ export function History() {
             ))}
           </div>
           <div className="mt-4 p-3 bg-destructive/10 border border-destructive/20 rounded-lg text-sm text-center font-bold text-destructive">
-            결론: 9개 평균회귀 신호 vs 1개 예외 → 평균회귀 확률 <span className="text-xl">70~80%</span>
+            결론: 10개 사례 중 9개가 평균 쪽으로 돌아옴 <span className="text-xl">(9/10)</span> · 사례가 적어 앞날의 확률로 보기는 어려워요
           </div>
         </CardContent>
       </Card>

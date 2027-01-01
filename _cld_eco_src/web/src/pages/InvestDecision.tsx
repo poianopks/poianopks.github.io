@@ -34,7 +34,7 @@ const choices = [
     color: "bg-red-50 border-destructive/30",
     reason: (l: LiveValues | null) => l
       ? `지금은 200일선 이격 ${fmtPct(l.dev200d)}, 200주선 이격 ${fmtPct(l.dev200w)}. 어느 구간이든 한 번에 전액 매수하면 판단이 틀렸을 때 회복할 수단이 없습니다. (작성 당시 6~7월 고점에는 200일 +67%, 200주 +162%였고 이후 큰 폭으로 조정됐습니다.)`
-      : "200일선 이격 +67%, 200주선 이격 +162% 구간(6~7월 고점 당시)에서 전액 매수는 역사적으로 손익비가 최악. 평균회귀 확률 70~80%.",
+      : "200일선 이격 +67%, 200주선 이격 +162% 구간(6~7월 고점 당시)에서 전액 매수는 역사적으로 손익비가 나빴던 자리예요. 지난 사례 수가 적어 확률로 말하기는 어려워요 (대시보드의 과거 성과표 참고).",
     risk: "최대 -50% 이상 손실 가능" },
   { id: 2, label: "지금 전액 인버스(숏)", icon: "📉",
     genspark: "🔴 강하게 비추천", balanced: "🔴 강하게 비추천", verdict: "강비추",
@@ -135,7 +135,7 @@ function fmtPct(n: number) { return `${n >= 0 ? "+" : ""}${n.toFixed(2)}%`; }
 
 // ─── 5단계 동적 판정 ─────────────────────────────────────────────────────────
 function getVerdict(gap: number) {
-  if (gap >= 60) return { text: "극단 과열 · 평균회귀 경계", color: "text-destructive", bg: "bg-red-50 border-destructive/40", explain: "현재가가 200일선에서 역사적으로 가장 멀리 떨어졌습니다. 숏보다 위험한 것은 몰빵이며, 현금과 분할매수가 핵심입니다." };
+  if (gap >= 60) return { text: "역사적 최고 이격 · 평균회귀 경계", color: "text-destructive", bg: "bg-red-50 border-destructive/40", explain: "현재가가 200일선에서 역사적으로 가장 멀리 떨어졌습니다. 숏보다 위험한 것은 몰빵이며, 현금과 분할매수가 핵심입니다." };
   if (gap >= 30) return { text: "과열 강세장 · 방어적 참여", color: "text-amber-600", bg: "bg-amber-50 border-amber-400/60", explain: "추세는 강하지만 신규 진입 가격 부담이 큽니다. 소액 참여와 조정 대기가 균형적입니다." };
   if (gap >= 10) return { text: "강세장 정상권 · 분할 가능", color: "text-blue-600", bg: "bg-blue-50 border-blue-400/40", explain: "200일선 위 건강한 강세장. 업종 쏠림과 실적 확인 후 분할 진입 가능합니다." };
   if (gap >= 0)  return { text: "정상 강세장 · 적극 검토", color: "text-emerald-700", bg: "bg-emerald-50 border-emerald-400/40", explain: "이격도가 높지 않아 추세 참여와 분할매수를 병행할 수 있습니다." };
@@ -187,7 +187,7 @@ function Calculator({ live }: { live: LiveValues | null }) {
           {fmtPct(payload[0].value)}
         </p>
         <p className="text-muted-foreground mt-0.5">
-          {payload[0].value >= 60 ? "🔴 극단 과열" : payload[0].value >= 30 ? "🟡 과열" : payload[0].value >= 10 ? "🔵 정상" : "🟢 매수 기회"}
+          {payload[0].value >= 60 ? "🔴 역사적 최고 이격" : payload[0].value >= 30 ? "🟡 과열" : payload[0].value >= 10 ? "🔵 정상" : "🟢 평균 근처"}
         </p>
       </div>
     );
@@ -259,10 +259,10 @@ function Calculator({ live }: { live: LiveValues | null }) {
           </ResponsiveContainer>
         </div>
         <div className="flex flex-wrap gap-3 text-xs text-muted-foreground justify-center mt-1">
-          <span><span className="inline-block w-2.5 h-2.5 rounded-sm bg-destructive mr-1" />+60% 이상: 극단 과열</span>
+          <span><span className="inline-block w-2.5 h-2.5 rounded-sm bg-destructive mr-1" />+60% 이상: 역사적 최고 이격</span>
           <span><span className="inline-block w-2.5 h-2.5 rounded-sm bg-amber-500 mr-1" />+20~60%: 과열 주의</span>
           <span><span className="inline-block w-2.5 h-2.5 rounded-sm bg-blue-500 mr-1" />+10~20%: 정상 강세</span>
-          <span><span className="inline-block w-2.5 h-2.5 rounded-sm bg-emerald-500 mr-1" />0~10%: 매수 기회</span>
+          <span><span className="inline-block w-2.5 h-2.5 rounded-sm bg-emerald-500 mr-1" />0~10%: 평균 근처</span>
         </div>
       </div>
 

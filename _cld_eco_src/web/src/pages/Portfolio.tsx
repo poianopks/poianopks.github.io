@@ -27,7 +27,7 @@ const portfolioAlloc = [
 const kospiEntryConditions = [
   { level: "6,500", deviation: "+20%", action: "10% 진입", amount: "500만원", urgency: "관찰 시작", color: "text-amber-400", bg: "bg-amber-500/10 border-amber-500/20" },
   { level: "5,800", deviation: "+10%", action: "20% 진입", amount: "1,000만원", urgency: "분할 매수", color: "text-blue-400", bg: "bg-blue-500/10 border-blue-500/20" },
-  { level: "5,000", deviation: "MA200 근처", action: "30% 진입", amount: "1,500만원", urgency: "적극 매수", color: "text-emerald-400", bg: "bg-emerald-500/10 border-emerald-500/20" },
+  { level: "5,000", deviation: "MA200 근처", action: "30% 진입", amount: "1,500만원", urgency: "계획 핵심 구간", color: "text-emerald-400", bg: "bg-emerald-500/10 border-emerald-500/20" },
   { level: "4,500", deviation: "-5% 이하", action: "40% 진입", amount: "2,000만원", urgency: "핵심 매수", color: "text-emerald-400", bg: "bg-emerald-500/10 border-emerald-500/20" },
 ];
 
@@ -251,7 +251,7 @@ export function Portfolio() {
           <h3 className="font-black text-lg mb-4 text-center">📌 3줄 핵심 요약</h3>
           <div className="space-y-3">
             {[
-              { num: "01", text: "코스피 +67% 이격은 역사적 극단치 → 평균회귀 확률 70~80% (역사상 5/5)", color: "text-destructive" },
+              { num: "01", text: "코스피 +67% 이격은 역사적 극단치 → 지난 5번 모두 평균 쪽으로 돌아왔지만, 사례가 5번뿐이라 확률로 보기는 어려워요", color: "text-destructive" },
               { num: "02", text: "지금은 매수 아닌 현금 보유 + 미국 ETF 분산 DCA가 합리적 대응", color: "text-amber-400" },
               { num: "03", text: "'수익 극대화'보다 '절대 안 망하기' — 버핏 1원칙: 절대 돈을 잃지 마라", color: "text-emerald-400" },
             ].map((item) => (

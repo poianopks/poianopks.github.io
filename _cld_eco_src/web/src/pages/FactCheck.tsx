@@ -631,7 +631,7 @@ function AdrChartPanel({ symbol, name, onClose }: { symbol: string; name: string
 const PHASES = [
   {
     id: "A1", label: "상승 초기", section: "상승 구간 A", color: "#2E7D32",
-    action: "적극 매수", actionClass: "bg-emerald-100 text-emerald-700",
+    action: "매수 고려 (이론상)", actionClass: "bg-emerald-100 text-emerald-700",
     description: "바닥을 지나 소수의 투자자만 회복을 감지합니다. 대부분의 사람이 여전히 비관적이고 주식을 멀리합니다. 이 시기에 용기 있게 투자한 사람이 가장 큰 수익을 올립니다.",
     signals: "금리 하락 시작, 경기침체 공식 선언, 뉴스는 여전히 어두움, 거래량 감소",
   },
