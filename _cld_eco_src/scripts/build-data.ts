@@ -16,6 +16,7 @@ import { collectNews } from "../server/news";
 import { collectBrief } from "../server/brief";
 import { collectBreadth } from "../server/breadth";
 import { collectFlows } from "../server/flows";
+import { collectFutures } from "../server/futures";
 
 const OUT = path.resolve(import.meta.dirname, "../web/public/api");
 const PREV_BASE = process.env.PREV_BASE ?? "https://poianopks.github.io/cld_eco/";
@@ -188,6 +189,26 @@ async function main() {
         fs.writeFileSync(dest, JSON.stringify(prev));
         reused.push(`stocks/flows (${(e as Error).message})`);
       } else failed.push(`stocks/flows (${(e as Error).message})`);
+    }
+  }
+
+  // 8) 코스피200 선물 (이전 파일에 선물 수급을 날마다 이어 붙임)
+  {
+    const dest = fileFor({ route: "stocks/futures" });
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    const live = await getJson(`${PREV_BASE}api/${staticKey("stocks/futures", "")}`, 20_000).catch(() => null);
+    let local: any = null;
+    try { local = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), "../cld_eco/api/stocks/futures.json"), "utf8")); } catch { /* 없음 */ }
+    const flowDays = (d: any) => (d?.rows ?? []).filter((r: any) => r.foreign != null).length;
+    const prev = flowDays(local) > flowDays(live) ? local : live;
+    try {
+      fs.writeFileSync(dest, JSON.stringify(await collectFutures(prev)));
+      ok.push("stocks/futures");
+    } catch (e) {
+      if (prev) {
+        fs.writeFileSync(dest, JSON.stringify(prev));
+        reused.push(`stocks/futures (${(e as Error).message})`);
+      } else failed.push(`stocks/futures (${(e as Error).message})`);
     }
   }
 

@@ -2,6 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { ReversionStatsCard } from "@/components/ReversionStats";
 import { BreadthCard } from "@/components/Breadth";
 import { FlowsCard } from "@/components/Flows";
+import { FuturesCard } from "@/components/Futures";
 import { Badge } from "@/components/ui/badge";
 import { ComposedChart, Area, Line, BarChart, Bar, Cell, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
@@ -595,6 +596,9 @@ export function Dashboard({ stockData }: Props) {
 
       {/* 외국인·기관 누적 수급 (보조 자료) */}
       <FlowsCard />
+
+      {/* 코스피200 선물 (가격·거래량·수급·베이시스) */}
+      <FuturesCard />
 
       {/* KOSPI 200주선 과거 기준점 + 현재 시세 차트 */}
       <Card className="overflow-hidden border-border/50">
