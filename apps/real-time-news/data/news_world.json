@@ -1,116 +1,156 @@
 [
   {
-    "id": "CNBC-1-2026-12-31T15:12:39.000Z",
-    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-    "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "id": "CNBC-0-2026-12-31T23:22:08.000Z",
+    "title": "Trump hikes Canada auto tariffs to 35%",
+    "description": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+    "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-31T15:12:39.000Z"
+    "publishedAt": "2026-12-31T23:22:08.000Z"
   },
   {
-    "id": "MarketWatch-0-2026-12-31T15:03:00.000Z",
-    "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
-    "description": "Critics are raising concerns about denials of care and lack of information about appeals.",
-    "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-31T15:03:00.000Z"
-  },
-  {
-    "id": "MarketWatch-1-2026-12-31T14:46:00.000Z",
-    "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-    "description": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
-    "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-31T14:46:00.000Z"
-  },
-  {
-    "id": "MarketWatch-2-2026-12-31T14:43:00.000Z",
+    "id": "MarketWatch-3-2026-12-31T23:07:00.000Z",
     "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
     "description": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
     "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
     "imageUrl": null,
     "source": "MarketWatch",
     "category": "글로벌",
-    "publishedAt": "2026-12-31T14:43:00.000Z"
+    "publishedAt": "2026-12-31T23:07:00.000Z"
   },
   {
-    "id": "CNBC-2-2026-12-31T14:38:59.000Z",
+    "id": "MarketWatch-5-2026-12-31T20:35:00.000Z",
+    "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+    "description": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-31T20:35:00.000Z"
+  },
+  {
+    "id": "CNBC-5-2026-12-31T20:07:56.000Z",
+    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+    "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-31T20:07:56.000Z"
+  },
+  {
+    "id": "CNBC-14-2026-12-31T19:29:07.000Z",
+    "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+    "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+    "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-31T19:29:07.000Z"
+  },
+  {
+    "id": "CNBC-6-2026-12-31T19:21:31.000Z",
+    "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+    "description": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+    "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-31T19:21:31.000Z"
+  },
+  {
+    "id": "MarketWatch-6-2026-12-31T19:21:00.000Z",
+    "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+    "description": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+    "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-31T19:21:00.000Z"
+  },
+  {
+    "id": "MarketWatch-7-2026-12-31T18:43:00.000Z",
+    "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+    "description": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+    "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-31T18:43:00.000Z"
+  },
+  {
+    "id": "MarketWatch-8-2026-12-31T18:16:00.000Z",
+    "title": "How the stock market has been transformed heading into 2027",
+    "description": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
+    "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+    "imageUrl": null,
+    "source": "MarketWatch",
+    "category": "글로벌",
+    "publishedAt": "2026-12-31T18:16:00.000Z"
+  },
+  {
+    "id": "CNBC-11-2026-12-31T18:06:35.000Z",
+    "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+    "description": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+    "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-31T18:06:35.000Z"
+  },
+  {
+    "id": "CNBC-4-2026-12-31T17:45:33.000Z",
+    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "description": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+    "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-31T17:45:33.000Z"
+  },
+  {
+    "id": "CNBC-10-2026-12-31T17:37:44.000Z",
+    "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+    "description": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+    "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+    "imageUrl": null,
+    "source": "CNBC",
+    "category": "글로벌",
+    "publishedAt": "2026-12-31T17:37:44.000Z"
+  },
+  {
+    "id": "CNBC-1-2026-12-31T17:03:21.000Z",
     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
     "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
     "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-31T14:38:59.000Z"
+    "publishedAt": "2026-12-31T17:03:21.000Z"
   },
   {
-    "id": "MarketWatch-5-2026-12-31T14:27:00.000Z",
-    "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-    "description": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
-    "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-31T14:27:00.000Z"
-  },
-  {
-    "id": "MarketWatch-6-2026-12-31T14:16:00.000Z",
-    "title": "Learn how to moneymaxx in the new year",
-    "description": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
-    "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-31T14:16:00.000Z"
-  },
-  {
-    "id": "MarketWatch-7-2026-12-31T14:14:00.000Z",
-    "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-    "description": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
-    "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-31T14:14:00.000Z"
-  },
-  {
-    "id": "MarketWatch-9-2026-12-31T14:10:00.000Z",
-    "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-    "description": "Go West? Maybe. Go to a military town? Think about it.",
-    "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
-    "imageUrl": null,
-    "source": "MarketWatch",
-    "category": "글로벌",
-    "publishedAt": "2026-12-31T14:10:00.000Z"
-  },
-  {
-    "id": "CNBC-13-2026-12-31T14:07:36.000Z",
-    "title": "Our top 10 things to watch in the stock market Thursday",
-    "description": "Stocks are pointing to a lower open, while oil and copper prices are spiking.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+    "id": "CNBC-3-2026-12-31T17:02:05.000Z",
+    "title": "Energy investing outlook for 2027: Four themes to watch",
+    "description": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+    "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-31T14:07:36.000Z"
+    "publishedAt": "2026-12-31T17:02:05.000Z"
   },
   {
-    "id": "CNBC-0-2026-12-31T13:11:15.000Z",
-    "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-    "description": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-    "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "id": "CNBC-9-2026-12-31T16:20:58.000Z",
+    "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+    "description": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
+    "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
     "imageUrl": null,
     "source": "CNBC",
     "category": "글로벌",
-    "publishedAt": "2026-12-31T13:11:15.000Z"
+    "publishedAt": "2026-12-31T16:20:58.000Z"
   },
   {
-    "id": "CNBC-10-2026-12-31T12:27:24.000Z",
+    "id": "CNBC-18-2026-12-31T12:27:24.000Z",
     "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
     "description": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
     "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
@@ -120,7 +160,7 @@
     "publishedAt": "2026-12-31T12:27:24.000Z"
   },
   {
-    "id": "CNBC-7-2026-12-31T06:00:01.000Z",
+    "id": "CNBC-15-2026-12-31T06:00:01.000Z",
     "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
     "description": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
     "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
@@ -130,27 +170,7 @@
     "publishedAt": "2026-12-31T06:00:01.000Z"
   },
   {
-    "id": "CNBC-12-2026-12-31T03:26:20.000Z",
-    "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-    "description": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
-    "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-31T03:26:20.000Z"
-  },
-  {
-    "id": "CNBC-17-2026-12-31T02:42:53.000Z",
-    "title": "China's factory activity contracts for a third straight month",
-    "description": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
-    "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-31T02:42:53.000Z"
-  },
-  {
-    "id": "CNBC-5-2026-12-30T23:13:14.000Z",
+    "id": "CNBC-7-2026-12-30T23:13:14.000Z",
     "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
     "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
     "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
@@ -160,17 +180,7 @@
     "publishedAt": "2026-12-30T23:13:14.000Z"
   },
   {
-    "id": "CNBC-16-2026-12-30T19:47:49.000Z",
-    "title": "Prediction market traders are split on rate outlook for 2027",
-    "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-    "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-30T19:47:49.000Z"
-  },
-  {
-    "id": "CNBC-8-2026-12-30T19:43:41.000Z",
+    "id": "CNBC-16-2026-12-30T19:43:41.000Z",
     "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
     "description": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
@@ -180,7 +190,7 @@
     "publishedAt": "2026-12-30T19:43:41.000Z"
   },
   {
-    "id": "CNBC-4-2026-12-30T18:24:15.000Z",
+    "id": "CNBC-13-2026-12-30T18:24:15.000Z",
     "title": "Google says the Gemini hack was material. It hasn’t said why",
     "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
     "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
@@ -190,27 +200,7 @@
     "publishedAt": "2026-12-30T18:24:15.000Z"
   },
   {
-    "id": "CNBC-15-2026-12-30T18:14:38.000Z",
-    "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
-    "description": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
-    "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-30T18:14:38.000Z"
-  },
-  {
-    "id": "CNBC-14-2026-12-30T16:02:34.000Z",
-    "title": "Where investors see opportunity in commercial real estate in 2027",
-    "description": "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.",
-    "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-30T16:02:34.000Z"
-  },
-  {
-    "id": "CNBC-11-2026-12-30T13:48:53.000Z",
+    "id": "CNBC-19-2026-12-30T13:48:53.000Z",
     "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
     "description": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
     "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
@@ -218,26 +208,6 @@
     "source": "CNBC",
     "category": "글로벌",
     "publishedAt": "2026-12-30T13:48:53.000Z"
-  },
-  {
-    "id": "CNBC-18-2026-12-30T10:13:40.000Z",
-    "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-    "description": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-    "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-30T10:13:40.000Z"
-  },
-  {
-    "id": "CNBC-19-2026-12-30T07:50:23.000Z",
-    "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-    "description": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-    "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-    "imageUrl": null,
-    "source": "CNBC",
-    "category": "글로벌",
-    "publishedAt": "2026-12-30T07:50:23.000Z"
   },
   {
     "id": "WSJ Markets-0-2025-01-27T19:26:00.000Z",

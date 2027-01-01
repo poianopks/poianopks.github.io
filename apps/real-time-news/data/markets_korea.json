@@ -12,22 +12,22 @@
     "changePercent": 2.2722497,
     "previousClose": 761.8
   },
-  "bondYield10y": 5.1619997,
-  "bondYield30y": 5.557,
-  "vixLevel": 17.53,
+  "bondYield10y": 5.2,
+  "bondYield30y": 5.5810003,
+  "vixLevel": 17.69,
   "riskItems": [
     {
-      "title": "미국 30년물 금리 5.56%",
+      "title": "미국 30년물 금리 5.58%",
       "detail": "2007년 서브프라임 이후 최고치. 빅테크 AI 데이터센터 CAPEX에 자금 조달 부담 → 반도체 수요 감소 위험 상존.",
       "level": "high"
     },
     {
-      "title": "미국 10년물 금리 5.16%",
+      "title": "미국 10년물 금리 5.20%",
       "detail": "장기 기대수익률 기준선 상승. 위험자산 대비 국채 매력 증가, 코스피 외국인 이탈 압박.",
       "level": "high"
     },
     {
-      "title": "VIX 공포지수 17.5",
+      "title": "VIX 공포지수 17.7",
       "detail": "안정 구간. 과도한 낙관 시 역설적 경계 신호 — 공포가 없을 때가 위험한 때.",
       "level": "low"
     },
@@ -185,6 +185,6 @@
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2026-12-31T15:15:38.189Z",
+  "updatedAt": "2027-01-01T04:02:04.186Z",
   "isRealtime": false
 }
