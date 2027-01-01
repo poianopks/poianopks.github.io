@@ -130,7 +130,7 @@ ATH 갱신 중인 시장에서 숏을 쳤을 때 실제 일어나는 일:
       a: `현재 주식이 없는 상황이라면:
 
 ① 숏/인버스 → 절대 하지 않음 (타이밍 불가, 시간 손실, 심리 압박)
-② 지금 큰 금액 매수 → 하지 않음 (역사적 극단 과열)
+② 지금 큰 금액 매수 → 하지 않음 (그때 기준 역사적 최고 수준 이격)
 ③ 전액 현금 → 기본으로 유지하되, FOMO 관리 필요
 
 내 선택:
@@ -212,7 +212,7 @@ ATH 갱신 중인 시장에서 숏을 쳤을 때 실제 일어나는 일:
                 <Row label="저점 대비 상승" val={aprPct} sub={`2,284 → ${displayPrice}`} color="text-red-600" />
                 <Row label="1년 상승률" val="약 +200%" color="text-red-600" />
                 <Row label="200주 이동평균" val={displayMa200w} sub={`현재가 대비 ${displayDev200w} 위`} />
-                <Row label="200주 이격도" val={displayDev200w} sub="역사적 극단 과열" color="text-red-600" />
+                <Row label="200주 이격도" val={displayDev200w} sub="장기 기준선(200주)과의 거리" color="text-red-600" />
               </div>
               <div>
                 <div className="text-xs font-bold text-blue-600 mb-3 uppercase tracking-wide">배경 요인</div>

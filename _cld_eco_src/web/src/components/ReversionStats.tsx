@@ -11,6 +11,14 @@ export function rowIndexFor(dev: number | null | undefined) {
   return BOUNDS.findIndex(([lo, hi]) => dev > lo && dev <= hi);
 }
 
+/** 묶음 수(따로 일어난 사례)에 따른 신뢰 등급 — 10번 미만은 비율·판정에 쓰지 않음 */
+export function tierOf(ep: number) {
+  if (ep < 10) return { label: "표본 부족 · 판정 제외", cls: "bg-red-100 text-red-700", usable: false };
+  if (ep < 15) return { label: "제한적 참고", cls: "bg-amber-100 text-amber-800", usable: true };
+  if (ep < 30) return { label: "참고용", cls: "bg-sky-100 text-sky-800", usable: true };
+  return { label: "통계 참고 가능", cls: "bg-emerald-100 text-emerald-800", usable: true };
+}
+
 export function useReversionStats() {
   const [d, setD] = useState<ReversionData | null>(null);
   useEffect(() => {
@@ -26,9 +34,11 @@ export function ReversionHint({ dev }: { dev: number | null | undefined }) {
   const row = d && i >= 0 ? d.rows[i] : null;
   const y = row?.horizons.find((h) => h.name === "1년");
   if (!row || !y || y.positive == null) return <span className="text-slate-500 font-bold">과거 이격도 통계는 대시보드에서</span>;
+  const tier = tierOf(row.episodes);
+  if (!tier.usable) return <span className="text-slate-500 font-bold">이 구간은 과거 사례 {row.episodes}번뿐이라 통계로 보지 않아요 · 최악 추가 하락 {row.maxDrawdownWorst}%</span>;
   return (
     <span className="text-amber-500 font-bold" title={`${d!.from}~${d!.to} KOSPI 일봉, 같은 구간 ${row.days}일(묶음 ${row.episodes}번)`}>
-      이 구간 과거 1년 뒤 오른 비율 {y.positive}% · 그사이 평균 추가 하락 {row.maxDrawdownAvg}% (표본 {row.episodes}번)
+      이 구간 과거 사례 {row.episodes}번({tier.label}) · 최악 추가 하락 {row.maxDrawdownWorst}% · 1년 뒤 오른 비율 {y.positive}%
     </span>
   );
 }
@@ -52,25 +62,28 @@ export function ReversionStatsCard({ dev }: { dev: number | null | undefined }) 
           <thead>
             <tr className="bg-slate-100 text-slate-700">
               <th className="p-1.5 text-left">200일 이격도</th>
-              <th className="p-1.5">표본(날 / 묶음)</th>
+              <th className="p-1.5">과거 사례 (묶음 / 날)</th>
+              <th className="p-1.5">신뢰 등급</th>
+              <th className="p-1.5">1년 안 최대 추가 하락 (최악 / 평균)</th>
+              <th className="p-1.5">1년 뒤 손실 비율</th>
               <th className="p-1.5">1개월 뒤 평균</th>
               <th className="p-1.5">3개월 뒤 평균</th>
               <th className="p-1.5">6개월 뒤 평균</th>
               <th className="p-1.5">1년 뒤 평균</th>
-              <th className="p-1.5">1년 뒤 손실 비율</th>
-              <th className="p-1.5">1년 안 최대 추가 하락 (평균 / 최악)</th>
             </tr>
           </thead>
           <tbody>
             {d.rows.map((r, i) => {
               const y = r.horizons.find((h) => h.name === "1년");
+              const tier = tierOf(r.episodes);
               return (
                 <tr key={r.label} className={i === cur ? "bg-amber-100 font-bold" : "border-t border-slate-200"}>
                   <td className="p-1.5 whitespace-nowrap">{i === cur ? "👉 " : ""}{r.label}</td>
-                  <td className="p-1.5 text-center">{r.days.toLocaleString()} / {r.episodes}</td>
-                  {r.horizons.map((h) => <td key={h.name} className="p-1.5 text-center">{pct(h.avg)}</td>)}
-                  <td className="p-1.5 text-center">{y?.lossRate == null ? "-" : `${y.lossRate}%`}</td>
-                  <td className="p-1.5 text-center">{pct(r.maxDrawdownAvg)} / {pct(r.maxDrawdownWorst)}</td>
+                  <td className="p-1.5 text-center">{r.episodes}번 / {r.days.toLocaleString()}일</td>
+                  <td className="p-1.5 text-center"><span className={`px-1.5 py-0.5 rounded ${tier.cls}`}>{tier.label}</span></td>
+                  <td className="p-1.5 text-center">{pct(r.maxDrawdownWorst)} / {pct(r.maxDrawdownAvg)}</td>
+                  <td className="p-1.5 text-center">{!tier.usable || y?.lossRate == null ? "-" : `${y.lossRate}%`}</td>
+                  {r.horizons.map((h) => <td key={h.name} className="p-1.5 text-center text-slate-500">{tier.usable ? pct(h.avg) : "-"}</td>)}
                 </tr>
               );
             })}
@@ -78,7 +91,7 @@ export function ReversionStatsCard({ dev }: { dev: number | null | undefined }) 
         </table>
       </div>
       <p className="text-xs text-muted-foreground leading-relaxed">
-        ℹ️ {d.note} 크게 떨어진 구간은 1년 뒤 평균이 좋았지만, 그사이 평균 15~20% 더 떨어진 적도 많았어요. 이격도만으로는 단순 조정인지 실적 악화인지 알 수 없으니 실적·수급·재무를 함께 확인하세요.
+        ℹ️ 신뢰 등급은 따로 일어난 사례(묶음) 수로 나눠요: 10번 미만 표본 부족(비율·판정에 쓰지 않음), 10~14번 제한적 참고, 15~29번 참고용, 30번 이상 통계 참고 가능. {d.note} 크게 떨어진 구간은 1년 뒤 평균이 좋았지만, 그사이 평균 15~20% 더 떨어진 적도 많았어요. 이격도만으로는 단순 조정인지 실적 악화인지 알 수 없으니 실적·수급·재무를 함께 확인하세요.
       </p>
     </div>
   );

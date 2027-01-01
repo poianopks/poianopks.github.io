@@ -699,7 +699,7 @@ export function Turnaround() {
       {/* ── Scoring explanation ─────────────────────────────────────────────── */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
         {[
-          { icon: "📉", title: "저가권 점수 (40점)", desc: "52주 고점 대비 많이 내려올수록 높음 — 역발상 매수 기회" },
+          { icon: "📉", title: "저가권 점수 (40점)", desc: "52주 고점 대비 많이 내려올수록 높음 — 싸진 이유(실적·재무)를 먼저 확인할 후보" },
           { icon: "🔄", title: "반등 모멘텀 (30점)", desc: "3개월 하락 후 최근 1개월 반등 시작 시 최고점 — 바닥 확인 신호" },
           { icon: "📊", title: "거래량 수급 (30점)", desc: "20일 거래량이 6개월 평균 대비 급증 → 기관·외국인 매집 추정 신호" },
         ].map(({ icon, title, desc }) => (

@@ -14,6 +14,7 @@ import turnaroundRouter, { CANDIDATES, WATCHLIST_STOCKS } from "../server/routes
 import { staticKey } from "../web/src/lib/staticApi";
 import { collectNews } from "../server/news";
 import { collectBrief } from "../server/brief";
+import { collectBreadth } from "../server/breadth";
 
 const OUT = path.resolve(import.meta.dirname, "../web/public/api");
 const PREV_BASE = process.env.PREV_BASE ?? "https://poianopks.github.io/cld_eco/";
@@ -149,6 +150,22 @@ async function main() {
         fs.writeFileSync(dest, JSON.stringify(prev));
         reused.push(`brief/kospi (${(e as Error).message})`);
       } else failed.push(`brief/kospi (${(e as Error).message})`);
+    }
+  }
+
+  // 6) 시장의 폭: 상승·하락 종목 수 (이전 파일에 날마다 이어 붙임)
+  {
+    const dest = fileFor({ route: "stocks/breadth" });
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    const prev = await getJson(`${PREV_BASE}api/${staticKey("stocks/breadth", "")}`, 20_000).catch(() => null);
+    try {
+      fs.writeFileSync(dest, JSON.stringify(await collectBreadth(prev)));
+      ok.push("stocks/breadth");
+    } catch (e) {
+      if (prev) {
+        fs.writeFileSync(dest, JSON.stringify(prev));
+        reused.push(`stocks/breadth (${(e as Error).message})`);
+      } else failed.push(`stocks/breadth (${(e as Error).message})`);
     }
   }
 

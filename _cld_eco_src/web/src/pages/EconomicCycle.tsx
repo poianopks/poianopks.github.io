@@ -815,7 +815,7 @@ export function EconomicCycle() {
               {(data.coincident?.direction ?? "flat") === "up"
                 ? "현재 경기 호조. 뉴스 좋음. 주의: 이미 선반영된 가격."
                 : (data.coincident?.direction ?? "flat") === "down"
-                ? "현재 경기 위축. 하지만 선행이 반등 중이면 매수 기회."
+                ? "현재 경기 위축. 하지만 선행지수가 반등 중이면 회복 초기일 수 있어 실적 변화를 확인할 때예요."
                 : "현재 경기 보합. 방향성 확인 필요."}
             </div>
           </div>
@@ -896,7 +896,7 @@ export function EconomicCycle() {
                   transition={{ duration: 1.5, ease: "easeOut" }}
                 />
               </div>
-              <span className="text-xs text-orange-700 w-16 shrink-0">극단 과열</span>
+              <span className="text-xs text-orange-700 w-16 shrink-0">최고 과열</span>
             </div>
             <div className="grid grid-cols-3 gap-2 mt-3 text-xs">
               <div className="text-center p-2 rounded-lg bg-white border border-orange-200">

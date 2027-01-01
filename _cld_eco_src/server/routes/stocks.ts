@@ -219,6 +219,9 @@ function saneFor(symbol: string, d: PbrDetail | null): PbrDetail | null {
 const UNJUDGED = { grade: "unknown", label: "판정 안 함", color: "text-gray-500", bg: "bg-gray-50", border: "border-gray-300",
   reason: "지금 값을 받지 못해 2026년 7월 추정값을 참고로만 보여 줘요. 종합 판정에서 뺐어요." };
 
+const INDEX_UNJUDGED = { grade: "unknown", label: "참고만", color: "text-gray-500", bg: "bg-gray-50", border: "border-gray-300",
+  reason: "지수 PBR은 가격 기준일·BPS 기준일·산식·발표 시차가 통일되지 않아 판정과 종합 판정에서 뺐어요." };
+
 router.get("/stocks/pbr", async (req, res) => {
   const KEY = "pbr_v5";
   const hit = cache.get(KEY);
@@ -239,11 +242,11 @@ router.get("/stocks/pbr", async (req, res) => {
   if (skNaver) y["000660.KS"] = { pbr: skNaver.pbr, bookValue: skNaver.bps, basisDate: "최근 확정 BPS", source: "네이버 증권" };
 
   const META: Record<string, { name: string; proxy?: string; extra?: string }> = {
-    "^KS11": { name: "KOSPI", proxy: "KODEX 200 ETF(069500) 기준 근사치" },
+    "^KS11": { name: "KOSPI", proxy: "ETF 보유종목 기준 참고 PBR (KODEX 200 · 공식 지수 PBR 아님)" },
     "005930.KS": { name: "삼성전자" },
     "000660.KS": { name: "SK하이닉스", extra: "반도체 사이클에 따라 PBR 변동 폭 매우 큼" },
-    "^GSPC": { name: "S&P 500", proxy: "SPY ETF 기준 근사치" },
-    "^NDX": { name: "NASDAQ 100", proxy: "QQQ ETF 기준 근사치" },
+    "^GSPC": { name: "S&P 500", proxy: "ETF 보유종목 기준 참고 PBR (SPY · 공식 지수 PBR 아님)" },
+    "^NDX": { name: "NASDAQ 100", proxy: "ETF 보유종목 기준 참고 PBR (QQQ · 공식 지수 PBR 아님)" },
     TSM: { name: "TSMC", extra: "미국 ADR(1주=본국 5주)이라 자료가 자주 어긋나요 · 파운드리 업황 민감" },
     MU: { name: "마이크론", extra: "메모리 사이클 민감" },
     NVDA: { name: "엔비디아", extra: "성장주라 PBR 기준이 경기순환주와 달라요" },
@@ -255,14 +258,16 @@ router.get("/stocks/pbr", async (req, res) => {
     const isEstimate = !d;
     const pbr = d ? d.pbr : PBR_ESTIMATES[symbol];
     const bv = d?.bookValue != null ? ` · 주당순자산 ${d.bookValue.toLocaleString("ko-KR")}` : "";
+    const isIndex = !!m.proxy;
     const note = isEstimate
-      ? `2026년 7월 추정값 (지금 값 아님 · 판정 제외)${m.extra ? " · " + m.extra : ""}`
+      ? `2026년 7월 추정값 (지금 값 아님 · 판정 제외)${m.proxy ? " · " + m.proxy : ""}${m.extra ? " · " + m.extra : ""}`
       : [`${d!.source}${m.proxy ? " · " + m.proxy : ""}`, d!.basisDate ? `장부가 기준: ${d!.basisDate}${bv}` : "", m.extra ?? ""].filter(Boolean).join(" · ");
     return {
       symbol,
       name: m.name,
       pbr,
       isEstimate,
+      isIndex,
       note,
       source: isEstimate ? "고정 추정값 (2026.07)" : d!.source,
       basisDate: isEstimate ? "2026.07 추정" : d!.basisDate,
@@ -270,7 +275,7 @@ router.get("/stocks/pbr", async (req, res) => {
       formula: "PBR = 주가 ÷ 주당순자산(BPS)",
       consolidated: "연결·별도 구분은 출처가 따로 알려 주지 않아요",
       thresholds: PBR_THRESHOLDS[symbol],
-      verdict: isEstimate ? UNJUDGED : getPbrVerdict(symbol, pbr),
+      verdict: isEstimate ? UNJUDGED : isIndex ? INDEX_UNJUDGED : getPbrVerdict(symbol, pbr),
     };
   });
 
