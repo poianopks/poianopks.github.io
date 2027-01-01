@@ -2,6 +2,8 @@ import { useState, useEffect } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { AnimatePresence, motion } from "framer-motion";
 import { Dashboard } from "@/pages/Dashboard";
+import { DataStatus } from "@/components/DataStatus";
+import { ReversionHint } from "@/components/ReversionStats";
 import { History } from "@/pages/History";
 import { Strategy } from "@/pages/Strategy";
 import { Scenarios } from "@/pages/Scenarios";
@@ -80,7 +82,7 @@ function Ticker() {
   ];
 
   const updatedAt = data.updatedAt
-    ? new Date(data.updatedAt).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" })
+    ? new Date(data.updatedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })
     : "";
 
   return (
@@ -88,7 +90,7 @@ function Ticker() {
       <div className="flex items-stretch">
         <div className="bg-destructive px-3 py-1.5 text-xs font-black tracking-widest text-white shrink-0 flex items-center gap-1.5 uppercase">
           <LiveDot ok={isLive} />
-          LIVE
+          시세
         </div>
         {athBreached && (
           <div className="shrink-0 flex items-center gap-1.5 px-3 py-1.5 bg-red-600 text-white text-xs font-black animate-pulse border-r border-red-700 whitespace-nowrap">
@@ -125,7 +127,7 @@ function Ticker() {
             title="새로고침"
           >
             <LiveDot ok={isLive} />
-            {isLive ? `업데이트 ${updatedAt}` : "폴백 데이터"}
+            {isLive ? `받은 시각 ${updatedAt}` : "예비 자료 (최신 아님)"}
           </button>
         )}
       </div>
@@ -197,6 +199,7 @@ function StandalonePage({ tab }: { tab: string }) {
           </a>
         </div>
         <Ticker />
+        <DataStatus />
       </header>
       <main className="container max-w-screen-xl mx-auto px-4 py-8 pb-12">
         <TabContent tab={tab} stockData={stockData} />
@@ -258,11 +261,12 @@ function MainApp() {
               200주 이격 {fmtDev(kospiDev200w)}
             </span>
             <span className="text-muted-foreground">|</span>
-            <span className="text-amber-400 font-bold">평균회귀 확률 70~80%</span>
+            <ReversionHint dev={kospiDev200d} />
           </div>
         </div>
 
         <Ticker />
+        <DataStatus />
 
         <div className="border-t border-border/20 overflow-x-auto scrollbar-none">
           <div className="container max-w-screen-xl mx-auto flex min-w-max">
