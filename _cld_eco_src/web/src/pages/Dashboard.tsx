@@ -1,5 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { ReversionStatsCard } from "@/components/ReversionStats";
+import { BreadthCard } from "@/components/Breadth";
 import { Badge } from "@/components/ui/badge";
 import { ComposedChart, Area, Line, BarChart, Bar, Cell, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
@@ -225,7 +226,7 @@ function PbrMeter({ item, isLive }: { item: PbrItem; isLive: boolean }) {
   const scaleMax = t.high * 1.5;
   const pct = Math.min(100, Math.max(0, ((pbr - scaleMin) / (scaleMax - scaleMin)) * 100));
 
-  const unk = verdict.grade === "unknown" || !!isEstimate;
+  const unk = verdict.grade === "unknown" || !!isEstimate || !!item.isIndex;
   const gradeEmoji = unk ? "⚪" : verdict.grade === "cheap" ? "🟢" : verdict.grade === "fair" ? "🔵" : verdict.grade === "pricey" ? "🟡" : "🔴";
   const gradeTextColor = unk ? "text-gray-500" : verdict.grade === "cheap" ? "text-emerald-600" : verdict.grade === "fair" ? "text-blue-600" : verdict.grade === "pricey" ? "text-amber-600" : "text-red-600";
   const gradeBorderColor = unk ? "border-gray-300 border-dashed" : verdict.grade === "cheap" ? "border-emerald-300" : verdict.grade === "fair" ? "border-blue-300" : verdict.grade === "pricey" ? "border-amber-300" : "border-red-400";
@@ -546,7 +547,7 @@ export function Dashboard({ stockData }: Props) {
               <span className="w-1.5 h-1.5 rounded-full bg-destructive animate-pulse" />200주 이격도
             </div>
             <div className="text-4xl font-black text-destructive tracking-tight">{fmtDev(dev200w)}</div>
-            <div className="text-xs text-destructive/70 mt-1">역사적 극단치</div>
+            <div className="text-xs text-destructive/70 mt-1">{dev200w == null ? "데이터 확인 중" : dev200w >= 60 ? "역사적 최고 수준 (장기 기준선보다 크게 위)" : dev200w >= 25 ? "장기 기준선보다 크게 위" : dev200w >= 0 ? "장기 기준선 위" : "장기 기준선 아래 (장기 추세 점검)"}</div>
           </CardContent>
         </Card>
 
@@ -554,7 +555,7 @@ export function Dashboard({ stockData }: Props) {
           <CardContent className="pt-5 pb-4">
             <div className="text-xs text-destructive/80 mb-1">200일 이격도</div>
             <div className="text-4xl font-bold text-destructive tracking-tight">{fmtDev(dev200d)}</div>
-            <div className="text-xs text-muted-foreground mt-1">MA200: {fmt(ma200d_kospi, 0)} | 과열 기준 3배+</div>
+            <div className="text-xs text-muted-foreground mt-1">MA200: {fmt(ma200d_kospi, 0)}</div>
           </CardContent>
         </Card>
       </div>
@@ -587,6 +588,9 @@ export function Dashboard({ stockData }: Props) {
         </div>
         <p className="text-xs text-muted-foreground text-right">200일 이격도 기준 과열 위험도 척도 (실시간 계산)</p>
       </div>
+
+      {/* 시장의 폭 (상승·하락 종목 수): 지수 쏠림 확인 */}
+      <BreadthCard />
 
       {/* KOSPI 200주선 과거 기준점 + 현재 시세 차트 */}
       <Card className="overflow-hidden border-border/50">
@@ -690,7 +694,7 @@ export function Dashboard({ stockData }: Props) {
               const s = sam?.dev200d, k = sk?.dev200d;
               if (s == null || k == null) return "데이터 확인 중";
               const both = `삼성 ${fmtDev(s)}, 하이닉스 ${fmtDev(k)}`;
-              if (s >= 80 && k >= 80) return `코스피 시총 상위 2종목 극단 과열(${both}) → 지수 전체 이격 왜곡. 2000년 나스닥 시스코(+140%→-90%) 패턴과 동일 구조.`;
+              if (s >= 80 && k >= 80) return `코스피 시총 상위 2종목이 200일선보다 80% 넘게 위(${both}) → 지수 전체 이격이 두 종목 때문에 커 보일 수 있음. 2000년 나스닥 시스코처럼 쏠림이 풀릴 때 크게 흔들린 사례가 있어요.`;
               if (Math.max(s, k) >= 30) return `시총 상위 2종목이 200일선보다 크게 올라 있어(${both}) 지수 이격도를 끌어올리는 중. 쏠림이 더 커지면 지수 전체 이격이 왜곡될 수 있음.`;
               if (s <= -15 && k <= -15) return `시총 상위 2종목 모두 200일선 아래로 크게 눌린 상태(${both}) → 두 종목이 지수 하락 폭을 키우는 중.`;
               return `두 종목 이격도가 보통 범위(${both})라 지수 쏠림 왜곡은 크지 않음.`;
@@ -725,12 +729,12 @@ export function Dashboard({ stockData }: Props) {
 
           {/* 종합 판정 */}
           {(() => {
-            const realItems = pbrData.data.items.filter(i => !i.isEstimate);
+            const realItems = pbrData.data.items.filter(i => !i.isEstimate && !i.isIndex);
             const allVerdicts = realItems.map(i => i.verdict?.grade).filter(Boolean);
             const extremeCount = allVerdicts.filter(g => g === "extreme").length;
             const priceyCount  = allVerdicts.filter(g => g === "pricey").length;
             const overallGrade = extremeCount >= 2 ? "extreme" : extremeCount >= 1 && priceyCount >= 1 ? "extreme" : priceyCount >= 2 ? "pricey" : "fair";
-            const basis = `(지금 값 ${realItems.length}개 기준 · 추정값 ${pbrData.data.items.length - realItems.length}개는 판정 제외)`;
+            const basis = `(개별 종목 실제 값 ${realItems.length}개 기준 · 추정값과 지수 PBR ${pbrData.data.items.length - realItems.length}개는 판정 제외)`;
             const overallMsg = realItems.length < 3
               ? `⚪ 지금 받은 실제 PBR이 ${realItems.length}개뿐이라 종합 판정을 하지 않아요. 카드별 값과 기준일을 보세요.`
               : overallGrade === "extreme"

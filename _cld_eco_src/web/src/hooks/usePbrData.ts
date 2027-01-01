@@ -25,6 +25,7 @@ export interface PbrItem {
   name: string;
   pbr: number | null;
   isEstimate?: boolean;
+  isIndex?: boolean;
   note: string;
   source?: string;
   basisDate?: string | null;

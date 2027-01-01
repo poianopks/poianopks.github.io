@@ -316,7 +316,7 @@ export function SemiconductorSignal() {
       {/* ── 이격도 게이지 ──────────────────────────────────────────────── */}
       <div className="bg-white rounded-2xl border border-border/30 p-5 shadow-sm">
         <h2 className="font-black text-base mb-1">📏 200일 이격도 위험계기판</h2>
-        <p className="text-xs text-slate-500 mb-4">역사적으로 +80% 이상이면 평균회귀 위험 구간. 주황선 = 경고선, 빨간색 = 극단 과열</p>
+        <p className="text-xs text-slate-500 mb-4">역사적으로 +80% 이상이면 평균회귀 위험 구간. 주황선 = 경고선, 빨간색 = 역사적 최고 이격</p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           <Gauge label="삼성전자 (005930.KS) — 200일 이격도" value={samDev} />
           <Gauge label="SK하이닉스 (000660.KS) — 200일 이격도" value={skDev} />
