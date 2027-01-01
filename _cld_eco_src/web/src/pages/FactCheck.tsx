@@ -688,7 +688,7 @@ function mkReasons(q: any, isKospi: boolean): string[] {
   const d200w = q.dev200w ?? 0;
   const d200d = q.dev200d ?? 0;
   const phase = getPhase(d200w, d200d);
-  const r200w = d200w > 70 ? "역사적 극단치 — 과거 5회 모두 대폭락으로 이어짐"
+  const r200w = d200w > 70 ? "역사적 최고 수준 이격 — 과거 5번 모두 큰 조정이 뒤따랐어요 (사례가 5번뿐이라 확률은 아님)"
     : d200w > 30 ? "높은 수준 — 과열 영역 진입"
     : d200w > 0 ? "보통 수준의 강세장" : "200주선 하향 — 역사적 저평가";
   const r200d = d200d >= 25 ? "여전히 강한 상승세 지속" : d200d > 0 ? "200일선 위지만 상승 탄력 둔화" : "200일선 하향 이탈 — 하락 진행 중";
