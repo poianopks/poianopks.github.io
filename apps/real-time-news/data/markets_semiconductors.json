@@ -53,7 +53,7 @@
       "week52High": 243.37,
       "week52Low": 118.25,
       "distFromHigh": -44.59054115133336,
-      "trailingPE": 14.673559,
+      "trailingPE": 14.484426,
       "forwardPE": 8.10366
     },
     {
@@ -85,7 +85,7 @@
       "week52High": 487.47,
       "week52Low": 311.7,
       "distFromHigh": -30.438796233614383,
-      "trailingPE": 22.119373,
+      "trailingPE": 21.97602,
       "forwardPE": 14.49315
     },
     {
@@ -101,7 +101,7 @@
       "week52High": 1255,
       "week52Low": 294.86,
       "distFromHigh": -45.81434262948208,
-      "trailingPE": 6.2983236,
+      "trailingPE": 6.1341333,
       "forwardPE": 3.2688854
     },
     {
@@ -117,7 +117,7 @@
       "week52High": 739.67,
       "week52Low": 265.1,
       "distFromHigh": -61.30166155177309,
-      "trailingPE": 22.681458,
+      "trailingPE": 23.177326,
       "forwardPE": 11.5441
     },
     {
@@ -134,7 +134,7 @@
       "week52Low": 170.61,
       "distFromHigh": -60.70923603192703,
       "trailingPE": 25.676601,
-      "forwardPE": 14.166453
+      "forwardPE": 14.063227
     },
     {
       "symbol": "KLAC",
@@ -149,7 +149,7 @@
       "week52High": 307.37,
       "week52Low": 122.39,
       "distFromHigh": -56.32625174870677,
-      "trailingPE": 33.310173,
+      "trailingPE": 33.64411,
       "forwardPE": 19.044756
     },
     {
@@ -166,7 +166,7 @@
       "week52Low": 188.22,
       "distFromHigh": -29.17906821356982,
       "trailingPE": 99.65171,
-      "forwardPE": 26.437248
+      "forwardPE": 26.418919
     },
     {
       "symbol": "INTC",
@@ -197,7 +197,7 @@
       "week52Low": 121.99,
       "distFromHigh": -39.10433979686058,
       "trailingPE": 12.462993,
-      "forwardPE": 12.968944
+      "forwardPE": 13.034637
     },
     {
       "symbol": "AVGO",
@@ -228,7 +228,7 @@
       "week52High": 334.03,
       "week52Low": 174.91,
       "distFromHigh": -15.091458851001399,
-      "trailingPE": 37.220474,
+      "trailingPE": 36.78599,
       "forwardPE": 24.200422
     }
   ],
@@ -273,7 +273,7 @@
       "description": "마이크론 -2.61% 약세 — 메모리 재고 부담·가격 하락 우려"
     }
   ],
-  "updatedAt": "2027-01-01T04:02:08.779Z",
+  "updatedAt": "2027-01-01T10:57:38.154Z",
   "marketStatus": "장마감",
   "isRealtime": false
 }
