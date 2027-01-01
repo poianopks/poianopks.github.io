@@ -15,6 +15,7 @@ import { staticKey } from "../web/src/lib/staticApi";
 import { collectNews } from "../server/news";
 import { collectBrief } from "../server/brief";
 import { collectBreadth } from "../server/breadth";
+import { collectFlows } from "../server/flows";
 
 const OUT = path.resolve(import.meta.dirname, "../web/public/api");
 const PREV_BASE = process.env.PREV_BASE ?? "https://poianopks.github.io/cld_eco/";
@@ -166,6 +167,27 @@ async function main() {
         fs.writeFileSync(dest, JSON.stringify(prev));
         reused.push(`stocks/breadth (${(e as Error).message})`);
       } else failed.push(`stocks/breadth (${(e as Error).message})`);
+    }
+  }
+
+  // 7) 외국인·기관 누적 수급 (이전 파일에 날마다 이어 붙임)
+  {
+    const dest = fileFor({ route: "stocks/flows" });
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    const live = await getJson(`${PREV_BASE}api/${staticKey("stocks/flows", "")}`, 20_000).catch(() => null);
+    // 저장소에 있는 파일(처음 채워 둔 기록 포함)과 비교해 기록이 더 긴 쪽을 이어 씀
+    let local: any = null;
+    try { local = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), "../cld_eco/api/stocks/flows.json"), "utf8")); } catch { /* 없음 */ }
+    const len = (d: any) => (d?.markets?.KOSPI?.rows?.length ?? 0);
+    const prev = len(local) > len(live) ? local : live;
+    try {
+      fs.writeFileSync(dest, JSON.stringify(await collectFlows(prev)));
+      ok.push("stocks/flows");
+    } catch (e) {
+      if (prev) {
+        fs.writeFileSync(dest, JSON.stringify(prev));
+        reused.push(`stocks/flows (${(e as Error).message})`);
+      } else failed.push(`stocks/flows (${(e as Error).message})`);
     }
   }
 
