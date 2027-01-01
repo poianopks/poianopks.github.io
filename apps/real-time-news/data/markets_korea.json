@@ -144,10 +144,10 @@
     },
     {
       "label": "1개월",
-      "fromDate": "2026-12-02",
-      "fromClose": 5349,
+      "fromDate": "2026-12-03",
+      "fromClose": 5518,
       "toClose": 5178,
-      "returnPct": -3.2,
+      "returnPct": -6.17,
       "isATH": false
     },
     {
@@ -185,6 +185,6 @@
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2027-01-01T10:57:33.334Z",
+  "updatedAt": "2027-01-01T15:47:25.714Z",
   "isRealtime": false
 }
