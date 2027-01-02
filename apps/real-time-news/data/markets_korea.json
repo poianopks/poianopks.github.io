@@ -136,10 +136,10 @@
   "kospiReturns": [
     {
       "label": "1주일",
-      "fromDate": "2026-12-24",
-      "fromClose": 5246,
+      "fromDate": "2026-12-28",
+      "fromClose": 5139,
       "toClose": 5178,
-      "returnPct": -1.31,
+      "returnPct": 0.75,
       "isATH": false
     },
     {
@@ -185,6 +185,6 @@
   ],
   "kospiAth": 9115,
   "kospiAthDate": "2026-06-22",
-  "updatedAt": "2027-01-01T15:47:25.714Z",
+  "updatedAt": "2027-01-02T06:50:37.373Z",
   "isRealtime": false
 }
